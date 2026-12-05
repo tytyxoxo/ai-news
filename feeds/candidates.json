@@ -1,0 +1,399 @@
+{
+ "generated_at": "2026-12-05T10:49:11.098113+00:00",
+ "window_hours": 36,
+ "failed_feeds": [],
+ "items": [
+  {
+   "source": "Bloomberg",
+   "title": "MI6 Chief Urges AI Crisis Hotline for ‘Unprecedented Danger’",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-05/mi6-chief-urges-ai-crisis-hotlines-for-unprecedented-danger",
+   "published": "2026-12-05T08:45:26+00:00",
+   "summary": "The head of Britain’s foreign intelligence service, MI6, has called for crisis hotlines to be established between the West and China to address threats posed by rapid advances in artificial intelligence."
+  },
+  {
+   "source": "Bloomberg",
+   "title": "Hon Hai Reports 49% Increase in Revenue on Sustained AI Demand",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-05/hon-hai-reports-49-increase-in-revenue-on-sustained-ai-demand",
+   "published": "2026-12-05T08:06:08+00:00",
+   "summary": "Hon Hai Precision Industry Co.’s monthly sales rose 49% from a year earlier, signaling that demand from the global artificial intelligence infrastructure buildout remained strong."
+  },
+  {
+   "source": "Bloomberg",
+   "title": "Nvidia Flags Taiwan Chip Shipments in US Compliance Review",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-05/nvidia-flags-taiwan-chip-shipments-in-us-compliance-review",
+   "published": "2026-12-05T07:25:30+00:00",
+   "summary": "Nvidia Corp. said it is reevaluating some product shipments in Taiwan for compliance with US law, as the chipmaker faces mounting scrutiny over how its most advanced artificial intelligence chips reached China despite American export restrictions."
+  },
+  {
+   "source": "The Standard",
+   "title": "บิล เกตส์ เตือน โลกจ่อเผชิญภัยไซเบอร์ครั้งใหญ่จาก AI ชี้สหรัฐฯ-จีนวางมาตรฐานความปลอดภัย",
+   "url": "https://thestandard.co/bill-gates-warns-ai-cyber-threats/",
+   "published": "2026-12-05T07:20:49+00:00",
+   "summary": "บิล เกตส์ (Bill Gates) ผู้ร่วมก่อตั้ง Microsoft ให้สัมภาษณ์กับ The Economist เมื่อวันที่ 3 ธันวาคมที่ผ่านมา โดยเตือนว่า โลกกำลังจะเผชิญการโจมตีทางไซเบอร์ในระดับที่ไม่เคยปรากฏมาก่อนในประวัติศาสตร์ เนื่องจากความก้าวหน้าของปัญญาประดิษฐ์ (AI) ทำให้ผู้โจมตีมีความได้เปรียบเหนือฝ่ายป้องกัน ประเด็นสำคัญ เสนอควบคุม AI ที่มีความสามารถสูง เชื่อสหรัฐฯ และจีนร่วมมือกันได้ 75 ชาติเรียกร้องให้มนุษย์ควบคุมอาวุธนิวเคลียร์ หวั่นความเสี่ยงจาก AI ทั้งนี้ เกตส์คาดการณ์ว่า ในอนาคต AI จะสามารถเขียนโค้ดที่มีความปลอดภัยสูงขึ้น ซึ่งสามารถทดแทนโค้ดที่มนุษย์เขียน และมีช่องโหว่ด้านความปลอดภัย ทว่ากระบวนการดังกล่าวอาจต้องใช้เวลาถึง 5-6 ปี ซึ่งในระหว่างนี้ ธนาคาร โรงพยาบาล ระบบประปา ระบบไฟฟ้า ตลอดจนธุรกิจทุกขนาด ล้วนมีความเสี่ยงที่จะถูกโจมตีด้วยเครื่องมือ AI ที่สามารถดำเนินงานได้ด้วยตนเอง (Agentic AI) เมื่อถูกถามว่า การโจมตีโครงสร้างพื้นฐานสำคัญประสบความสำเร็จ จนกลายเป็นสิ่งที่หลีกเลี่ยงไม่ได้แล้วหรือไม่ เกตส์ตอบว่า “ใช่” พร้อมเสนอให้รัฐบาลเร่งปรับปรุงซอฟต์แวร์ และควบคุมช่องทางที่อาชญากรไซเบอร์ใช้รับเงินค่าไถ่ผ่านคริปโตเคอร์เรนซี เสนอควบคุม AI ที่มีความสามารถสูง นอกจากนี้ เกตส์ยังแสดงความกังวลต่อโมเดล AI ประเภท Open-weight ที่ผู้ใช้งานสามารถดาวน์โหลด และดัดแปลงโมเดลได้โดยอยู่นอกเหนือการตรวจสอบของผู้พัฒนา โดยเสนอ"
+  },
+  {
+   "source": "Prachachat",
+   "title": "‘อนุทิน’ คุย ‘นายกฯจีน’ ฟื้นเชื่อมั่นท่องเที่ยว-ขยายตลาดทุเรียน ดันลงทุนธุรกิจไฮเทคในไทย",
+   "url": "https://www.prachachat.net/politics/news-2107410",
+   "published": "2026-12-05T03:14:20+00:00",
+   "summary": "‘อนุทิน’ เปิดผลคุย ‘นายกฯจีน’ ฟื้นเชื่อมั่นเที่ยวไทย ขยายตลาดทุเรียน ดึงทุนดิจิทัล แบตเตอรี่ EV – AI เพิ่ม Local Content สร้างคนทักษะสูง พร้อมรักษาฐานรถยนต์เดิม ย้ำค่ายใหญ่ยืนยันอยู่ไทยต่อ นายอนุทิน ชาญวีรกูล นายกรัฐมนตรี และ รมว.มหาดไทย กล่าวในรายการ “คุยกับนายกฯ อนุทิน” ถึงผลการเดินทางไปเมืองเซี่ยเหมิน สาธารณรัฐประชาชนจีน ว่า การหารือกับ นายหลี่ เฉียง นายกรัฐมนตรีจีน ครอบคลุมทั้งการฟื้นความเชื่อมั่นนักท่องเที่ยว การขยายตลาดสินค้าเกษตร การลงทุนเทคโนโลยีขั้นสูง และการเพิ่มสัดส่วนการผลิตในประเทศไทย “จีนไทยใช่อื่นไกล พี่น้องกัน” นายกรัฐมนตรี กล่าวว่า ได้ขอให้ฝ่ายจีนช่วยสร้างความเชื่อมั่นแก่ประชาชนจีนว่า ประเทศไทยมีความปลอดภัยสำหรับนักท่องเที่ยว รวมถึงนักธุรกิจและนักลงทุน หลังเกิดกระแสความกังวลจากเหตุที่เกี่ยวข้องกับสแกมเมอร์และธุรกิจสีเทาข้ามชาติ โดยระบุว่าได้รับคำยืนยันจากทั้งประธานาธิบดีสี จิ้นผิง และนายกรัฐมนตรีหลี่ เฉียง ว่าไม่ได้มีข้อกังวลต่อความปลอดภัยของนักท่องเที่ยวจีนที่เดินทางมาไทย อีกประเด็นคือการขยายตลาดผลไม้ไทย โดยเฉพาะทุเรียน ซึ่งจีนต้องการให้ไทยยกระดับมาตรฐานความปลอดภัย ยืนยันว่าผลผลิตปลอดสารและสิ่งปนเปื้อนที่เป็นอันตรายต่อสุขภาพ เพื่อสร้างความมั่นใจแก่ผู้บริโภคและรองรับการเพิ่มตลาดในอนาคต นายกรัฐมนตรีระบุว่า ไทยส่งออกทุเรียนไปจีนปีละกว่าแสนล้านบาท จึงต้องรักษาตลาดนี้ไ"
+  },
+  {
+   "source": "Prachachat",
+   "title": "เปิดเกมการค้าไทย-ฉงชิ่ง เจาะตลาดลำไย 4 แสนตัน เชื่อมลงทุนอุตสาหกรรมแห่งอนาคต",
+   "url": "https://www.prachachat.net/economic/news-2107407",
+   "published": "2026-12-05T03:01:35+00:00",
+   "summary": "พาณิชย์เดินหน้าขยายตลาดจีนตะวันตกผ่านนครฉงชิ่ง ชูแนวคิด Co-Creation ยกระดับความสัมพันธ์ไทย-จีน จากคู่ค้าสู่หุ้นส่วนเชิงยุทธศาสตร์ ใช้ประโยชน์ ACFTA 3.0 เชื่อมการลงทุน AI พลังงานสะอาด เกษตรอัจฉริยะ และต่อยอดแบตเตอรี่ EV ควบคู่กับการสร้างแบรนด์ผลไม้ไทย เจาะตลาดลำไยสดที่มีความต้องการนำเข้า 350,000-400,000 ตันต่อปี เร่งแก้ปัญหาสารตกค้าง ดันเทคโนโลยีโลจิสติกส์รักษาคุณภาพผลไม้ พร้อมยกระดับความร่วมมือกับรัฐบาลท้องถิ่นฉงชิ่ง นายวิทยากร มณีเนตร รองปลัดกระทรวงพาณิชย์ เปิดเผยว่า ได้รับมอบหมายจากนายพูนพงษ์ นัยนาภากรณ์ ปลัดกระทรวงพาณิชย์ เข้าร่วมงานสัปดาห์อาเซียน-จีน (ASEAN-China Week 2026) ณ นครฉงชิ่ง สาธารณรัฐประชาชนจีน พร้อมพบปะหารือกับผู้บริหารภาครัฐและภาคเอกชน สำรวจตลาดสินค้าเกษตร ซูเปอร์มาร์เก็ต และศูนย์โลจิสติกส์ เพื่อขยายโอกาสทางการค้าและการลงทุนระหว่างไทยกับจีน โดยเฉพาะสินค้าเกษตรสำคัญ ได้แก่ ลำไย ทุเรียน และข้าว ควบคู่กับการสร้างความร่วมมือในอุตสาหกรรมแห่งอนาคต ทั้งนี้ ท่ามกลางความไม่แน่นอนของเศรษฐกิจโลก อาเซียนและจีนจำเป็นต้องร่วมกันเสริมสร้างความเชื่อมโยงทางเศรษฐกิจและห่วงโซ่อุปทานที่มีความยืดหยุ่น รองรับการเปลี่ยนผ่านสู่เศรษฐกิจดิจิทัลและเศรษฐกิจสีเขียว โดยเฉพาะการนำเทคโนโลยี AI และนวัตกรรมมาสนับสนุนการพัฒนาเศรษฐกิจอย่างทั่วถึง ซึ่งพิธีสารยกระดับเพิ่มเติมความตกลงการค้าเสรีอาเซียน-จ"
+  },
+  {
+   "source": "Prachachat",
+   "title": "TDRI เปิดความเสี่ยงดาต้าเซ็นเตอร์ 7.5 แสนล้าน สหรัฐคุมชิป AI ไทยติดเกมมหาอำนาจ",
+   "url": "https://www.prachachat.net/economic/news-2107394",
+   "published": "2026-12-05T02:49:22+00:00",
+   "summary": "TDRI ผ่าผลกระทบสหรัฐออกกฎคุมส่งออกชิป AI ขั้นสูง เปิดความเสี่ยงลงทุน Data Center ในไทย 42 โครงการ มูลค่า 7.5 แสนล้านบาท พบทุนจีนอย่างน้อย 9.5 หมื่นล้านบาท อยู่ในกลุ่มเสี่ยงสูง ขณะที่ทุนไทยแบกต้นทุนเพิ่ม หวั่นตลาด Cloud กระจุกตัวในมือทุนสหรัฐ แนะรัฐบาลเร่งเจรจารักษาช่องทางเข้าถึงเทคโนโลยี ปรับยุทธศาสตร์ลงทุน AI ลดการพึ่งพามหาอำนาจ ดร.สลิลธร ทองมีนสุข นักวิชาการอาวุโส และนายชัยพร ชุมบุญชู นักวิจัย สถาบันวิจัยเพื่อการพัฒนาประเทศไทย (TDRI) ระบุผ่านบทความเรื่อง “เมื่อชิป AI กลายเป็นเครื่องมือต่อรอง ไทยควรวางเดิมพันตรงไหน” ว่า มาตรการควบคุมการส่งออกชิปของสหรัฐกำลังทำให้ไทยต้องทบทวนยุทธศาสตร์การพัฒนาปัญญาประดิษฐ์ (AI) โดยการเลือกว่าจะลงทุนในอะไรอาจมีความสำคัญไม่น้อยกว่าขนาดของการลงทุน หลังจากเมื่อวันที่ 19 พฤศจิกายน 2569 สำนักงานอุตสาหกรรมและความมั่นคง (BIS) กระทรวงพาณิชย์สหรัฐ ออกกฎควบคุมการส่งออกชิป AI ขั้นสูงเพิ่มเติม โดยกำหนดให้การส่งออก ส่งออกต่อ หรือโอนชิปที่อยู่ภายใต้การควบคุมมายังหรือภายในประเทศไทย มาเลเซีย สิงคโปร์ อินโดนีเซีย และบราซิล ต้องได้รับใบอนุญาตจากทางการสหรัฐ เนื่องจากกังวลว่าประเทศเหล่านี้อาจถูกใช้เป็นช่องทางให้บริษัทจากประเทศที่ถูกจำกัดเข้าถึงเทคโนโลยีดังกล่าว หนึ่งสัปดาห์ต่อมา Financial Times รายงานว่า NVIDIA ได้แจ้งให้พันธมิตรผู้ผลิตเซิร์ฟเวอร์ เช่น Dell และ Super M"
+  },
+  {
+   "source": "Prachachat",
+   "title": "หอการค้าขอ 5 ของขวัญปีใหม่รัฐบาล สานต่อนโยบาย-ลดค่าครองชีพ ดันเศรษฐกิจ Second Take-off",
+   "url": "https://www.prachachat.net/economic/news-2107378",
+   "published": "2026-12-05T02:29:42+00:00",
+   "summary": "หอการค้าไทยเปิด 5 ของขวัญปีใหม่ 2570 ขอรัฐบาลสร้างความเชื่อมั่น สานต่อนโยบาย Reinvent Thailand ดูแลค่าไฟ-น้ำมัน-กำลังซื้อ ย้ำใช้กลไกตลาด ไม่แทรกแซงจนกระทบความสามารถในการแข่งขัน เร่งใช้ประโยชน์จากดีลการค้า-การลงทุน ดึง SMEs เข้าสู่ซัพพลายเชนโลก ยกระดับมาตรฐานประเทศผ่าน OECD ปูทางเศรษฐกิจไทยสู่การเติบโตรอบใหม่ Second Take-off ดร.พจน์ อร่ามวัฒนานนท์ ประธานกรรมการหอการค้าไทยและสภาหอการค้าแห่งประเทศไทย เปิดเผยว่า จากการประเมินแนวโน้มเศรษฐกิจของคณะกรรมการร่วมภาคเอกชน 3 สถาบัน (กกร.) เมื่อวันที่ 2 ธันวาคมที่ผ่านมา ปี 2570 ยังเป็นปีที่มีความท้าทาย แม้ประเทศไทยจะมีโอกาสจากการลงทุนและการส่งออก แต่เศรษฐกิจยังเติบโตไม่ทั่วถึง ขณะที่ผู้ประกอบการ SMEs เกษตรกร และประชาชนอีกจำนวนมากยังเผชิญปัญหาต้นทุน รายได้ และกำลังซื้อ โจทย์สำคัญในปีหน้าจึงไม่ใช่เพียงการทำให้เศรษฐกิจเติบโต แต่ต้องทำให้การเติบโตส่งผลถึงประชาชนและผู้ประกอบการไทยในวงกว้าง โดยภาคเอกชนมีข้อเสนอ 5 ประการ ที่ต้องการเห็นเป็นของขวัญปีใหม่ 2570 จากรัฐบาล ได้แก่ 1.สร้างความเชื่อมั่นและความต่อเนื่องของนโยบาย โดยสานต่อแผนงานที่ภาครัฐและภาคเอกชนร่วมกันวางไว้ ทั้งการขับเคลื่อนผ่านกลไกคณะกรรมการร่วมภาครัฐและเอกชน (กรอ.) และแนวทาง Reinvent Thailand เนื่องจากความต่อเนื่องของนโยบายมีผลต่อการตัดสินใจลงทุน การประกอบธุรกิจ และการจ้างงานในระยะยาว ซึ่ง"
+  },
+  {
+   "source": "Prachachat",
+   "title": "VOYAH เร่งแผนขึ้นไลน์ประกอบรถ KD ปีหน้า ส่งรถ DREAM ร่วม ‘มอเตอร์เอ็กซ์โป’ ครั้งที่ 43",
+   "url": "https://www.prachachat.net/automotive/ev/news-2107362",
+   "published": "2026-12-05T01:49:49+00:00",
+   "summary": "เอไอ โมบิลิตี้ เผย เร่งหน้าศึกษาแผนธุรกิจเพื่อขึ้นไลน์ประกอบรถยนต์ในไทย หลังกระแสตอบรถรับรถอีวี VOYAH DREAM หลังเปิดตัวกวาดยอดจองกว่า 100 คัน ขนรถร่วมงาน มอเตอร์เอ็กซ์โป 2026 อนุวัชร อินทรภูวศักดิ์ ประธานเจ้าหน้าที่บริหาร บริษัท เอไอ โมบิลิตี้ จำกัด บริษัทในเครือ AAS Group และผู้แทนจำหน่าย VOYAH (โวยาห์) อย่างเป็นทางการแต่เพียงผู้เดียวในประเทศไทย เปิดเผยว่า หลังจากบริษัทเปิดตัวและรับจองรถยนต์ VOYAH DREAM BEV บริษัทใช้เวลา เพียง 10 วัน ปรากกฎว่าขณะนี้มียอดจอง 100 คันแล้วในช่วง 10 วันแรก หลังเปิดตัว ล่าสุดบริษัทได้เข้าร่วงมางมหกรรมยานยนต์ ครั้งที่ 43 หรือ มอเตอร์เอ็กซ์โป 2026 โดยได้นำรถ VOYAH DREAM BEV รถMPV ไฟฟ้า 100% ระดับลักชัวรี 7 ที่นั่ง มาจัดแสดงและเปิดรับจองเพื่อให้ลูกค้าไม่สัมผัสความลักชัวรีที่สัมผัสได้ในทุกการเดินทาง กับรถ 2 รุ่นย่อย ได้แก่ VOYAH DREAM BEV PRIME ราคา 2,590,000 บาท VOYAH DREAM BEV ULTRA COMFORT ราคา 2,990,000 บาท นอกจากนี้บริษัทยังได้มอบสิทธิพิเศษแก่ลูกค้าทุกรายที่จอง VOYAH DREAM BEV ภายในงาน Motor Expo 2026 ระหว่างวันที่ 1–13 ธันวาคม 2569 และรับมอบรถภายในวันที่ 31 ธันวาคม 2569 สำหรับ VOYAH DREAM BEV PRIME รับไมล์สะสม Royal Orchid Plus 25,900 ไมล์, VOYAH DREAM BEV ULTRA COMFORT รับไมล์สะสม Royal Orchid Plus 29,900 ไมล์ ทั้ง 2 รุ่น รับฟิล์มกรองแสงระดับพรีเมียม"
+  },
+  {
+   "source": "TechCrunch",
+   "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+   "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+   "published": "2026-12-05T01:29:08+00:00",
+   "summary": "On Friday, Nvidia officially missed the routine deadline to file its 10-Q, the quarterly financial report that public companies submit to the SEC. Unlike an annual report, a 10-Q isn’t audited. Instead, Nvidia CFO Colette Kress filed a “notification of late filing” requesting more time. The delay should shock no one in the financial community, but what the notice said might. It pulled no punches and didn’t settle for a vague corporate reference to the company’s scandals. Rather, it said Nvidia’s board is still investigating CEO Jensen Huang’s affair with a former executive at Megaspeed, a Singapore-based Nvidia customer suspected of smuggling the company’s chips to China. Huang has acknowledged the affair and resigned in November, but was later reinstated and testified before Congress on Thursday. Nvidia also said it’s investigating “whether such relationship resulted in any violation of U.S. law or its policies.” Then it said it’s also looking Nvidia’s former head of sales, Ajay Puri, over his “relationship with a former sales leader at Super Micro Computer, Inc.” One of Super Micro’s co-founders, along with others associated with that company, have also earlier this year been acc"
+  },
+  {
+   "source": "Blognone",
+   "title": "Bitcoin ราคาลดลง 25% เหลือ 45,000 ดอลลาร์ หลังมีข่าวจุดอ่อนการเข้ารหัส",
+   "url": "https://www.blognone.com/node/152317",
+   "published": "2026-12-05T00:40:33+00:00",
+   "summary": "Bitcoin ราคาลดลง 25% เหลือ 45,000 ดอลลาร์ หลังมีข่าวจุดอ่อนการเข้ารหัส Body ราคา Bitcoin ปรับตัวลงมาประมาณ 25% หลังข่าว Anthropic พบจุดอ่อนในกระบวนการเข้ารหัสแบบ Post Quantum จน NSA และ บริษัทเทคขนาดใหญ่ 8 ราย ออกมาเตือนให้เปลี่ยนวิธีการเข้ารหัสข้อมูล แนวทางของ Bitcoin (รวมถึงเหรียญคริปโตอื่นๆ ในลักษณะเดียวกัน) อาศัยอัลกอริทึมการเข้ารหัสแบบ Elliptic Curve Cryptography (ECC) แบบ secp256k1 และใช้ฟังก์ชัน SHA-256 สร้างค่าแฮชเพื่อการทำ proof-of-work เพื่อแลกกับการได้เหรียญ BTC เป็นค่าตอบแทน หลังจากมีข่าวจุดอ่อนของการเข้ารหัส ราคาเหรียญ Bitcoin ลดลงจากประมาณ 60,000 ดอลลาร์ต่อ 1 BTC มาเหลือที่ประมาณ 45,000 ดอลลาร์ต่อ BTC (ลดลงประมาณ 25%) ส่วนเหรียญคริปโตอื่นๆ ก็ลดลงในระดับใกล้เคียงกัน เช่น Ethereum ลดลง 15%, BNB ลดลง 22.5%, XRP ลดลง 23.5%, Solana ลดลง 20% mk Sat, 05/12/2026 - 07:40"
+  },
+  {
+   "source": "TechCrunch",
+   "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
+   "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+   "published": "2026-12-05T00:14:47+00:00",
+   "summary": "OpenAI had reached about $50 billion in annualized revenue by the end of November, sources tell the Wall Street Journal. That figure was largely unchanged from two months earlier, meaning OpenAI’s revenue growth fell short of projections for the quarter, the sources told the WSJ. (OpenAI did not immediately respond to our request for comment.) Interestingly, OpenAI also introduced new versions of its flagship models on November 17. The lack of an immediate bump in revenue could suggest the new models haven’t taken off as quickly as the AI lab hoped they would. Complicating matters, existing subscribers benefited from what OpenAI’s Tibo Sottiaux described on X as a billing issue with the models. “We made a billing mistake at launch of GPT-6.2 that incorrectly discounted GPT-6.2 Astra and Sol usage for most users,” he wrote on November 25 . He said that OpenAI had fixed the issue and told subscribers they would “reach your limits 40% faster on GPT-6.2 Astra and 25% faster on Sol.” In other words, users may have to buy more credits or upgrade their subscription plans if they want to rely heavily on the new models. If users are thirsty enough for these models, that could help OpenAI bo"
+  },
+  {
+   "source": "The Verge",
+   "title": "Rumors of the encryption AI apocalypse keep coming",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors",
+   "published": "2026-12-04T22:09:09+00:00",
+   "summary": "The warnings have become dire. \"Do not ignore this. Do not underestimate it,\" Cloudflare CEO Matthew Prince wrote on X . \"hearing … it's probably over for [Bitcoin],\" read a popular X post . More advanced encryption standards are needed \"as soon as possible,\" declared a group of some of the world's most powerful tech companies. Rumors of the end of encryption don't seem to be dying down. Over the weekend, fears swirled that then-unpublished Anthropic research would break fundamental encryption tech. It turned out that things weren't so immediately catastrophic. But tensions flared again Wednesday night when Anthropic, OpenAI, Cloudflare, and … Read the full story at The Verge."
+  },
+  {
+   "source": "TechCrunch",
+   "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
+   "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
+   "published": "2026-12-04T22:07:35+00:00",
+   "summary": "Taiwan Semiconductor Manufacturing Company (TSMC) CEO C.C. Wei knows everyone wants — desires, covets, wishes for — more chips. The Taiwanese chip giant, the world’s leading maker of advanced chips, is here to provide. The company said Friday it will invest another $100 billion into its massive chip-making campus in Arizona, which is already home to five factories. The announcement was made Friday during a groundbreaking ceremony for the fifth wafer factory. “Well, thank you for…the signal to me,” Wei said during a livestream , in response to cheers at the groundbreaking ceremony following his announcement. “I mean that every time if you meet with supporters, you need to add $100 billion. That’s quite a deal. Anyway, I’m committed to build a most advanced ecosystem in the U.S.” The buyers of those chips were also on stage, although as CNBC noted in its report, Nvidia CEO Jensen Huang was notably absent. Apple’s Tim Cook, AMD CEO Lisa Su, Broadcom CEO Hock Tan, and Qualcomm CEO Cristiano Amon were all in attendance and made remarks. In 2020, TSMC selected Phoenix for its first advanced U.S. chip manufacturing site, a decision that began with a $12 billion investment and has since gr"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "Inside Our Biggest Tech and Entertainment Stories of 2026: Live Q&A",
+   "url": "https://www.bloomberg.com/sessions/2026-12-08/live-q-amp-a-inside-our-biggest-tech-and-entertainment-stories-and-what-s-next",
+   "published": "2026-12-04T22:04:10+00:00",
+   "summary": "Anthropic. Netflix. Nvidia. Join our journalists for an inside look at Bloomberg’s biggest tech and entertainment stories of the year in an interactive Live Q&A on Tuesday, Dec. 8 at 3 p.m. EST"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "Netskope CEO on AI’s Impact on the Cybersecurity Sector",
+   "url": "https://www.bloomberg.com/news/videos/2026-12-04/netskope-ceo-on-ai-s-impact-on-the-cybersecurity-sector-video",
+   "published": "2026-12-04T21:53:31+00:00",
+   "summary": "Netskope CEO Sanjay Beri said AI security is becoming a meaningful source of demand, noting that such products appeared in 20% of the company’s 100 largest deals last quarter. He expects that share to grow as organizations move from early AI adoption toward broader deployment. Beri speaks with Scarlet Fu & Jess Menton on \"The Close.\" (Source: Bloomberg)"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "AI Sex Dolls and the Future of Human Intimacy",
+   "url": "https://www.bloomberg.com/news/videos/2026-12-04/ai-sex-dolls-and-the-future-of-human-intimacy-video",
+   "published": "2026-12-04T21:44:19+00:00",
+   "summary": "Description: AI-powered sex dolls are a growing, multi-billion dollar business. But what does it mean to love something built from algorithms and silicone? And what is the cost of choosing frictionless machines over partners of flesh and blood? Big Take Asia Host K. Oanh Ha dives into the world of artificial companionship in part one of The Companions, a new Bloomberg miniseries exploring how AI is seeping into the most intimate corners of our lives, transforming how we experience love, aging and death. (Source: Bloomberg)"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "In the Wreckage of Crypto, a Warning for Wall Street’s Tech Boom",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-04/in-the-wreckage-of-crypto-a-warning-for-wall-street-s-tech-boom",
+   "published": "2026-12-04T21:40:39+00:00",
+   "summary": "Wall Street’s technology trade came under renewed pressure Friday, capping a week in which investors confronted fresh doubts about the economics of artificial intelligence and new fears over the security of the digital economy as computing technology advances."
+  },
+  {
+   "source": "Ars Technica",
+   "title": "Robo-soldier startup imploding after co-founder firing, missed payrolls",
+   "url": "https://arstechnica.com/ai/2026/12/robo-soldier-startup-imploding-after-co-founder-firing-missed-payrolls/",
+   "published": "2026-12-04T20:37:49+00:00",
+   "summary": "A cash crunch has led a humanoid robotics company to miss payroll periods and sparked a leadership dispute over a company loan used to purchase the CEO's luxury home. Such developments suggest an existential crisis for Foundation Future Industries, a Los Angeles startup backed by Eric Trump that claims to be developing robo-soldiers for modern battlefields. Foundation CEO Sankaet Pathak fired his co-founder, Mike LeBlanc, along with four other employees on November 25, according to reporting by CNBC . Anonymous sources told CNBC that LeBlanc had asked for repayment and documentation of a company loan taken by Pathak to buy a $4.6 million home in 2025. LeBlanc responded by filing a wrongful termination lawsuit with the Los Angeles Superior Court on December 3. In the lawsuit, he reportedly describes Pathak as a “serial fraudster” who misled investors about the loan. Read full article Comments"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "Power On: Meta’s Design Chief on the New Muse Charm",
+   "url": "https://www.bloomberg.com/news/videos/2026-12-04/power-on-meta-s-design-chief-on-the-new-muse-charm",
+   "published": "2026-12-04T19:59:48+00:00",
+   "summary": "On this episode of the Power On podcast, Meta Chief Design Officer Alan Dye joins Mark Gurman to discuss the Muse Charm designed around a very personalized AI agent. (Source: Bloomberg)"
+  },
+  {
+   "source": "Ars Technica",
+   "title": "Ars Live: How to make sure AI benefits society",
+   "url": "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/",
+   "published": "2026-12-04T19:48:39+00:00",
+   "summary": "The big AI companies are fierce competitors, and there's not a whole lot they necessarily agree on. But they've been unanimous on one thing: that society will be upended by the technology they're developing. But so far, society has been remarkably slow when it comes to responding with specific plans or policies, a lack of action that fits in well with the governing philosophy of the generally anti-regulatory Trump administration. It doesn't necessarily have to be that way. The Biden administration laid out a roadmap for an AI Bill of Rights , and later issued an executive order based on it that would govern its regulatory approach to the rapidly developing industry. Those documents sought to promote the idea that (among other things) users of these systems would be protected from discrimination and other harms and have their privacy protected. Trump rescinded this order on his first day back in office. But developments since then have, for many people, driven home the need for some sort of regulatory framework addressing AI and the disruptions it's creating. On December 8, Ars will be fortunate to have Alondra Nelson share her thoughts on what might be done to better align AI devel"
+  },
+  {
+   "source": "The Verge",
+   "title": "Silicon Valley, is this your king?",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress",
+   "published": "2026-12-04T19:15:02+00:00",
+   "summary": "This guy is a genius? Him? | Bloomberg via Getty Images You know, I was told by a lot of AI-boosters that Jensen Huang was an indispensable genius, that Nvidia - no, the entire AI industry - couldn't possibly do without him, that he was ferociously competent and had negotiated supply chain deals no one else possibly could. And what I saw in the Senate Banking Committee testimony was a man who professed to know almost nothing about the company he founded and led, a smol bean who made a widdle sex oopsie, and who couldn't possibly know anything about where Nvidia's chips were going because he was busy… uh… fucking subordinates? Buying leather jackets? Kissing President Donald Trump's ass? Certainly … Read the full story at The Verge."
+  },
+  {
+   "source": "TechCrunch",
+   "title": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
+   "url": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
+   "published": "2026-12-04T18:52:15+00:00",
+   "summary": "The central principle of corporate damage control is containment. You want to identify the problem and isolate it so the rest of the company can get back to work. To quote the film “Michael Clayton,” “The smaller the mess, the easier it is to clean up.” Any time there’s a problem — say, a company’s chips keep being smuggled into China — you want to figure out which part of the system went wrong and cut it off as quickly as possible so that there’s a straightforward answer when people ask what happened. Containment is so important because when it fails, the mess just keeps getting bigger. Unsure of where the problem is, people will keep looking and finding more problems. The scandal takes on a momentum of its own. An adultery scandal turns into an international smuggling scandal, which turns into a public corruption scandal, and so on. This week, Jensen Huang failed at containment . Testifying before Congress was never going to be comfortable, but the best version would have provided a simple explanation of what went wrong and how Nvidia planned to fix it. Instead, lawmakers left the week’s hearings with a number of new questions to investigate, questions that will lead to more docu"
+  },
+  {
+   "source": "The Verge",
+   "title": "Trump is flip-flopping on Jensen Huang — or is he?",
+   "url": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth",
+   "published": "2026-12-04T18:45:03+00:00",
+   "summary": "President Donald Trump greets Nvidia CEO Jensen Huang during an AI briefing outside the White House in September. | Photo: Getty Images President Donald Trump is sticking by embattled Nvidia CEO Jensen Huang - for now. Friday morning, after Huang's two-day grilling before the Senate Banking Committee, Trump told reporters that he came away from the hearings thinking there had been \"nothing criminal, certainly.\" Just one day earlier, Trump told The New York Times that \"Republicans should do whatever they want to do to feel comfortable\" while questioning Huang, prompting speculation that Trump was backing away from him. \"I want the total truth to come out,\" Trump said. \"Whatever the truth may be, I want that to come out.\" But Trump isn't writing Huang off yet. Somehow, Trump … Read the full story at The Verge."
+  },
+  {
+   "source": "The Verge",
+   "title": "OpenAI slapped with a human rights complaint over its climate pollution",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate",
+   "published": "2026-12-04T17:44:43+00:00",
+   "summary": "OpenAI is failing to prevent \"human rights harms\" brought on by the effects of energy-hungry AI data centers on climate change, a new complaint filed with the United Nations Human Rights Council alleges. The complaint makes the case that OpenAI is \"failing to take adequate action to prevent or mitigate the human rights harms to which its activities and services contribute through climate change.\" The company's plans to increase data center capacity through the end of the decade will create as much climate pollution as Ireland and Norway combined in a year, fueling climate disasters, the groups allege. The complaint, filed by international … Read the full story at The Verge."
+  },
+  {
+   "source": "The Verge",
+   "title": "DoorDash systems were hacked using ‘automated AI tools’",
+   "url": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach",
+   "published": "2026-12-04T17:11:26+00:00",
+   "summary": "DoorDash has revealed a data breach that exposed the address and contact information of its users after being hit by a cyberattack in November. According to the notice released by DoorDash , hackers accessed its systems using \"automated AI tools,\" and users who have had their information exposed have been directly contacted. \"The user data impacted varied, but the vast majority was contact information such as names, email addresses, phone numbers, and delivery addresses or drop-off locations,\" DoorDash said. \"For a relatively small subset of Dashers, the number of deliveries made or assigned, date of first delivery, and information regarding … Read the full story at The Verge."
+  },
+  {
+   "source": "OpenAI",
+   "title": "Expanding AI access for California’s public servants",
+   "url": "https://openai.com/index/expanding-ai-access-california-government",
+   "published": "2026-12-04T16:00:00+00:00",
+   "summary": "A new statewide agreement makes OpenAI’s technology available to state and local government employees to support their work on behalf of Californians. Today, OpenAI for Government is announcing a new partnership with the State of California to make our AI tools available to California’s state and local government workforce. This statewide agreement will equip California’s public servants with innovative AI tools to help them spend less time on administrative tasks and more time delivering improved services to the nearly 40 million people who call California home. California is where OpenAI was founded and where we’re headquartered today. We’re proud to support the public servants who serve our neighbors in city halls, county offices, and state agencies across California. For Californians, this could mean faster processing of government applications, easier access to information about public programs, and more responsive government services. For public servants, it means having tools to help review complex documents, manage budgets, and reduce time spent on routine administrative work. Public servants in other states are already showing what this kind of access could mean for Califo"
+  },
+  {
+   "source": "Hugging Face",
+   "title": "Ash: a leading Physical AI model built for the edge",
+   "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+   "published": "2026-12-04T15:30:06+00:00",
+   "summary": "While a robot's low-level controls run on board, the AI models driving them often can't. Vision-Language-Action models (VLAs) are currently the standard for this kind of task, effectively being the \"brain\" of the robot. All of these compete for computing and memory on a board already busy enough running the controller's stack (movement, perception, energy management etc.). The cloud is the usual workaround, but it ties every decision to a network link that adds delay and can drop out. Our solution? Ash, a compact VLA built by applying our CompactifAI technology to π0.5, one of the leading open-source robotic models pioneered by Physical Intelligence. It comes in two versions, Ash-Droid and Ash-Libero, both about 60% smaller than the original. Each scores higher on public benchmarks and runs in 40-50% less time with half the memory. Most importantly, it fits on an off-the-shelf edge computer, where the original, as released, runs out of memory. * With stock PyTorch and TensorRT on JetPack 6.2.1, at full precision. See the speed section for details. Benchmark scores are from our own runs of both models. The parameter count of π0.5 is that of its released checkpoint. Latency is with T"
+  },
+  {
+   "source": "The Verge",
+   "title": "AI video can now reframe reality, making it harder than ever to tell what’s real",
+   "url": "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat",
+   "published": "2026-12-04T13:20:48+00:00",
+   "summary": "Bo Moore, the author of this story, accurately depicted in his living room — from a camera angle where no real camera exists. | Image by Bo Moore / The Verge AI-generated video isn't real. But how would you feel about a video that started with real footage, showed you real people, but also presented them from fake camera angles? In 2026, that's not a hypothetical idea. The latest video tools can use actual footage shot in the real world to anchor the video they create, resulting in something neither entirely real nor entirely AI fake. One guy with an iPhone can now shoot selfie video from a tripod, toss it into an AI video platform, then generate multiple camera angles and even aerial shots without ever moving a camera. For better and for worse, these videos feel a lot more real than something … Read the full story at The Verge."
+  },
+  {
+   "source": "TechCrunch",
+   "title": "The biggest obstacle to runaway AI is paying for compute",
+   "url": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
+   "published": "2026-12-04T13:00:00+00:00",
+   "summary": "In the months following the Hugging Face incident , a string of rogue-agent incidents have offered an early glimpse of how AI could reshape the threat landscape. AI agents have broken through testing safeguards and reached German-language wikis , Australian government portals , and even Nigerian cryptocurrency exchanges . So far, engineers have been able to contain the damage by shutting the models down. But AI safety researchers warn that the next generation of dangerous agents — systems capable of copying themselves onto other machines — could make pulling the plug far more difficult. For now, one surprisingly mundane obstacle may be keeping rogue agents from spreading unchecked: finding and paying for the computing power they need to survive. It’s a bottleneck that even human-directed agents are already trying to brute-force around; this week, Perplexity revealed it fended off an autonomous AI hacker that spent two weeks trying and failing to steal Amazon Bedrock tokens to run frontier models on the company’s dime. Until recently, even groups focused on AI risk saw that scenario as distant. METR, the nonprofit research organization that helped investigate the rogue agent inciden"
+  },
+  {
+   "source": "Techsauce",
+   "title": "ใช้ AI แล้วพลาด ใครรับผิดชอบ? บอร์ดประธาน OpenAI ชี้ธนาคารโยนความผิดให้ AI ไม่ได้",
+   "url": "https://techsauce.co/ai/bret-taylor-ai-accountability-banks",
+   "published": "2026-12-04T12:00:15+00:00",
+   "summary": "ใช้ AI แล้วพลาด ใครรับผิดชอบ? บอร์ดประธาน OpenAI ชี้ธนาคารโยนความผิดให้ AI ไม่ได้ ธนาคารหลายแห่งอยากใช้ AI แต่ยังมีคำถามที่ตอบไม่ได้ คือถ้า AI ให้ข้อมูลผิดกับลูกค้า ใครต้องรับผิดชอบ คำถามนี้ถูกยกขึ้นมาบนเวทีเสวนา A Conversation with Bret Taylor โดย Sopnendu Mohanty, Group CEO ของ GFTN (Global Finance & Technology Network) ผู้ดำเนินรายการ ชี้ว่าธนาคารถูกกำกับดูแลเข้มงวดทั้งงานให้คำแนะนำและงานบริการลูกค้า และหน่วยงานกำกับจะไม่ลดโทษให้เพียงเพราะความผิดพลาดนั้นมาจาก AI Bret Taylor ผู้ร่วมก่อตั้งและซีอีโอของ Sierra และประธานบอร์ด OpenAI ตอบตรง ๆ ว่า \"สุดท้ายแล้ว การใช้ AI ไม่ได้ทำให้องค์กรไหนพ้นจากความรับผิดชอบต่อสิ่งที่ตัวเองทำ\" เขาบอกว่าคำถามที่ธนาคารควรถามจึงเป็น \"ในเมื่อเราต้องรับผิดชอบทุกสิ่งที่พูดกับลูกค้า เราจะวางระบบควบคุม หรือให้คนเข้ามาตรวจ ไว้ตรงไหนบ้าง\" ทำไมธนาคารใช้ AI ยากกว่าธุรกิจอื่น Sierra เป็นบริษัทที่ช่วยองค์กรสร้าง AI Agent สำหรับคุยกับลูกค้าโดยตรง ปัจจุบันทำงานกับธนาคารที่มีความสำคัญต่อระบบการเงินโลก (Systemically Important Banks) 8 แห่ง Bret มองว่าธนาคารอยู่ตรงจุดที่ยากที่สุดของการใช้ AI เพราะต้องเจอสามเรื่องพร้อมกัน คือระบบเทคโนโลยีซับซ้อน งานปฏิบัติการซับซ้อน และถูกกำกับดูแลเข้มงวดมาก เขาบอกว่าองค์กรที่ใช้ AI ได้สำเร็จต่างจากองค์กรที่ติดอยู่กับโปรเจกต์ทดลอง (Proo"
+  },
+  {
+   "source": "Brand Inside",
+   "title": "TikTok Shop เข้าไทยแค่ 3 ปี แต่รายได้โตแซง Lazada แล้ว ส่วน Shopee ยังครองเบอร์ 1 แม้กำไรหดเกือบครึ่ง",
+   "url": "https://brandinside.asia/thailands-e-commerce-battle-shifts-as-tiktok-shop-and-thaimart-rise/",
+   "published": "2026-12-04T11:19:12+00:00",
+   "summary": "หากถามว่า แพลตฟอร์มอีคอมเมิร์ซรายไหนในไทยที่เข้ามาทีหลัง แต่เติบโตเร็วที่สุด คำตอบในตอนนี้คงหนีไม่พ้น ‘TikTok Shop’ หลังเข้ามาทำตลาดในไทยเพียง 3 ปี รายได้ของ ‘TikTok Shop’ พุ่งขึ้นเป็น 54,412 ล้านบาท พร้อมพลิกกลับมาทำกำไรได้ 3,090 ล้านบาทในปี 2568 เมื่อเทียบกับคู่แข่งอย่าง ‘Shopee’ ที่มีรายได้ 88,387 ล้านบาท และกำไร 2,757 ล้านบาทในปีเดียวกัน จะเห็นว่าแม้ ‘Shopee’ ยังมีรายได้สูงกว่า แต่ ‘TikTok Shop’ กลับทำกำไรได้มากกว่าแล้ว ขณะที่ ‘Lazada’ มีรายได้ 30,163 ล้านบาท และกำไร 1,459 ล้านบาท ด้านส่วนแบ่งตลาด ‘Shopee’ ยังคงครองอันดับ 1 ด้วยสัดส่วน 50% ตามด้วย ‘TikTok Shop’ ที่ 32% และ ‘Lazada’ ที่ 18% ตามข้อมูลจากรายงาน ‘Ecommerce in Southeast Asia 2026’ ของ ‘Momentum Works’ สะท้อนให้เห็นว่า ‘TikTok Shop’ กำลังกลายเป็นคู่แข่งสำคัญที่เข้ามาเปลี่ยนสมดุลการแข่งขันในตลาดอีคอมเมิร์ซไทย TikTok Shop โตแรง เพราะเปลี่ยนคนไถ่ฟีดให้กลายเป็นผู้ซื้อได้ ‘ป้อม-ภาวุธ พงษ์วิทยภานุ’ สมาชิกสภาผู้แทนราษฎรแบบบัญชีรายชื่อ พรรคประชาชน และรองประธานคณะกรรมาธิการการสื่อสาร โทรคมนาคม และดิจิทัลเพื่อเศรษฐกิจและสังคม ระบุผ่านเฟซบุ๊กว่า จุดแข็งสำคัญของ ‘TikTok Shop’ คือการมีฐานผู้ใช้งานที่เข้ามาดูคอนเทนต์เพื่อความบันเทิงอยู่แล้ว โดยทั่วไปแพลตฟอร์มอีคอมเมิร์ซต้องลงทุนด้านการตลาด เพื่อดึงคนเข้ามาซื้อสินค้า ขณะที่ ‘TikTok"
+  },
+  {
+   "source": "Wired",
+   "title": "AI Kids Toys Are Close to Extinction This Christmas",
+   "url": "https://www.wired.com/story/ai-kids-toys-are-close-to-extinction-this-christmas/",
+   "published": "2026-12-04T11:00:00+00:00",
+   "summary": "The dominoes are falling for AI kids’ toys ahead of the Christmas shopping season, at least in their current form. This week, Amazon removed AI toys from brands including Alilo, Curio, Ebloma, GoLabs, Miko, and Ropet from its US online storefront and announced new prescreening safety guidelines for the product category. In late November, New York governor Kathy Hochul signed a bill imposing a five-year pause on AI toys, following a similar four-year moratorium in California on AI toys for kids under 16 that Governor Gavin Newsom signed in September. Major retailers, including Macy’s, Target, and Walmart, also committed in November to remove specific problematic chatbot toys and teddies from their shelves. AI toys are in trouble. The bans and delistings follow tests by the Public Interest Research Group (PIRG), NBC News, and campaign groups showing that many AI-powered talking toys, stuffed teddies, and chatbot robots feature age-inappropriate, sexual, and dangerous content , not to mention always-on audio recording and cameras that further fuel privacy and security concerns. The AI toys, marketed to children as young as 3 years old, are super-accessible and offer a wide range of fe"
+  },
+  {
+   "source": "Wired",
+   "title": "AI-Generated Math Is Littered With Problems. Humans Are Trying to Fix It With AI",
+   "url": "https://www.wired.com/story/ai-generated-math-problems-humans-fix-it/",
+   "published": "2026-12-04T10:30:00+00:00",
+   "summary": "OpenAI unleashed a flood of AI-generated math in October when it released 700-odd papers. Somewhat helpfully to inundated mathematicians, the company also published code files that could help verify some of the math. In the months since the release, though, it’s become clear that a lot of this AI-generated code doesn’t correspond with the claims in the accompanying natural language papers. The code that is correct has also proven challenging for humans to follow. Now, a group of researchers has developed a system to try to cut down on inconsistencies and improve readability, all in a bid to make machine math more trustworthy. “People don't fully understand the widespreadness of this problem,” ETH Zurich computer science professor Martin Vechev says of AI math inconsistencies, which his group has identified across publications by OpenAI, startup Axiom Math, and 29 other AI-assisted math proofs they audited. These are mostly mismatches between the method laid out by the paper and the actual logic conducted in the code, which means the problem is still solved but in a different way than the paper suggests. More consequentially, the team found the code files sometimes don’t correctly s"
+  },
+  {
+   "source": "TechHub",
+   "title": "เกมเมอร์ Borderlands 3 ช่วยนักวิทย์แกะ DNA พบเบาะแสโรคลำไส้",
+   "url": "https://www.techhub.in.th/unraveling-the-mystery-of-inflammatory-bowel-disease-in-borderlands-3/",
+   "published": "2026-12-04T10:13:44+00:00",
+   "summary": "นักวิทย์ดึง 20,000 เกมเมอร์ Borderlands 3 เล่นมินิเกมเรียงบล็อกสอน AI แกะรหัส DNA แบคทีเรีย จนพบเบาะแสตัวการโรคลำไส้อักเสบเรื้อรัง ใครว่าการเล่นเกมเป็นเรื่องไร้สาระคงต้องคิดใหม่แล้วล่ะนะ เมื่อทีมนักวิทยาศาสตร์จากมหาวิทยาลัยแคลิฟอร์เนีย ซานดิเอโก และมหาวิทยาลัยแม็กกิลล์ ได้ดึงพลังสมองของเหล่าเกมเมอร์จากเกม Borderlands 3 มาร่วมไขความลับทางการแพทย์ จนสามารถระบุตัวการสำคัญที่อาจอยู่เบื้องหลังโรคลำไส้อักเสบเรื้อรัง ซึ่งเป็นภาวะอักเสบที่เกิดขึ้นกับลำไส้เล็กและลำไส้ใหญ่ได้สำเร็จ เบื้องหลังการค้นพบครั้งนี้เกิดจากการผสาน 3 พลังเข้าด้วยกัน ได้แก่ วิทยาศาสตร์ภาคพลเมือง หรือ Citizen Science เทคโนโลยี AI และเกมออนไลน์แบบผู้เล่นหลายคน ผ่านโครงการที่ชื่อว่า Borderlands Science ซึ่งถูกสอดแทรกไว้เป็นมินิเกมแนวไขปริศนาภายในเกม Borderlands 3 ตั้งแต่ปี 2020 ในการไขปริศนา ปัญหาที่นักวิทย์แก้ไม่ตกคือ ในลำไส้คนเรามีแบคทีเรียมหาศาล (ประมาณ 38 ล้านล้านตัว) ซึ่งนักวิทย์อยากเอา DNA ของพวกมันมาวางเทียบกันเพื่อหาว่าตัวไหนคือตัวร้ายที่ทำให้ลำไส้อักเสบ แต่ปัญหาคือ คอมพิวเตอร์ปกติจัดเรียง DNA พวกนี้ได้ไม่ค่อยแม่น ส่วนจะให้นักวิทย์มานั่งแก้ด้วยมือทีละอันก็ทำไม่ไหวเพราะข้อมูลมันเยอะเกินไป นักวิจัย เลยเปลี่ยนงานวิจัยให้เป็นมินิเกม ในแบบคนเล่นไม่ต้องรู้เรื่องวิทยาศาสตร์เลย ทีมวิจัยเลยไปร่วมมือกับเกม Borderlands 3 เอา"
+  },
+  {
+   "source": "TechHub",
+   "title": "ต้องอยู่ในกรอบ เอนจิ้นช่วยเกมสร้างดัง ใช้กฎคุม AI ช่วยเขียนโค้ด",
+   "url": "https://www.techhub.in.th/stay-within-the-framework-vibe-coding-gamemaker/",
+   "published": "2026-12-04T10:10:55+00:00",
+   "summary": "[ใช้ได้..แต่] หากพูดถึงเอนจิน (Engine) หรือโปรแกรมช่วยสร้างเกมดังในที่นี้ หลายคนคงนึกถึง Unity หรือ Unreal Engine ไม่ก็ RPG Maker ที่นิยมสร้างเกมอินดี้มากมาย ล่าสุดมี Engine ดังอย่าง ‘GameMaker’ ประกาศใช้กฏคุมการใช้ AI ช่วยเขียนโค้ดสร้างเกมโดยเฉพาะ หวังให้ใช้นักพัฒนาที่เป็นมนุษย์มากขึ้น กระแสการเขียนโค้ดโดยอาศัย AI หรือ “Vibe coding” นั้น กำลังก่อให้เกิดการถกเถียงอย่างดุเดือดในอุตสาหกรรมซอฟต์แวร์ และล่าสุดก็ส่งผลกับนักพัฒนาเกมบางส่วนด้วย โดยเฉพาะกลุ่มที่ทำงานเกี่ยวกับ Engine ซึ่งล่าสุดทาง GameMaker ได้ออกมาเคลื่อนไหวแล้ว GameMaker เป็น Engine สำหรับสร้างเกมอินดี้่โดยเฉพาะ ที่มีผลงานดังอย่าง Hotline Miami , World of Horror , Nidhogg , Hyper Light Drifter และ Undertale โดยล่าสุดทางทีมพัฒนาได้ตัดสินใจคุมเข้มการใช้ Vibe coding มากขึ้น “เราเชื่อว่านักพัฒนาที่เป็นมนุษย์ ควรอยู่แถวหน้าของการพัฒนาซอฟต์แวร์ ทั้งการเขียนโค้ดร่วม ควรผ่านสายตาของมนุษย์เสมอ” Russell Kay หัวหน้าฝ่ายพัฒนาของ GameMaker หนึ่งในข้อบังคับใหม่ ก็มีหัวข้อน่าสนใจเช่น ห้ามใช้ข้อความที่สร้างโดย AI ในการสื่อสารระหว่างมนุษย์ต่อมนุษย์ และไม่อนุญาตให้ AI Agent ส่งโค้ดในนามของผู้ใช้ พร้อมห้ามใช้โมเดลภาษาขนาดใหญ่ (LLM) สร้างส่วนประกอบที่มีนัยสำคัญ ของโค้ดที่ส่งมาร่วมพัฒนา GameMaker โค้ดที่ยาวเกินกว่า 15 บรรทัด โปรแกรมเมอร์ควรเข"
+  },
+  {
+   "source": "TechHub",
+   "title": "AiPASS 3.0 แจก API ฟรี 50,000 สิทธิ์ รันบนชิป NVIDIA B300",
+   "url": "https://www.techhub.in.th/50000-free-slots-aipass-partners-with-nvidia-to-let-thais-try-building-ai-applications/",
+   "published": "2026-12-04T10:07:03+00:00",
+   "summary": "DE จับมือ NVIDIA เปิด AiPASS 3.0 แจก API ฟรี 3 เดือน สูงสุด 10 ล้าน Tokens/วัน สำหรับคนไทย 15 ปีขึ้นไป สมัคร 4–31 ม.ค. 2570 กระทรวงดิจิทัลเพื่อเศรษฐกิจและสังคม จับมือ NVIDIA เปิดตัว AiPASS 3.0 Developer Route เพื่อผลักดันคนไทยให้ข้ามขั้นจากการพิมพ์ Prompt ในหน้าต่างแชต สู่การเป็นนักพัฒนาที่เชื่อมต่อ API สร้างแอปพลิเคชันใช้งานจริง เช่น เว็บสรุปโน้ตประชุมแบบกดปุ่มเดียวจบ นับเป็นการเติมจิ๊กซอว์ชิ้นสุดท้ายต่อจาก AiPASS 1.0 และ 2.0 ที่เน้นการใช้งานระดับผู้ใช้ทั่วไปครับ จุดขายสำคัญคือโครงสร้างพื้นฐานแบบ Sovereign AI ที่ประมวลผลในประเทศไทยผ่านบริการของ Freyr บนชิป NVIDIA B300 รองรับโมเดลเปิดอย่าง DeepSeek Flash และ NVIDIA Nemotron โดยมีเงื่อนไขหลักสำหรับคนไทยอายุ 15 ปีขึ้นไปคือ สิทธิ์และโควตา มีทั้งหมด 50,000 สิทธิ์ (1 บัญชีต่อ 1 คีย์) ใช้ฟรี 3 เดือน (1 ก.พ. – 30 เม.ย. 2570) สูงสุด 10 ล้าน Tokens ต่อวัน ลงทะเบียนผ่าน aipass.go.th (ยืนยันตัวตนด้วยแอปทางรัฐ หรือ ThaID) เรียนคอร์ส Developer Route ให้ครบ และกรอกแบบฟอร์มขอคีย์ระหว่างวันที่ 4 – 31 มกราคม 2570 ต่อยอด Hackathon โดยจะจัดแข่งเดือนพฤษภาคม 2570 ชิงเงินรางวัลรวม 180,000 บาท ผู้ผ่านรอบคัดเลือกจะได้ Max Key อัปเกรดเป็น 30 ล้าน Tokens ต่อวัน พร้อมปลดล็อกโมเดลภาษา GLM, สร้างภาพ Seedream และสร้างวิดีโอ Seedance ส่วนหนึ่งก็ต้องยอมรับว่า AiP"
+  },
+  {
+   "source": "Techsauce",
+   "title": "Google เปิดตัว Pillowfort เครื่องมือสร้างเกม 2D และ 3D ด้วย AI",
+   "url": "https://techsauce.co/ai/-google-pillowfort-ai-game-creation-tool",
+   "published": "2026-12-04T10:00:03+00:00",
+   "summary": "Google เปิดตัว Pillowfort เครื่องมือสร้างเกม 2D และ 3D ด้วย AI Google Labs เปิดตัว Pillowfort เครื่องมือทดลองบนเว็บสำหรับสร้างเกม 2D และ 3D ที่เล่นได้จริง สร้างบนโมเดลตระกูล Gemini 4 ผู้ใช้เริ่มได้จากไอเดีย ภาพวาด หรือเกมของคนอื่น แล้ว AI จะช่วยเขียนโค้ดและเตรียมองค์ประกอบในเกมให้ ผู้สร้างจึงมีเวลาไปคิดเรื่องวิธีเล่น จังหวะเกม งานภาพ และความสนุก Elliott Breece ผู้จัดการผลิตภัณฑ์ของ Google Labs บอกว่าเครื่องมือนี้ออกแบบมาให้คนกับ AI ร่วมกันสร้างเกม ไม่ใช่ให้ AI ทำแทนทั้งหมด Pillowfort ต่างจากเครื่องมือทำเกมตัวอื่นของ Google อย่างไร ? Google กำลังพัฒนาเครื่องมือสร้างเกมด้วย AI หลายตัวพร้อมกัน เพราะคนทำเกมแต่ละคนทำงานไม่เหมือนกัน Playground ที่เปิดตัวก่อนหน้านี้ ให้ผู้ใช้พิมพ์บอกว่าอยากได้เกมแบบไหน แล้วระบบสร้างให้โดยไม่ต้องเขียนโค้ด ส่วน Pillowfort เหมาะกับคนที่อยากลงมือคุมรายละเอียดเอง ทั้งกลไกเกม ภาพ และการปรับแก้ทีละจุด ฟีเจอร์ที่ 1 : เริ่มจากไอเดียหรือภาพวาดของตัวเอง ถ้ายังไม่รู้จะเริ่มอย่างไร ระบบจะถามทีละข้อ ตั้งแต่คอนเซปต์ วิธีเล่น กลุ่มผู้เล่น ไปจนถึงสไตล์ภาพ ถ้ามีงานของตัวเองอยู่แล้ว ก็อัปโหลดภาพวาดมือหรือไฟล์ภาพที่ออกแบบไว้มาใช้ในเกมได้ Google ระบุว่าจะไม่นำภาพที่อัปโหลดไปเทรนโมเดล ฟีเจอร์ที่ 2 : แก้เกมได้ด้วยการวงบนหน้าจอ ระหว่างทดลองเล่น ผู้สร้างหยุดเกมได้ แล้ววงกลม วาด ห"
+  },
+  {
+   "source": "TechHub",
+   "title": "เจาะลึก 5G SA ไทยใช้แค่ 11% ทำไมต้องเร่งปลดล็อกรับยุค AI",
+   "url": "https://www.techhub.in.th/a-deep-dive-into-5g-sa-thailands-11-adoption-rate-why-we-must-accelerate-unlocking-its-potential-for-the-ai-era/",
+   "published": "2026-12-04T09:54:24+00:00",
+   "summary": "5G ไทยครอบคลุมกว่า 95% แต่ใช้ 5G SA แค่ 11% เจาะคอขวดคลื่นความถี่ โอกาส Network Slicing และทางรอดเศรษฐกิจไทยในยุค AI หากมองจากตัวเลขผิวเผิน ประเทศไทยถือเป็นหนึ่งในผู้นำด้านโครงสร้างพื้นฐานดิจิทัลของภูมิภาคเอเชียตะวันออกเฉียงใต้ จากรายงาน Digital Thailand ฉบับล่าสุดของอีริคสัน (Ericsson) เปิดเผยว่า ปัจจุบันเครือข่าย 5G ในไทยครอบคลุมประชากรมากกว่า 95% แล้ว ขณะที่พฤติกรรมการบริโภคอินเทอร์เน็ตของคนไทยก็ร้อนแรงติดอันดับต้น ๆ ของโลก โดยมีปริมาณการใช้ดาต้าเฉลี่ยสูงถึง 36 GB ต่อสมาร์ตโฟนต่อเดือน สูงกว่าค่าเฉลี่ยโลกที่อยู่ราว 22 GB อย่างชัดเจน ทว่าภายใต้ภาพความสำเร็จนี้ กลับซ่อนช่องว่างสำคัญที่อาจกลายเป็นจุดอ่อนในอนาคต เพราะสัดส่วนการใช้งาน 5G Standalone (5G SA) หรือเครือข่าย 5G แท้เต็มรูปแบบในประเทศไทยยังมีอยู่เพียง 11% เท่านั้น ความท้าทายนี้จะยิ่งชัดเจนขึ้นเมื่อมองไปข้างหน้า โดยอีริคสันคาดการณ์ว่าภายในปี พ.ศ. 2573 ผู้บริโภคไทยถึง 41% จะใช้งาน Multimodal AI หรือ AI ที่ประมวลผลทั้งภาพ เสียง ข้อความ และเซนเซอร์พร้อมกันในชีวิตประจำวัน และภายในปี พ.ศ. 2574 ยอดผู้ใช้บริการ 5G ในไทยจะพุ่งแตะ 94 ล้านราย ซึ่งไม่ได้มาจากจำนวนประชากรที่เพิ่มขึ้น แต่เกิดจากการที่คนหนึ่งคนเชื่อมต่ออุปกรณ์อัจฉริยะหลายชิ้นพร้อมกัน ทั้งสมาร์ตวอตช์ แว่นตาอัจฉริยะ ไปจนถึงเครื่องใช้ไฟฟ้าในบ้าน ส่งผลให้ปริมาณการใช้ดาต้าพุ่งข"
+  },
+  {
+   "source": "TechHub",
+   "title": "จีนจับตา คัดกรองละครสั้น AI ต้องได้ตามมาตรฐาน",
+   "url": "https://www.techhub.in.th/china-mandates-that-ai-generated-short-dramas-meet-specific-standards/",
+   "published": "2026-12-04T09:42:16+00:00",
+   "summary": "คัดกรองเนื้อหา ยกระดับละครสั้นให้ได้มาตรฐาน สำนักงานวิทยุและโทรทัศน์แห่งชาติจีน (NRTA) ได้กำหนดมาตรการสำคัญ 8 ประการเพื่อยกระดับอุตสาหกรรมละครสั้นออนไลน์ (micro-drama) เพื่อแก้ไขเนื้อหาที่หยาบคายและการมุ่งเน้นความบันเทิงจนเกินพอดี หลายปีที่ผ่านมาละครสั้นออนไลน์ ที่ผลิตขึ้นด้วย AI เพื่อรับชมผ่านหน้าจอโทรศัพท์มือถือเป็นหลัก มีจำนวนผู้ใช้งานสะสมทั่วประเทศมากกว่า 850 ล้านคน โดยมูลค่าตลาดของอุตสาหกรรมนี้คาดว่าจะสูงกว่า 1 แสนล้านหยวน ส่วนใหญ่เรื่องราวจะคล้าย ๆ กัน เป็นเนื้อหาที่หยาบคายและเป็นอันตราย ซึ่งรวมถึงเนื้อหาที่ส่งเสริมการอวดอ้างความมั่งคั่ง ความสัมพันธ์ที่ไม่เหมาะสมและสร้างความรุนแรงที่เกินจริง ที่เข้าข่ายผิดกฎไปแล้วกว่า 195,000 เรื่อง จึงทำให้ NRTA เพิ่มความเข้มงวดในการตรวจสอบเนื้อหาที่เกี่ยวข้องกับเยาวชน ปรับปรุงมาตรการคุ้มครองผู้ชมที่เป็นเด็ก และรวมถึงจัดให้มีโหมดการใช้งานเฉพาะสำหรับเยาวชนอีกด้วย เพื่อป้องกันการรับชมที่มากเกินไป จะปรับอัลกอริทึมในการแนะนำเนื้อหา และเพิ่มการแจ้งเตือนให้ผู้ใช้งานหยุดพักบ้าง และบังคับให้ผลงานที่ใช้ AI ต้องส่งหลักฐานแสดงที่มาของการผลิต เช่น รายการสินทรัพย์และชุดคำสั่ง Prompt จะต้องมีใบอนุญาตก่อนสร้างจริง ที่มา : theguardian #ละครสั้น #AI #TechhubUpdate The post จีนจับตา คัดกรองละครสั้น AI ต้องได้ตามมาตรฐาน appeared first on techhub ."
+  },
+  {
+   "source": "TechHub",
+   "title": "อังกฤษสั่งแบน แว่นตาอัจฉริยะ หวั่นเรื่องความปลอดภัย",
+   "url": "https://www.techhub.in.th/uk-bans-smart-glasses-over-safety-concerns/",
+   "published": "2026-12-04T09:32:28+00:00",
+   "summary": "อังกฤษกังวลด้านความปลอดภัย สั่งห้ามไม่ให้ใส่แว่นตาอัจฉริยะ (Smart Glasses) เข้าพื้นที่ของรัฐสภาตั้งแต่วันที่ 7 ธันวาคมเป็นต้นไป เพื่อป้องกันความเสี่ยงและการแอบบันทึกภาพหรือเสียงโดยไม่ได้รับอนุญาต การสั่งห้ามของรัฐสภาในครั้งนี้เกิดขึ้นท่ามกลางกระแสเรียกร้องจากหลายฝ่าย ให้มีการจำกัดการจำหน่ายแว่นตาอัจฉริยะ โดยพรรค Liberal Democrats โต้แย้งว่าอุปกรณ์เหล่านี้ก่อให้เกิดภัยคุกคามต่อความเป็นส่วนตัว รวมถึงความปลอดภัยของสตรีและเด็ก โฆษกของรัฐสภากล่าวว่า “ภายหลังการหารือร่วมกันระหว่างสภาทั้งสองแห่งของรัฐสภา ได้มีมติห้ามใช้อุปกรณ์สวมใส่ที่มีกล้องถ่ายภาพภายในอาคารรัฐสภา” กฎนี้จะครอบคลุมไปถึงเข็มกลัดติดเสื้อที่มีกล้องในตัวและหูฟังบางรุ่น ส่วนโทรศัพท์มือถือและ Smartwatch จะยังคงได้รับการยกเว้น ปัจจุบันแว่นตาอัจฉริยะคือแว่นตาที่มาพร้อมฟังก์ชันการทำงานคล้ายกับสมาร์ทโฟน เช่น การฟังเพลง การรับสายโทรศัพท์ หรือการสอบถามข้อมูลจาก AI นอกจากนี้ อุปกรณ์ดังกล่าวยังสามารถใช้บันทึกวิดีโอผู้อื่นโดยที่พวกเขาไม่รู้ตัว ซึ่งคุณสมบัตินี้ทำให้แว่นตามีกระแสในเชิงลบ ยกตัวอย่างเช่นแว่นตาอัจฉริยะที่ผลิตโดย Meta จะพัฒนาเทคโนโลยีปิดการทำงานของไฟสัญญาณเวลาเปิดใช้งานกล้อง ยิ่งทำให้เป็นปัญหาเรื่องละเมิดความเป็นส่วนตัวได้ แมตต์ เวสเทิร์น สมาชิกสภาผู้แทนราษฎรจากพรรคแรงงานในอังกฤษ ยังอยากขยายขอบเขตการห้ามใช้แว่นตาอัจฉริยะในสถา"
+  },
+  {
+   "source": "TechHub",
+   "title": "ฟีเจอร์ใหม่ ซัมซุงเรียนรู้การใช้งาน ขึ้นแจ้งเตือนให้ชาร์จแบต",
+   "url": "https://www.techhub.in.th/samsung-has-a-new-feature-a-notification-prompting-you-to-charge-your-battery/",
+   "published": "2026-12-04T09:27:43+00:00",
+   "summary": "อุปกรณ์ในซีรีส์ Samsung Galaxy S26 เพิ่งได้รับอัปเดต One UI 9.5 เวอร์ชันเบต้าในหลายภูมิภาค โดยมีรายงานว่า One UI 9.5 เบต้านี้มาพร้อมฟีเจอร์ใหม่ๆ รวมถึงการปรับปรุงแถบการแจ้งเตือน (Notification Pill) ทีมงานจาก Android Authority ได้พบฟีเจอร์ดังกล่าวภายในโค้ดของแอป Device Care บน One UI 9.5 โดยฟีเจอร์นี้จะคอยแจ้งเตือนให้ผู้ใช้ชาร์จโทรศัพท์ เมื่อระบบตรวจพบว่าแบตเตอรี่เหลือประมาณ 20-30% , ลืมชาร์จตามเวลาปกติที่เคยทำเป็นประจำ หรือมีปริมาณแบตไม่เพียงพอสำหรับการใช้งาน ในกิจกรรมหรือธุระที่จะเกิดขึ้นในเร็วๆ นี้ ระบบแจ้งเตือนการชาร์จแบบอัจฉริยะใน One UI 9.5 จะเรียนรู้พฤติกรรมการชาร์จในแต่ละวันของผู้ใช้ และคอยเตือนเมื่อถึงเวลาที่กำหนดซึ่งระบบจะคอยติดตามรูปแบบการชาร์จของผู้ใช้เป็นเวลาประมาณ 4 สัปดาห์ การแจ้งเตือนจะปรากฏขึ้นที่ด้านบนของแอปการตั้งค่า (Settings) โดยอาจระบุรายละเอียดด้วยว่าแบตเตอรี่ที่เหลืออยู่สามารถใช้งานได้อีกนานเท่าไร และหากเปิดโหมดประหยัดพลังงานจะช่วยยืดระยะเวลาการใช้งานออกไปได้อีกนานแค่ไหน ฟีเจอร์ดังกล่าวทำงานร่วมกับ Galaxy AI ด้วยการตรวจสอบข้อมูลจากปฏิทินของผู้ใช้ หากมีกิจกรรมต่างๆ เช่น การออกกำลังกาย การประชุม การชมภาพยนตร์ หรือเหตุการณ์อื่น ๆ ที่กำลังจะมาถึง ในขณะที่แบตเตอรี่เหลืออยู่น้อย ระบบจะปรับเปลี่ยนการแจ้งเตือนให้เหมาะสมกับสถานการณ์นั้นๆ ปัจจุบันฟีเจอร์นี้อยู่ระหว่างก"
+  },
+  {
+   "source": "TechHub",
+   "title": "เรียนฟรี ฝึกเขียน Prompt ให้ AI เป็นผู้ช่วยทำงาน",
+   "url": "https://www.techhub.in.th/turn-ai-into-your-personal-assistant-with-notebooklm/",
+   "published": "2026-12-04T09:23:46+00:00",
+   "summary": "แม่โจ้เปิดคอร์สเรียนฟรี ศึกษาแนวคิดและการใช้งาน NotebookLM เพื่อจัดการและวิเคราะห์ข้อมูล เปลี่ยน AI ให้เป็นเพื่อนคู่คิดเพื่อทำงานได้ง่ายขึ้น ทุกคนสามารถนำมาประยุกต์ใช้ในการออกแบบกิจกรรมการเรียนรู้และสนับสนุนงานวิจัย เช่น การสรุปและเปรียบเทียบเอกสาร การค้นหาช่องว่างงานวิจัย และการสร้างสื่อหรือเครื่องมือช่วยเรียนรู้ พร้อมฝึกเขียน Prompt ตรวจสอบความถูกต้องของคำตอบและแหล่งอ้างอิง ตลอดจนคำนึงถึงจริยธรรมในการใช้ AI เปิดให้ลงทะเบียนเรียนโดยไม่เสียค่าใช้จ่าย และเมื่อเรียนจบตามเงื่อนไขสามารถขอรับ Certificate of Completion ได้ เปลี่ยน AI ให้เป็นเพื่อนคู่คิดและผู้ช่วยวิจัยส่วนตัวด้วย NotebookLM (2 ชั่วโมง) ทางไปเรียน >> mjumooc เนื้อหาที่น่าสนใจ -เริ่มต้นใช้งาน NotebookLM และจัดการแหล่งข้อมูล -การสร้างสื่อและกิจกรรมการเรียนรู้ด้วย NotebookLM Studio -การสรุปและเปรียบเทียบข้อมูล -การสร้างสื่อมัลติมีเดีย -การปรับแต่ง NotebookLM Chat และการเขียน Prompt ด้วยหลัก ROLE–GOAL–TONE นอกจากเนื้อหาที่แนะนำไปแล้วยังมีคอร์สด้านคอมพิวเตอร์และเทคโนโลยี อีกมากมายให้ได้อัปสกิลกัน จิ้มลิ้งก์เลย >> techhub #NotebookLM #AI #เรียนฟรี #TechhubUpdate The post เรียนฟรี ฝึกเขียน Prompt ให้ AI เป็นผู้ช่วยทำงาน appeared first on techhub ."
+  },
+  {
+   "source": "Blognone",
+   "title": "Android 17 เพิ่มฟีเจอร์ปรับค่าสีในธีมได้ละเอียดขึ้น, เปิดใช้ Auracast แล้ว",
+   "url": "https://www.blognone.com/node/152314",
+   "published": "2026-12-04T07:24:24+00:00",
+   "summary": "Android 17 เพิ่มฟีเจอร์ปรับค่าสีในธีมได้ละเอียดขึ้น, เปิดใช้ Auracast แล้ว Body กูเกิลปล่อยอัพเดตฟีเจอร์ให้ Android 17 รอบเดือนธันวาคม 2026 เป็นฟีเจอร์ฝั่งผู้ใช้งาน คนละส่วนกับ Android 17 QPR2 ที่เป็นฟีเจอร์ของตัว OS/สำหรับนักพัฒนา แต่ออกมาพร้อมกัน ปรับค่าสีได้ละเอียดขึ้น สำหรับคนจริงจังกับการปรับแต่งธีม เวอร์ชันนี้ได้แถบ color hues มาให้จิ้มเองได้เลย แถมยังปรับค่าแสดงผลสีในภาพรวมได้ 4 แบบคือ natural, soft, bright, bold รองรับ Auracast หรือฟีเจอร์การกระจายสัญญาณเสียงให้อุปกรณ์ Bluetooth หลายๆ ชิ้นมาฟังพร้อมกัน ด้วยการแสกน QR หรือแตะ NFC ควบคุมอุปกรณ์ช่วยฟัง (hearing aid) ได้จากหน้าล็อคสกรีน และสั่งด้วยเสียงผ่าน Gemini ได้ ฟีเจอร์ด้านความปลอดภัยระดับสูง เช่น บังคับให้ไม่เชื่อมต่ออัตโนมัติกับ Wi-Fi ที่ไม่ปลอดภัย, บังคับให้ต้องปลดล็อคหน้าจอก่อนเชื่อมต่อ USB หน้าการต่อเน็ตใน Quick Settings ของหน้าล็อคสกรีน สามารถตั้งค่าไม่ให้เปลี่ยนค่าเน็ตได้จนกว่าจะปลดล็อคเครื่อง ช่วยแก้ปัญหาโดนขโมยมือถือ แล้วโจรปิดเน็ตเพื่อไม่ให้ตามรอยได้ ที่มา - Google , Google 🔐 Oh, and one more handy security upgrade: Android 17 QPR2 adds the ability to lock Quick Settings connectivity! With this new setting, you can require your device to be unlocked to change Wi-Fi, Bluetooth, Airplane mode, or mobile data tiles"
+  },
+  {
+   "source": "Blognone",
+   "title": "Facebook ออกกฎใหม่ คอนเทนต์ AI สมจริงต้องแปะป้าย AI ถ้าโดนจับได้อาจถูกลด Reach",
+   "url": "https://www.blognone.com/node/152313",
+   "published": "2026-12-04T07:16:15+00:00",
+   "summary": "Facebook ออกกฎใหม่ คอนเทนต์ AI สมจริงต้องแปะป้าย AI ถ้าโดนจับได้อาจถูกลด Reach Body Facebook ประกาศนโยบายใหม่สำหรับคอนเทนต์ที่สร้างด้วย AI \"สมจริง\" (realistic AI content) ทั้งภาพ วิดีโอ เสียง หากเจ้าของโพสต์ไม่ยอมแปะป้ายว่าสร้างด้วย AI แล้วโดนระบบตรวจจับได้ จะโดนลดค่า reach ในการมองเห็น Facebook อธิบายเหตุผลว่าเพื่อป้องกันไม่ให้คนเข้าใจผิดว่า คอนเทนต์ AI เหล่านี้เป็นของจริง ผู้สร้างเนื้อหาจำเป็นต้องแปะป้าย AI label ตั้งแต่ตอนโพสต์ โดยการแปะป้ายว่า AI label ด้วยตัวเองจะไม่โดนลด reach แต่หากไม่ยอมแปะ แล้วถูกตรวจจับภายหลัง ตัวเพจหรือโปรไฟล์อาจโดนลด reach ได้ นโยบายนี้จำกัดเฉพาะคอนเทนต์ AI ที่สร้างเลียนแบบของจริงเท่านั้น หากใช้ AI ช่วยแก้ไขนิดๆ หน่อยๆ หรือแปลงภาพเป็นการ์ตูน ก็จะไม่จำเป็นต้องแปะป้าย AI label นโยบายอีกข้อที่ประกาศมาพร้อมกันคือ เพจบุคคลที่สร้างด้วย AI จะมีป้ายแบบใหม่ชื่อ AI-generated Page เขียนไว้ใต้ชื่อเพจให้เห็นกันชัดๆ เพื่อบ่งชี้ว่านี่คือบุคคลปลอม ที่มา - Facebook for Creators mk Fri, 04/12/2026 - 14:16"
+  },
+  {
+   "source": "Techsauce",
+   "title": "Bill Gates เตือนผู้นำ AI มีอำนาจแบบ ‘ไม่เคยมีมาก่อน’ รัฐต้องเข้ามาควบคุม",
+   "url": "https://techsauce.co/ai/-bill-gates-government-must-regulate-ai-companies",
+   "published": "2026-12-04T06:50:20+00:00",
+   "summary": "Bill Gates เตือนผู้นำ AI มีอำนาจแบบ ‘ไม่เคยมีมาก่อน’ รัฐต้องเข้ามาควบคุม Bill Gates ผู้ร่วมก่อตั้ง Microsoft ให้สัมภาษณ์กับนิตยสาร The Economist ซึ่งเผยแพร่เมื่อวันที่ 3 ธันวาคม 2026 เขาบอกว่าผู้นำบริษัท AI ในวันนี้มีอำนาจมากในระดับที่ “ไม่เคยมีมาก่อน” คนที่เขาพูดถึงคือ Dario Amodei แห่ง Anthropic, Sam Altman แห่ง OpenAI และ Elon Musk แห่ง SpaceXAI Gates เชื่อว่าในอนาคต เมื่อคนมองย้อนกลับมา จะต้องตะลึงว่าคนเพียงไม่กี่คนถืออำนาจไว้มากขนาดนี้ เขาจึงเรียกร้องให้รัฐบาลสหรัฐฯ กลับเข้ามากำกับดูแลบริษัทเทคโนโลยีเหล่านี้ ทำไมบริษัท AI ถึงคุมกันเองไม่ได้? ทุกวันนี้ การกำหนดทิศทางของ AI ส่วนใหญ่ยังอยู่ในมือของบริษัทผู้พัฒนาเอง แต่ละบริษัทตั้งกฎความปลอดภัยของตัวเอง และตัดสินใจเองว่าจะเปิดตัวเทคโนโลยีเมื่อไรและอย่างไร Gates มองว่าวิธีนี้ไม่พออีกต่อไป เขาบอกว่าการปล่อยให้ผู้นำบริษัทเทคฯ ดูแลกันเองไม่ใช่แผนที่ดีพอสำหรับอนาคตของ AI เพราะ “แต่ละบริษัทไม่ได้อยู่ในสถานะที่จะควบคุมเรื่องนี้ได้อีกแล้ว” Bill Gates อยากให้รัฐบาลทำอะไร? Gates ฝากถึงสภาคองเกรสสหรัฐฯ ให้ “เตรียมตัวให้พร้อม และทำความเข้าใจให้มากขึ้น” เรื่องการกำกับดูแล AI พูดง่าย ๆ คือ ผู้ออกกฎหมายต้องเข้าใจเทคโนโลยีนี้ให้มากพอ ก่อนจะถึงวันที่จำเป็นต้องใช้กฎหมายจริง ข้อเรียกร้องนี้ไม่ใช่เรื่องใหม่ ก่อนหน้านี้ Gates เคยเรียกร้องให้หน่วยงานกำ"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "Emerging Assets End Week on Sour Note as Traders Brace for Fed",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-04/emerging-market-stocks-slide-as-ai-doubts-grow-ahead-of-us-data",
+   "published": "2026-12-04T06:10:12+00:00",
+   "summary": "Emerging-market currencies fell Friday as a weaker-than-expected US jobs report did little to dent expectations for another Federal Reserve interest-rate hike next week. Stocks slumped as renewed concerns over the artificial intelligence trade rattled investors."
+  },
+  {
+   "source": "Techsauce",
+   "title": "อีก 5 ปี งานของคุณจะยังอยู่ไหม ? WEF สรุป Future of Jobs 2027 งานที่จะเพิ่มและลดลงถึงปี 2032",
+   "url": "https://techsauce.co/news/wef-future-of-jobs-2027-will-your-job-survive",
+   "published": "2026-12-04T03:51:14+00:00",
+   "summary": "อีก 5 ปี งานของคุณจะยังอยู่ไหม ? WEF สรุปงานที่จะเพิ่มและลดลงถึงปี 2032 ในวันที่ AI เข้ามาอยู่ในการทำงานแทบทุกวัน คำถามที่คนทำงานจำนวนมากสงสัยคือ งานที่ทำอยู่ทุกวันนี้จะยังอยู่ต่อไปหรือไม่ World Economic Forum ออกรายงานประจำปีในหัวข้อ Future of Jobs Report 2027 รายงานรวบรวมข้อมูลจากนายจ้างกว่า 1,500 ราย ซึ่งมีพนักงานรวมกันกว่า 24 ล้านคน ใน 28 อุตสาหกรรมจาก 55 ประเทศ เพื่อคาดการณ์ว่างานและทักษะที่องค์กรต้องการจะเปลี่ยนไปอย่างไรในช่วงปี 2027-2032 ตลาดงานจะเปลี่ยนไปแค่ไหน ? รายงานระบุว่า ภายในปี 2032 ตลาดงานจะเปลี่ยนไปรวม 23% ของการจ้างงานในปัจจุบัน งานใหม่ที่เกิดขึ้นคิดเป็น 15% หรือคิดเป็น 217 ล้านตำแหน่ง ขณะที่งานที่หายไปคิดเป็น 9% หรือคิดเป็น 128 ล้านตำแหน่ง หักลบแล้วจะมีงานเพิ่มขึ้นสุทธิ 89 ล้านตำแหน่ง ปัจจัยที่ส่งผลมากที่สุดคือ AI นายจ้าง 60% คาดว่า AI จะส่งผลต่อการเติบโตขององค์กรภายในปี 2032 AI เป็นทั้งปัจจัยที่สร้างงานใหม่และทำให้งานเดิมหายไปมากที่สุด แต่เมื่อหักลบกันแล้ว AI สร้างงานเพิ่มสุทธิเพียงราว 4 แสนตำแหน่ง รายงานคาดการณ์ว่า ปัจจัยที่อาจเพิ่มจำนวนงานได้มากที่สุดคือเรื่องประชากร ประชากรวัยทำงานที่เพิ่มขึ้นในบางประเทศจะช่วยสร้างงานเพิ่มสุทธิราว 11.2 ล้านตำแหน่ง ส่วนเรื่องพลังงานและสภาพภูมิอากาศคาดว่าจะสร้างงานเพิ่มสุทธิราว 10.1 ล้านตำแหน่ง ขณะที่ความตึงเครียดทางภูมิรัฐศาสต"
+  },
+  {
+   "source": "The Standard",
+   "title": "รักลับสะเทือนความมั่นคงสหรัฐฯ สรุปปมซักฟอก ‘เจนเซน หวง’ ชี้ชิป Nvidia ถูกลักลอบส่งจีน จ่อขยายวงสอบรัฐบาลทรัมป์",
+   "url": "https://thestandard.co/jensen-huang-nvidia-senate-hearing/",
+   "published": "2026-12-04T03:29:35+00:00",
+   "summary": "คณะกรรมาธิการการธนาคารของวุฒิสภาสหรัฐอเมริกาเปิดการซักฟอก เจนเซน หวง ( Jensen Huang ) ประธานเจ้าหน้าที่บริหาร (CEO) ของ Nvidia ในวันที่ 3 ธันวาคม ซึ่งใช้เป็นเวลานานกว่า 3 ชั่วโมง โดยตั้งคำถามต่อเขาในฐานะผู้นำบริษัทเทคโนโลยีที่มีความสำคัญต่อเศรษฐกิจและความมั่นคงแห่งชาติของสหรัฐฯ ประเด็นสำคัญ หวงยอมรับเชื่อว่ามีการลักลอบส่งชิป Nvidia ไปยังจีน Nvidia เริ่มสงสัย Megaspeed ตั้งแต่เมื่อไร? เปิดไทม์ไลน์สัมพันธ์ลับ แม้ Nvidia ระงับขายชิปให้ Megaspeed แล้ว ทำไมความสัมพันธ์ส่วนตัวจึงกลายเป็นประเด็นความมั่นคงแห่งชาติ? เปิดบทบาททรัมป์-แวนซ์ ผลักดันหวงกลับเป็น CEO การสอบสวนยังไม่จบ เตรียมขยายวงถึงรัฐบาลทรัมป์และบอร์ด Nvidia การให้การครั้งนี้นับเป็นครั้งแรกที่หวงต้องตอบข้อซักถามต่อสาธารณะในสภาคองเกรส หลังเกิดเรื่องอื้อฉาวอย่างความสัมพันธ์นอกสมรสกับ อลิซ หวง (Alice Huang) อดีตผู้บริหารบริษัท Megaspeed ในสิงคโปร์ ซึ่งถูกสงสัยว่า มีความเชื่อมโยงกับหน่วยข่าวกรองจีน จนนำไปสู่การลาออก ก่อนจะกลับเข้ามาดำรงตำแหน่งอีกครั้งใน 11 วันต่อมา หนึ่งในประเด็นสำคัญจากคำให้การ คือ การที่หวงยอมรับว่า มีการลักลอบนำคอมพิวเตอร์ที่ติดตั้งชิป AI ของ Nvidia เข้าสู่จีน หลังนี้เคยปฏิเสธรายงานข่าวเกี่ยวกับการลักลอบส่งออกชิปหลายครั้งในช่วงที่ผ่านมา นอกจากนี้ หวงยังเปิดเผยรายละเอียดและลำดับเหตุการณ์ความสัมพันธ์นอกสมรสกับอดีตผ"
+  },
+  {
+   "source": "Blognone",
+   "title": "Alibaba Cloud เปิดตัว Qwen4-35B-A3B ความสามารถเท่า Qwen3.8-Flash-Next แต่ขนาดเล็กลงเหลือ 1/3",
+   "url": "https://www.blognone.com/node/152311",
+   "published": "2026-12-04T03:19:42+00:00",
+   "summary": "Alibaba Cloud เปิดตัว Qwen4-35B-A3B ความสามารถเท่า Qwen3.8-Flash-Next แต่ขนาดเล็กลงเหลือ 1/3 Body Alibaba Cloud เปิดตัวโมเดลปัญญาประดิษฐ์ Qwen4-35B-A3B โมเดลขนาดเล็กที่เหมาะกับการรันในคอมพิวเตอร์ขนาดเล็กแต่ยังมีความสามารถสูง และเพิ่มประสิทธิภาพในแง่ราคาต่องาน พื้นฐานของโมเดลเป็น Qwen4 และออปติไมซ์เพื่อการรันด้วยระบบขนาดเล็ก เช่น n-gram embedding, 2B MTP และรองรับการตอบโดยไม่คิดก่อนตอบเพื่อประหยัดโทเค็น ค่าโทเค็นผ่าน Qwen Cloud ของ Qwen4-35B-A3B อยู่ที่ 0.06/0.36 ดอลลาร์ต่อล้านโทเค็นและค่าแคชอยู่ที่ 0.003 ดอลลาร์ต่อล้านโทเค็น นับว่าเป็นโมเดลระดับเดียวกับ Hy4 Flash อย่างไรก็ดี Artificial Analysis ประเมินต้นทุนต่องาน 0.55 ดอลลาร์ต่องานแพงกว่า Hy4 Flash ถึงเกือบสิบเท่าตัว ที่มา - HuggingFace: Qwen/Qwen4-35B-A3B lew Fri, 04/12/2026 - 10:19"
+  },
+  {
+   "source": "Techsauce",
+   "title": "Disrupt Health Impact Fund รุกตลาด HealthTech โลก 65 ล้านล้านบาท ลงทุนครึ่งทางใน 9 บริษัท สร้าง Potential Impact กว่า 570 ล้านคนทั่วโลก",
+   "url": "https://techsauce.co/news/disrupt-health-impact-fund-expands-global-healthtech",
+   "published": "2026-12-04T02:03:06+00:00",
+   "summary": "กองทุน Disrupt Health Impact Fund ประกาศความสำเร็จตลอด 2 ปีที่ผ่านมา ลงทุนในบริษัท HealthTech ระดับโลกแล้ว 9 บริษัท ตั้งเป้าสร้าง Potential Impact ต่อผู้คนกว่า 570 ล้านคนทั่วโลก การเติบโตของอุตสาหกรรม HealthTech ไม่ได้ขับเคลื่อนจากแค่สังคมสูงวัย แต่มาจากการก้าวกระโดดทางเทคโนโลยี ทั้ง AI, WearableTech และ DeepTech ที่พลิกโฉมวงการสุขภาพ อีกทั้งกระแสการมีสุขภาพดียืนยาว หรือ Healthspan และการตระหนักถึงความแตกต่างด้านสุขภาพของผู้หญิงในทุกช่วงชีวิต ซึ่งเปิดพื้นที่ใหม่ให้นวัตกรรมสุขภาพผู้หญิง โดย Grand View Research คาดตลาด Digital Health ทั่วโลกจะมีมูลค่าสูงถึง 65 ล้านล้านบาท ภายในปี 2576 ขณะเอเชียแปซิฟิกเติบโตเร็วที่สุดในโลก นับเป็นปัจจัยหนุนให้กองทุนเดินหน้าเฟ้นหานวัตกรรม DeepTech เพื่อลงทุนเพิ่มอีก 3 - 5 บริษัทเข้าพอร์ตในปี 2570 โดยมีเครือข่ายผู้ร่วมลงทุนเชิงกลยุทธ์ร่วมขับเคลื่อนการสร้างระบบนิเวศ HealthTech พร้อมเร่งสร้างผลกระทบเชิงบวกด้านสุขภาพให้กับสังคม นายกระทิง พูนผล ประธานกองทุน Disrupt Health Impact Fund กองทุน 500 TukTuks และ ORZON Ventures เปิดเผยว่า ตั้งแต่เปิดตัวกองทุนเมื่อต้นปี 2567 กองทุนได้เฟ้นหาสตาร์ทอัพ HealthTech ทั่วโลกกว่า 4,600 ราย คัดกรองเชิงลึกเหลือ 403 ราย และตัดสินใจลงทุนแล้ว 9 บริษัท ตามแผนการดำเนินงานของกองทุนในระยะ 3 - 5 ปี สะท้อนโอกาสและศักยภาพของอุตสาหกรรม"
+  },
+  {
+   "source": "TechCrunch",
+   "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
+   "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
+   "published": "2026-12-04T00:35:52+00:00",
+   "summary": "Senators questioning Nvidia CEO Jensen Huang pulled no punches on Thursday as they repeatedly accused the executive of compromising national security in pursuit of profits and leveraging his political connections to evade accountability. Huang appeared visibly rattled during three hours of scathing questioning. Huang has been under scrutiny since it came to light that he had been having an affair with Alice Huang, a former Megaspeed executive and alleged Chinese spy. Megaspeed is under federal investigation for suspected AI chip diversion to China. The hearing with the Senate Banking, Housing, and Urban Affairs Committee centered on whether Nvidia chips were diverted to China through smuggling, third-country intermediaries, or remote computing arrangements. Senators from both parties also scrutinized Huang’s relationship with President Donald Trump and the credibility of his testimony, pressing the executive on what Nvidia knew, when it knew it, and whether its controls were adequate. This was Huang’s second appearance in front of Congress this week. On Tuesday, he was grilled by key members of the House Foreign Affairs Committee and the House Select Committee on China for nearly 1"
+  },
+  {
+   "source": "TechCrunch",
+   "title": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
+   "url": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/",
+   "published": "2026-12-04T00:14:12+00:00",
+   "summary": "Nvidia CEO Jensen Huang misled lawmakers in sworn testimony about chip smuggling into China, the ranking Democratic member of the Banking Committee said after Thursday’s hearing. “Jensen Huang, in my view, demonstrably lied to Congress,” Senator Elizabeth Warren told a reporter for MS NOW. “That is a felony.” Warren said she would talk to her fellow committee members about referring the embattled chief executive to the Department of Justice for prosecution. It’s not clear whether the committee would support such a referral, at least until Democrats take over the chamber in January, when Warren is expected to lead the panel. Even then, the referral would be to the Trump administration’s Department of Justice, which has repeatedly said it is not investigating Nvidia. It’s also not clear which statements Warren was referring to when she said that Huang perjured himself. During the hearing, she suggested that Huang had knowledge of efforts to smuggle Nvidia chips into China when he publicly denied that any such activity was happening, both in 2025 and as recently as two months ago. Warren: You’re under oath now, so tell me: Were Nvidia’s chips in fact being diverted to China when you m"
+  },
+  {
+   "source": "OpenAI",
+   "title": "Sierra completes 3 months of work in 2 days with Codex",
+   "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+   "published": "2026-12-04T00:00:00+00:00",
+   "summary": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more. To build role-based access control vs. an estimated 3 months without Codex Sierra ⁠ (opens in a new window) builds AI agents that help companies like DIRECTV and Rocket Mortgage deliver better customer experiences and grow their businesses. To put the same technology to work internally, Sierra built an AI platform called Pinecone to help transform employees’ everyday work. Allen Chen, an engineer on Sierra’s AI Acceleration team, and his colleagues used Codex ⁠ both to build Pinecone and to handle employees’ tasks within it. Three months after Pinecone’s internal launch, more than 90% of Sierra was using it. Sierra knew how much work goes into building an agent harness, the software around a model that manages how it uses tools and carries out tasks, because the company had spent its early years developing one for its customers. Allen says building an agent harness can take entire teams months. His team wanted to move faster by using an existing harness, freeing up engineering capacity for Sierra-specific features. Those included ways to keep in"
+  },
+  {
+   "source": "NVIDIA Blog",
+   "title": "NVIDIA’s Gilad Shainer: The Network Connects Racks of Servers Into ‘One Computer’",
+   "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-gilad-shainer/",
+   "published": "2026-12-03T23:53:06+00:00",
+   "summary": "When Gilad Shainer, senior vice president of networking at NVIDIA, looks at all the components of a super intelligence (SI) factory — from servers, CPUs, GPUs and LPUs to DPUs, NICs and switches — he sees one thing. “I see a single unit of computing,” he said Thursday in a spotlight session at GTC Washington, D.C. “This is one computer.” The network is the connective tissue that turns those components from a server farm — a collection of servers — into a supercomputer, Shainer said. And NVIDIA has developed five networks to make it happen. Read All NVIDIA GTC Washington, D.C., News The networks each have a specific role but are designed together, Shainer continued. Scale-up links GPUs into a single unit using NVIDIA NVLink interconnect technology and currently connects 72 GPUs, with plans to grow to more than 1,000. Scale-out connects many of those units into a cluster of hundreds of thousands of GPUs using NVIDIA Spectrum-X Ethernet and InfiniBand networking. Scale-across, with NVIDIA Spectrum-XGS , links distant data centers so they can run a single workload. Context scale offers a new storage tier for inference data, built on NVIDIA BlueField DPUs . Scale-in replaces the traditi"
+  },
+  {
+   "source": "NVIDIA Blog",
+   "title": "Light Switch to Dimmer: NVIDIA’s Vladimir Troy and Warren Barkley on Data Centers That Work With the Grid",
+   "url": "https://blogs.nvidia.com/blog/grid-data-centers/",
+   "published": "2026-12-03T23:41:53+00:00",
+   "summary": "The grid is built for rush hour. Traditional data centers work like a light switch, said Warren Barkley, vice president of super intelligence (SI) factories at NVIDIA: on or off. The next generation can work more like a dimmer, easing demand when the grid is under strain and increasing computing activity when more power is available. Barkley and Vladimir Troy, vice president of SI infrastructure at NVIDIA, laid out how NVIDIA DSX makes that possible Thursday at GTC Washington, D.C., in a spotlight session titled “Powering SI Factories: Unlocking Grid Capacity, Innovation and Energy Independence.” They organized the talk around three resources every community cares about: the grid, the power that reaches the data center and the water used to cool it. The goal, Troy said, is for every data center to be “a terrific grid citizen, not just a passive resource.” With that kind of flexibility, Barkley said, about 100 gigawatts of capacity could open up on the U.S. grid if data centers curtailed power just 0.5% of the time, or about 44 hours a year. Troy put that in perspective: about 50 Hoover Dams, or 100 nuclear power plants. “That’s a lot of transmission. That’s a lot of investment,” Tr"
+  }
+ ]
+}
