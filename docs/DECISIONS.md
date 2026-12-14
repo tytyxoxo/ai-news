@@ -1,5 +1,12 @@
 # Decisions
 
+## 2026-12-14 — routine เขียนผ่าน git ลง `claude/*` แล้ว Actions ย้ายไป main; candidates 24 ชม.; watchdog ย้อนวัน
+
+- **ตัดสินใจ:** (1) skill ใช้ git CLI อ่าน `origin/feeds` / `origin/main` และ push brief ขึ้น branch `claude/*` ของ session; `line-notify.yml` รับ push จาก `claude/**` แล้ว `scripts/publish_brief.sh` copy ไฟล์ลง main ส่ง LINE ใน job เดียวกัน และลบ branch ถ้าแตะแค่ `articles/` (2) เกณฑ์อายุ `candidates.json` 12 → 24 ชม. (3) watchdog ใช้ `date -d '-10 hours'`
+- **เหตุผล:** GitHub connector ของ routine พังสองรอบ — 1 ธ.ค. เขียนแล้วได้ 403 (routine หนีไป push `claude/...` แทน ไม่ถึง LINE), 12–13 ธ.ค. connector หายจาก routine ทั้งตัว skill เลยหยุดตั้งแต่ขั้น 0; ส่วน git push ไป `claude/*` ใช้ได้เสมอ. fetch-feeds ที่ตั้งรายชั่วโมงจริงๆ รัน 2–3 ครั้ง/วัน ห่างได้ถึง ~16 ชม. (12 ธ.ค.) — 36h filter + dedup กันข่าวเก่า/ซ้ำอยู่แล้ว. watchdog 10:13 ถูกรันช้า 15–17 ชม. จนเลยเที่ยงคืน แล้วไปเช็กไฟล์ "พรุ่งนี้" → เตือนผิดทุกวัน และไม่เคยเช็กวันที่หายจริง
+- **Trade-off:** commit บน main เป็นชื่อ github-actions[bot] แทน tyty; push ด้วย `GITHUB_TOKEN` ไม่ trigger workflow อื่น จึงต้องส่ง LINE ในขั้นเดียวกัน; branch `claude/*` ที่มีไฟล์นอก `articles/` ถูกปล่อยไว้ให้ดูเอง
+- **ทางเลือกที่ไม่เอา:** ต่อ connector ใหม่ (ไม่มี GitHub ในรายการ connector แล้ว และพังซ้ำมาแล้ว), ให้ skill ใช้ `gh` (auto mode บล็อก และ session ก็ push main ไม่ได้อยู่ดี), PAT ใน routine (ต้องเก็บ secret ใน cloud env)
+
 ## 2026-11-06 — fetch-feeds รันทุกชั่วโมง, routine กรอง 36 ชม. + dedup
 
 - **ตัดสินใจ:** cron `17 * * * *` แทน `17 0 * * *`; routine ยอม candidates เก่าได้ถึง 12 ชม. และกรองข่าว 36 ชม. โดยกันซ้ำด้วย URL ใน articles 2 ไฟล์ล่าสุด

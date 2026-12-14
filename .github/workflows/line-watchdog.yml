@@ -18,6 +18,9 @@ jobs:
           LINE_CHANNEL_ACCESS_TOKEN: ${{ secrets.LINE_CHANNEL_ACCESS_TOKEN }}
           LINE_TO: ${{ secrets.LINE_TO }}
         run: |
-          TODAY=$(TZ=Asia/Bangkok date +%F)
+          # GitHub has been firing this 15-17h late (past midnight), so "today" was the next day.
+          # -10h maps an on-time 10:13 run to the same day and a late run to the day it was meant for.
+          # ponytail: wrong day again if the delay ever exceeds ~23h
+          TODAY=$(TZ=Asia/Bangkok date -d '-10 hours' +%F)
           if [ -f "articles/$TODAY-brief.md" ]; then echo "OK: $TODAY brief exists"; exit 0; fi
           python3 scripts/line_notify.py --text "⚠️ ai-news: ยังไม่มีสรุปข่าววันที่ $TODAY — routine 09:00 น. อาจไม่ได้รันหรือล้ม ตรวจที่ claude.ai/code"

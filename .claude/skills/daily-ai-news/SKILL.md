@@ -7,26 +7,26 @@ description: สรุปข่าว AI ประจำวัน 5 ข่าว
 
 ## ขั้นตอนที่ 0 — เตรียมการ
 
-1. ตรวจสอบว่า GitHub connector พร้อมใช้งาน — ถ้าไม่มีให้หยุดและแจ้งสาเหตุ
+1. ทุกอย่างที่เกี่ยวกับ GitHub ทำผ่าน **git CLI** ใน repo ที่ session clone ไว้แล้วเท่านั้น — ห้ามใช้ `gh`, `curl`, GitHub API หรือ GitHub connector (auto mode บล็อก `gh` และ connector ไม่มีให้ใช้แล้ว) เริ่มด้วย `git fetch origin main feeds` — ถ้า fetch ไม่ได้ให้หยุดและแจ้งสาเหตุ
 2. กำหนดเวลาปัจจุบันตาม timezone Asia/Bangkok → `NOW` และ `TODAY` = วันที่ (YYYY-MM-DD)
 3. กำหนด `OUTPUT_FILE = articles/{TODAY}-brief.md`
-4. ตรวจสอบว่า `OUTPUT_FILE` มีอยู่แล้วหรือไม่ — ถ้ามีและมีเนื้อหาครบให้หยุด แจ้งว่า "ไฟล์วันนี้มีอยู่แล้ว" โดยไม่ต้อง overwrite
+4. ตรวจสอบว่า `OUTPUT_FILE` มีอยู่บน main แล้วหรือไม่ (`git cat-file -e origin/main:{OUTPUT_FILE}`) — ถ้ามีและมีเนื้อหาครบให้หยุด แจ้งว่า "ไฟล์วันนี้มีอยู่แล้ว" โดยไม่ต้อง overwrite
 
 ## ขั้นตอนที่ 1 — อ่านรายการข่าว
 
-อ่าน `feeds/candidates.json` จาก **branch `feeds`** (ไม่ใช่ main) ผ่าน GitHub connector — ไฟล์นี้สร้างโดย GitHub Actions (`fetch-feeds.yml`) ทุกชั่วโมง (นาทีที่ 17 — GitHub cron อาจช้าหรือข้ามบางรอบ) จาก RSS ของแหล่งใน `reference/trusted-sources.md` และตัดข่าวที่ URL เคยลงใน `articles/` ไปแล้ว
+อ่าน `feeds/candidates.json` จาก **branch `feeds`** (ไม่ใช่ main) ด้วย `git show origin/feeds:feeds/candidates.json` — ไฟล์นี้สร้างโดย GitHub Actions (`fetch-feeds.yml`) ทุกชั่วโมง (นาทีที่ 17 — GitHub cron อาจช้าหรือข้ามบางรอบ) จาก RSS ของแหล่งใน `reference/trusted-sources.md` และตัดข่าวที่ URL เคยลงใน `articles/` ไปแล้ว
 
 **ห้ามใช้ WebSearch หรือ WebFetch** — session นี้เข้าเว็บข่าวไม่ได้ (โดน network allowlist บล็อก) ข้อมูลทั้งหมดต้องมาจาก `candidates.json` เท่านั้น
 
 โครงสร้าง: `generated_at` (เวลาที่สร้าง, UTC), `failed_feeds` (feed ที่ดึงไม่ได้รอบนี้), `items[]` แต่ละข่าวมี `source`, `title`, `url`, `published` (ISO 8601 จาก feed จริง), `summary` (เนื้อข่าวจาก feed หรือหน้าบทความ ตัดที่ 1,200 ตัวอักษร)
 
-ถ้า `generated_at` เก่ากว่า `NOW` เกิน 12 ชั่วโมง หรืออ่านไฟล์ไม่ได้ → ใช้รูปแบบ "กรณีไม่มีข่าวผ่านเกณฑ์" สาเหตุ: `candidates.json ไม่อัปเดต (generated_at: {ค่า})`
+ถ้า `generated_at` เก่ากว่า `NOW` เกิน 24 ชั่วโมง หรืออ่านไฟล์ไม่ได้ → ใช้รูปแบบ "กรณีไม่มีข่าวผ่านเกณฑ์" สาเหตุ: `candidates.json ไม่อัปเดต (generated_at: {ค่า})`
 
 ## ขั้นตอนที่ 2 — คัดกรองและเลือกข่าว
 
 กรองด้วยเงื่อนไขเหล่านี้:
 1. **36h filter** — `published` อยู่ภายใน 36 ชั่วโมงก่อน `NOW` (เทียบเวลาแบบมี timezone — `published` เป็นค่าจริงจาก feed ไม่ต้องยืนยันซ้ำ) ใช้ 36 ไม่ใช่ 24 เพื่อไม่ให้ข่าวหล่นหายเมื่อ candidates ช้าไปหลายชั่วโมง — กันข่าวซ้ำด้วยข้อ 2 แทน
-2. **Dedup** — `url` ต้องไม่อยู่ในไฟล์ `articles/` ล่าสุด 2 ไฟล์บน main (Actions ตัดข่าวที่เคยลงไปแล้ว แต่ถ้า candidates สร้างก่อน brief เมื่อวานจะยังหลุดมาได้)
+2. **Dedup** — `url` ต้องไม่อยู่ในไฟล์ `articles/` ล่าสุด 2 ไฟล์บน main (`git ls-tree --name-only origin/main articles/` แล้ว `git show origin/main:{ไฟล์}`; Actions ตัดข่าวที่เคยลงไปแล้ว แต่ถ้า candidates สร้างก่อน brief เมื่อวานจะยังหลุดมาได้)
 3. **เป็นข่าว AI จริง** — feed ทั่วไป (Bloomberg, ข่าวไทย ฯลฯ) ถูกกรองด้วยคีย์เวิร์ดหยาบๆ มาแล้ว จะมีข่าวที่แค่เอ่ยถึง AI ปนมา ให้ตัดข่าวที่ AI ไม่ใช่ประเด็นหลักทิ้ง
 4. **เนื้อหาพอเขียน** — `summary` ต้องมีข้อเท็จจริงพอเขียนย่อหน้าที่ 1 โดยไม่ต้องเดา ถ้าสั้นมาก (ไม่กี่ประโยค) ให้ข้ามไปเลือกข่าวอื่นก่อน ถ้าจำเป็นต้องใช้ ให้เขียนสั้นลงตามข้อมูลที่มี ห้ามเติมรายละเอียดที่ไม่อยู่ใน `summary`
 
@@ -87,7 +87,15 @@ _สร้างโดย Claude Code Routine เวลา 09:00 น._
 
 แต่ละข่าวจะถูกส่งเป็นข้อความ LINE แยกกันคนละบับเบิล (`scripts/line_notify.py` แยกตามเส้น `---`) — ต้องคั่นทุกข่าวด้วย `---` ตามรูปแบบข้างบน และห้ามใช้ `---` ภายในเนื้อข่าว
 
-ใช้ GitHub connector commit `OUTPUT_FILE` ตรงลง branch: main — ห้ามสร้าง branch ใหม่ ห้าม commit ลง branch `feeds` ห้ามใช้ Bash หรือ git CLI ใดๆ
+เขียน `OUTPUT_FILE` ลง working tree แล้ว commit **เฉพาะไฟล์นี้ไฟล์เดียว** และ push ขึ้น branch `claude/...` ปัจจุบันของ session:
+
+```
+git add {OUTPUT_FILE}
+git commit -m "Add daily AI brief for {TODAY}"
+git push -u origin HEAD
+```
+
+ห้าม push ลง `main` หรือ `feeds` (session ไม่มีสิทธิ์) — `line-notify.yml` จะย้ายไฟล์ไป main ส่ง LINE และลบ branch ให้เอง ถ้า push ไม่ผ่านให้หยุดและแจ้ง error ตรงตัว
 
 ## กรณีไม่มีข่าวผ่านเกณฑ์
 
@@ -106,5 +114,5 @@ _สร้างโดย Claude Code Routine เวลา 09:00 น._
 
 - ห้ามแต่งหรือเดา URL — ใช้ `url` จาก `candidates.json` ตรงตัวเท่านั้น
 - ห้ามใช้ WebSearch / WebFetch — ใช้ข้อมูลจาก `candidates.json` เท่านั้น
-- ห้ามใช้ Bash, git CLI หรือ shell ใดๆ
+- shell ใช้ได้เฉพาะคำสั่ง `git` ตามที่ระบุในขั้นตอนข้างบน — ห้าม `gh`, `curl` หรือเรียก GitHub API
 - ใช้ timezone Asia/Bangkok เสมอ
