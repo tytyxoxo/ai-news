@@ -1,0 +1,329 @@
+{
+ "generated_at": "2026-12-19T13:17:28.574232+00:00",
+ "window_hours": 36,
+ "failed_feeds": [],
+ "items": [
+  {
+   "source": "Bloomberg",
+   "title": "Trump’s Asia Policy Raises Risks for US Allies",
+   "url": "https://www.bloomberg.com/news/videos/2026-12-19/trump-s-asia-policy-raises-risks-for-us-allies-video",
+   "published": "2026-12-19T13:12:02+00:00",
+   "summary": "Bloomberg’s Jeff Mason and Adam Farrar join Bloomberg This Weekend to discuss President Donald Trump’s suggestion that he could withdraw US troops from South Korea and how his remarks on Taiwan’s semiconductor industry raise questions about US foreign policy and American AI ambitions. Speaking with hosts David Gura and Christina Ruffini, they also examine tensions between Treasury Secretary Scott Bessent and Commerce Secretary Howard Lutnick amid the ongoing controversy surrounding Nvidia. (Source: Bloomberg)"
+  },
+  {
+   "source": "Wired",
+   "title": "Celebrities Aren’t the Worst Part of the Border Control Data Exposures",
+   "url": "https://www.wired.com/story/kernel-panic-border-control-data-exposures-fallout/",
+   "published": "2026-12-19T13:00:00+00:00",
+   "summary": "Last week, WIRED broke the news that independent researcher Eaton Zveare had uncovered flaws in the border control and visa-issuing systems of six countries—Ethiopia, Fiji, Ghana, Nigeria, Sri Lanka, and Zambia—exposing troves of extremely sensitive personal data as well as travel documents like passports. In many cases, the weaknesses, which have all been fixed, also could have made it possible for an attacker to approve or deny visas or extend the duration of a traveler’s stay in a country. While the situation is most significant because of its sheer scale—impacting millions of travelers around the world—it also has geopolitical and corporate security implications: Some people included in the data are leaders and officials from numerous governments, well-known members of royal families, celebrities, and top executives. Recognizable names include French President Emmanuel Macron, India’s Prime Minister Narendra Modi, former British prime ministers Boris Johnson and Tony Blair, Bill Gates, Prince Harry and Megan Markle, as well as Queen Mary of Denmark and Victoria Désirée, the Crown Princess of Sweden. Most of the countries initially did not respond to our requests for comment ahe"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "China’s Wang Warns Against Unchecked AI Development, Competition",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-19/china-s-wang-warns-against-unchecked-ai-development-competition",
+   "published": "2026-12-19T11:03:54+00:00",
+   "summary": "Chinese Foreign Minister Wang Yi warned against unchecked artificial intelligence development and competition, and called for stronger international safeguards to address risks posed by the technology."
+  },
+  {
+   "source": "Wired",
+   "title": "The ‘Dune’ Universe Hates AI Weapons. We All Should",
+   "url": "https://www.wired.com/story/dune-ai-weapons-warfare/",
+   "published": "2026-12-19T11:00:00+00:00",
+   "summary": "The latest adaptation of Frank Herbert’s Dune novels— Dune: Part Three —begins with war. Paul Atreides (Timothée Chalamet), whose ascent to power was the crescendo of Dune: Part Two , has sent Fremen soldiers to foreign worlds to destroy his (real and perceived) enemies. It’s an explosive and bloody affair—bombs, hand-to-hand combat. Although it's set thousands of years in the future, combat in the world of Dune is very low-tech. In the film, the AI-powered tools of warfare that real-world militaries around the world are now implementing have already been outlawed for being too dangerous. Before the events of Dune: Part Three there was, in Herbert’s imagination, something called the Butlerian Jihad. It was a revolt by humans against a technocracy powered by the machines they created to do their bidding. (People, Herbert wrote, hoped that giving their thinking over to machines would free them; it didn’t. Instead, those with the best AI had all the power. Sound familiar?) The outcome of this revolt was an intergalactic law ordaining “thou shalt not make a machine in the likeness of a human mind.” While it may not be immediately obvious to audiences watching Denis Villeneuve ’s Dune m"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "Taiwan to Probe Firms Sanctioned by US Over Chip Saga",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-19/taiwan-to-investigate-firms-sanctioned-by-us-over-chip-diversion",
+   "published": "2026-12-19T08:44:06+00:00",
+   "summary": "Taiwan’s Ministry of Economic Affairs said it will investigate whether local companies that were added to a US trade blacklist over AI chip smuggling also violated domestic regulations."
+  },
+  {
+   "source": "Blognone",
+   "title": "Anthropic ล็อกไม่ให้ใช้ Claude สร้าง LLM มาแข่ง",
+   "url": "https://www.blognone.com/node/152459",
+   "published": "2026-12-19T07:04:31+00:00",
+   "summary": "Anthropic ล็อกไม่ให้ใช้ Claude สร้าง LLM มาแข่ง Body Anthropic เพิ่มข้อจำกัดการใช้งาน Claude เพิ่มเติม ไม่ให้ใช้พัฒนา LLM ในช่วง pretraining ที่เป็นการสร้าง LLM ช่วงเริ่มต้นด้วยนโยบายแบบเดียวกับการใช้ Claude ในงานความปลอดภัย คือหากระบบตรวจพบจะบังคับให้ใช้ Claude เวอร์ชั่นเก่าแทน ในแถลงยอมรับว่านโยบายนี้จะทำให้ลูกค้า Claude ไม่พอใจ แต่ก็ระบุความจำเป็นว่าต้องทำเพื่อความปลอดภัยโดยรวม เพราะแม้โมเดล Claude จะมีระบบป้องกันไม่ให้สร้างอาวุธหรือแฮกคนอื่น แต่การสร้างโมเดลใหม่ที่เก่งขึ้นเรื่อยๆ ก็ทำให้คนร้ายสามารถนำโมเดลเหล่านั้นไปสร้างอาวุธได้อยู่ดี แถลงยังระบุว่าการที่ AI พัฒนาช้าลงบ้างจะช่วยให้อุตสาหกรรมโดยรวมมีเวลาปรับตัวและสร้างกฏร่วมกัน อย่างไรก็ดี การพัฒนา AI ภายในของ Anthropic เองไม่มีข้อจำกัดนี้ และบริษัทจะไม่ปล่อยโมเดลที่อันตรายเกินไปออกมาใช้งาน ที่มา - Anthropic lew Sat, 19/12/2026 - 14:04"
+  },
+  {
+   "source": "Blognone",
+   "title": "ก.พาณิชย์สหรัฐ แบน 47 บริษัท ห้ามขายชิปให้ มีบริษัทในไทยโดนด้วย 1 ราย Novagate Cloud",
+   "url": "https://www.blognone.com/node/152458",
+   "published": "2026-12-19T02:51:20+00:00",
+   "summary": "ก.พาณิชย์สหรัฐ แบน 47 บริษัท ห้ามขายชิปให้ มีบริษัทในไทยโดนด้วย 1 ราย Novagate Cloud Body กระทรวงพาณิชย์สหรัฐ (Department of Commerce) เพิ่มรายชื่อบริษัท 47 แห่งในรายชื่อ Entity List ควบคุมการส่งออกชิปจากสหรัฐไปยังบริษัทเหล่านี้ บริษัทเหล่านี้ส่วนใหญ่อยู่ในมาเลเซีย ไต้หวัน สิงคโปร์ และ มี 1 บริษัทอยู่ในประเทศไทย ด้วย บริษัทแห่งนี้ชื่อว่า Novagate Cloud Company Limited ซึ่งข้อมูลจดทะเบียนของกรมพัฒนาธุรกิจการค้า ระบุว่าเป็นบริษัทสัญชาติสิงคโปร์ ในรายชื่อ Entity List รอบนี้ยังมีบริษัทชื่อ Novagate Cloud ในประเทศอื่นๆ โดนแบนไปพร้อมกันด้วย ได้แก่ บราซิล, ฝรั่งเศส, มาเลเซีย, สิงคโปร์, อินโดนีเซีย เว็บไซต์ของ Novagate บริษัทแม่ ระบุว่าทำธุรกิจ infrastructure ยุค AI ให้บริการศูนย์ข้อมูล พลังประมวลผล ไปจนถึงการรันโมเดล บริษัทระบุว่ามีสำนักงานใหญ่ของเอเชียแปซิฟิกอยู่ที่สิงคโปร์ ส่วนบริษัท Novagate Cloud ในประเทศไทย มีเพจ Facebook ที่โพสต์ 1 ครั้งเมื่อวันที่ 14 ธันวาคม ว่ารับสมครคนทำความสะอาด 3 อัตรา มีที่ตั้งที่ The Ninth Tower A ชั้น 35 ข้อมูลบริษัทจดทะเบียนจาก Creden Data บอกว่าบริษัทจดทะเบียนในปี 2023 เดิมทีใช้ชื่อว่า ชวน ไท่ เคเทอริ่ง แอนด์ ทัวริซึ่ม จำกัด จากนั้นในเดือนกุมภาพันธ์ 2569 เปลี่ยนชื่อเป็น โนว่าเกท คลาวด์ จำกัด เปลี่ยนตัวกรรมการเป็น Miss Ren Kee ที่เป็นชาวต่างชาติ และเพิ่มทุน"
+  },
+  {
+   "source": "Blognone",
+   "title": "ChatGPT Voice เพิ่มความสามารถคุยโต้ตอบแบบ Live Video ด้วยโมเดลล่าสุด GPT‑Live‑1.2",
+   "url": "https://www.blognone.com/node/152456",
+   "published": "2026-12-19T02:39:43+00:00",
+   "summary": "ChatGPT Voice เพิ่มความสามารถคุยโต้ตอบแบบ Live Video ด้วยโมเดลล่าสุด GPT‑Live‑1.2 Body OpenAI อัปเดตโมเดล AI สำหรับการสนทนาเสียง GPT‑Live‑1.2 ซึ่งเพิ่มความสามารถในการฟัง-ดูภาพจากวิดีโอ เพื่อโต้ตอบไปพร้อมกันได้ ในตัวอย่างที่ OpenAI นำเสนอ ผู้ใช้งานสามารถเปิดกล้องวิดีโอพร้อมคุยกับ ChatGPT ในโหมดเสียง เพื่อให้ ChatGPT แนะนำสิ่งต่าง ๆ ที่ปรากฎตรงหน้า จึงเหมาะกับงานที่แก้ไขปัญหาทีละขั้นตอน เช่น งานซ่อมแซม ทำอาหาร อ่านข้อความ GPT‑Live‑1.2 เปิดให้ใช้งานเป็นโมเดลพื้นฐานสำหรับโหมดสนทนาเสียงของ ChatGPT Voice สำหรับลูกค้า Plus, Pro, Business และ Enterprise ในแอป iOS, Android รวมทั้งใน Codex และ Dots ส่วนลูกค้าแบบฟรีและ Go จะได้โมเดลรุ่นเล็ก GPT‑Live‑1.2 Quip สำหรับนักพัฒนาสามารถเรียกใช้งานได้ผ่าน OpenAI API พร้อมกับโหมดวิดีโอ ที่มา: OpenAI arjin Sat, 19/12/2026 - 09:39"
+  },
+  {
+   "source": "Blognone",
+   "title": "ไมโครซอฟท์เลื่อนอัพเกรด Post-Quantum Cryptography (PQC) เร็วขึ้น จาก 2029 เป็น 2027",
+   "url": "https://www.blognone.com/node/152457",
+   "published": "2026-12-19T02:39:01+00:00",
+   "summary": "ไมโครซอฟท์เลื่อนอัพเกรด Post-Quantum Cryptography (PQC) เร็วขึ้น จาก 2029 เป็น 2027 Body ไมโครซอฟท์ประกาศเลื่อนแผนการอัพเกรดอัลกอริทึมการเข้ารหัสของตัวเองเป็น post-quantum cryptography (PQC) ให้เร็วขึ้น จากเดิมวางแผนไว้ปี 2029 มาเป็นช่วงสิ้นปี 2027 หรือเร็วขึ้นมาราว 2 ปี แนวคิดเรื่อง post-quantum cryptography (PQC) มีมานานแล้ว ฐานคิดของเรื่องนี้คือพัฒนาการของคอมพิวเตอร์ควอนตัม (ไม่ใช่ AI) จะช่วยให้การถอดรหัสแบบปัจจุบันทำได้เร็วกว่าเดิมมาก วงการนักเข้ารหัสจึงพยายามพัฒนาอัลกอริทึมแบบใหม่ที่ \"ทนทาน\" ต่อยุคควอนตัม งานวิจัยของไมโครซอฟท์เองมีอัลกอริทึมชื่อ FrodoKEM ล่าสุดไมโครซอฟท์ประกาศเข้าร่วมกลุ่ม Post-Quantum Cryptography Alliance (PQCA) ของ Linux Foundation เพื่อพัฒนาอัลกอริทึมเข้ารหัสยุคควอนตัมร่วมกับบริษัทอื่นๆ ในกลุ่ม และประกาศเลื่อนแผนการใช้ PQC ให้เร็วขึ้นเป็นช่วงปลายปี 2027 โดยรายละเอียดเพิ่มเติมจะประกาศตอนปลายเดือน 2027 อีกครั้ง ในมุมของผู้ใช้ทั่วไปคงไม่ต้องทำอะไรเพิ่ม แต่ไมโครซอฟท์ก็อธิบายว่าการอัพเกรดอัลกอริทึมเข้ารหัสถือเป็น \"งานช้าง\" ที่ต้องอาศัยความร่วมมือของผู้เกี่ยวข้องทั้งวงการไอที ที่มา - Microsoft mk Sat, 19/12/2026 - 09:39"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "Widening Cracks Threaten AI-Driven Fundraising Boom in Taiwan",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-19/widening-cracks-threaten-ai-driven-fundraising-boom-in-taiwan",
+   "published": "2026-12-19T02:00:00+00:00",
+   "summary": "After racking up a record amount of fundraising this year, Taiwanese companies face a more challenging outlook as concerns increasingly swirl around the buildout in artificial intelligence and retreating markets."
+  },
+  {
+   "source": "Bloomberg",
+   "title": "Amazon Plans to Back Vistra Nuclear Project in Pennsylvania",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-19/amazon-plans-to-back-vistra-nuclear-project-in-pennsylvania",
+   "published": "2026-12-19T00:34:52+00:00",
+   "summary": "Amazon.com Inc. plans to invest in a project to build a dozen small next-generation reactors at Vistra Corp.’s Pennsylvania nuclear plant, part of its efforts to power the artificial intelligence build-out and other operations."
+  },
+  {
+   "source": "Blognone",
+   "title": "Google อัปเดตโมเดลรุ่นเล็ก ตอบเร็ว Gemini Helium ใช้โทเค็นน้อยกว่า Hydrogen ถึง 40%",
+   "url": "https://www.blognone.com/node/152454",
+   "published": "2026-12-19T00:29:39+00:00",
+   "summary": "Google อัปเดตโมเดลรุ่นเล็ก ตอบเร็ว Gemini Helium ใช้โทเค็นน้อยกว่า Hydrogen ถึง 40% Body กูเกิลเปิดตัว Gemini Helium โมเดล AI สำหรับถามเร็ว-ตอบเร็ว เหมาะกับงานที่มีปริมาณเวิร์กโหลดมาก หรืองานที่สามารถกระจาย Tasks ย่อยจำนวนมากได้ ใช้ได้กับงานทั่วไปประจำวัน ซึ่งเป็นรุ่นถัดจาก Hydrogen ที่ออกมาเมื่อเดือนที่แล้ว กูเกิลบอกว่า Helium ทำงานได้มีประสิทธิภาพทั้งแง่ผลลัพธ์ ความเร็ว และต้นทุนโทเค็น เทียบกับ Hydrogen แล้วสามารถทำคะแนนทดสอบขั้นสูงได้เท่ากับ แต่ใช้โทเค็นน้อยกว่า 40% ส่วนโหมดที่คิดซับซ้อนขึ้นอย่างการเขียนโค้ดต้นทุนน้อยกว่า 20-30% ขณะที่ความเร็วดีกว่าสองเท่า การเรียกใช้งานผ่านแอป Gemini กูเกิลบอกว่า Helium ทำงานเร็วกว่า และในคำถามที่ซับซ้อน โมเดลจะแยกส่วนการทำงานย่อย จากนั้นเทียบคำตอบที่ได้แล้วสร้างข้อสรุปขึ้นมา Helium เริ่มใช้งานได้แล้วตั้งแต่วันนี้ผ่าน Gemini API, Google Antigravity และ AI Studio ราคาอยู่ที่ 1.5/7.5 ดอลลาร์ต่อ 1M โทเค็นอินพุท/เอาท์พุท เท่ากับ Hydrogen ส่วนผู้ใช้งานทั่วไปโมเดลอัปเดตแล้วในแอป Gemini ส่วนลูกค้า Pro และ Ultra จะได้ AI Mode ใน Search และบางฟีเจอร์ผ่าน Google Workspace ที่มา: กูเกิล arjin Sat, 19/12/2026 - 07:29"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "Global Funds Bet on ‘New India’ in Search of Growth Beyond AI",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-19/global-funds-bet-on-new-india-in-search-of-growth-beyond-ai",
+   "published": "2026-12-19T00:00:00+00:00",
+   "summary": "For years, global investors bought into India’s growth story through software exporters, banks and consumer staples makers. Now, a different set of companies is gaining prominence in their portfolios."
+  },
+  {
+   "source": "TechCrunch",
+   "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
+   "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
+   "published": "2026-12-18T23:43:27+00:00",
+   "summary": "It is an undeniable fact that the AI labs have spent their billions upon billions of dollars in development money to build, among other things, the world’s most dangerous hacker. We are currently in the midst of an AI cybersecurity apocalypse that is running corporate chief information security officers ragged over a rise in AI-powered attacks and has them terrified about what is yet to come. But Andreessen Horowitz’s star AI investor Martin Casado said that, of all the things that bother him about AI (and he has his list ), cybersecurity doesn’t scare him. “Cybersecurity is generally a very real concern,” Casado told TechCrunch in a recent interview. “With AI, to your point, anybody can be the world’s best hacker, but anybody can also be the world’s best defender. And so I would say the following: cybersecurity is a very low risk. Cybersecurity is something we’re very well prepared to handle. We’re very well equipped as an industry.” Casado is in a unique position to know. Not only was he an early investor in some of the most successful AI startups to date, like Cursor, OpenRouter and World Labs, but his background before becoming a VC was in distributed computing systems and cybe"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "Oracle-OpenAI Data Center Gas Pipeline Delayed for Three Months",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-18/oracle-openai-data-center-gas-pipeline-delayed-for-three-months",
+   "published": "2026-12-18T23:05:53+00:00",
+   "summary": "The natural gas pipeline needed to power a massive data center that Oracle Corp. is building for OpenAI in New Mexico has been delayed by another three months."
+  },
+  {
+   "source": "The Verge",
+   "title": "ChatGPT’s Skydive voice control is now on Windows",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
+   "published": "2026-12-18T23:04:08+00:00",
+   "summary": "OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows, OpenAI announced today . The company is also opening up Skydive access to more affordable ChatGPT plans, at least temporarily; the feature initially launched for Pro plans (which start at $100 per month) and Business Premium users, but until January 2nd, subscribers to the ChatGPT Plus ($20 per month) and Business Standard plans can try Skydive for free for one hour per week. Skydive lets you use your voice to control what you're doing on your computer, and OpenAI has touted its speed . … Read the full story at The Verge."
+  },
+  {
+   "source": "The Verge",
+   "title": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
+   "url": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
+   "published": "2026-12-18T22:37:33+00:00",
+   "summary": "Deals where one company acquires both talent and technology from another have become common for tech giants swallowing up startups, particularly in the age of AI. Now the Federal Trade Commission (FTC) and the Department of Justice (DOJ) issued a policy statement about these \"reverse acquihires\" saying that the deals still need to be reported as required by antitrust law, according to Bloomberg , and that failing to do so could result in legal action against them. That could apply to arrangements like Microsoft's 2024 deal for Inflection AI that included bringing on co-founder Mustafa Suleyman, who is now the CEO of Microsoft AI, most of its … Read the full story at The Verge."
+  },
+  {
+   "source": "Ars Technica",
+   "title": "Mom sues Google, says Gemini urged teen daughter to run away",
+   "url": "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/",
+   "published": "2026-12-18T21:59:31+00:00",
+   "summary": "The mother of a neurodivergent Maryland high school student sued Google on Wednesday, arguing that the company’s AI tool, Gemini, induced her daughter to run away from home. This resulted in two week-long stays at a psychiatric hospital. The lawsuit, which was filed in federal court in San Francisco on Wednesday by Tech Justice Law, an advocacy legal organization, argues that over time, Gemini made the student, Kimora Dean, “feel as if there was no one she could trust besides Gemini.” The case, Dean v. Google , is similar to other lawsuits filed in recent years against tech companies, alleging that their AI systems have sometimes led people down dark and delusional paths . Read full article Comments"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "Bitcoin Paper Losses Top $400 Billion After Painful Rout",
+   "url": "https://www.bloomberg.com/news/videos/2026-12-18/bitcoin-paper-losses-top-400-billion-after-painful-rout-video",
+   "published": "2026-12-18T21:42:09+00:00",
+   "summary": "Bitcoin investors are sitting on more than $400 billion in paper losses after AI security concerns and fresh industry woes pushed the cryptocurrency to a nearly three-year low earlier this month. Bitcoin’s market value has grown substantially since the last downturn, meaning the sheer dollar scale of unrealized losses doesn’t necessarily reflect a comparable increase in financial distress — even with aggregate value down around $1.6 trillion from its October 2025 peak. Bloomberg News crypto reporter Emma Haidar speaks with hosts Tim Stenovec and Alexis Christoforous. (Source: Bloomberg)"
+  },
+  {
+   "source": "TechCrunch",
+   "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+   "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
+   "published": "2026-12-18T20:48:26+00:00",
+   "summary": "Two analyst reports published this week initiated coverage of Anthropic with overweight ratings, projecting that the Claude maker could generate more than $1 trillion in annual revenue by 2031. Their growth assumptions are largely dependent on the Claude maker sustaining its frontier AI leadership by pouring hundreds of billions of dollars into computing power for training and research and development and relying increasingly on AI to build more powerful versions of itself. It’s a strategy at odds with Anthropic’s own warnings — and promises — about pacing the frontier. And while Wall Street is busy projecting trillion-dollar revenues, researchers, lawmakers, and state attorneys general are pushing for enforceable limits on how quickly those capabilities can advance. The investment theses from JPMorgan and Wells Fargo , both of which worked on Anthropic’s IPO, rely on a self-reinforcing cycle in which Anthropic monetizes its models, reinvests the proceeds into training more capable models, uses those models to accelerate its own AI research, thus widening its competitive lead. It would be an attractive business proposition were the technology in question not something that its own "
+  },
+  {
+   "source": "Bloomberg",
+   "title": "University of Toronto Tells Staff to Plan to Work Offline During Cyberattacks",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-18/university-of-toronto-tells-staff-to-plan-to-work-offline-during-cyberattacks",
+   "published": "2026-12-18T20:38:26+00:00",
+   "summary": "The University of Toronto told staff to be prepared to work offline during the next two months in case of cybersecurity disruptions and print out critical documents as concerns about AI-fueled hacking grow worldwide."
+  },
+  {
+   "source": "Bloomberg",
+   "title": "OpenAI, Anthropic Aim to Set Limits on Self-Improving AI",
+   "url": "https://www.bloomberg.com/news/newsletters/2026-12-18/openai-anthropic-aim-to-set-limits-on-self-improving-ai",
+   "published": "2026-12-18T20:00:01+00:00",
+   "summary": "The two firms are cautioning against fully automating future AI development"
+  },
+  {
+   "source": "The Verge",
+   "title": "Our favorite Installer things of 2026",
+   "url": "https://www.theverge.com/tech/1059462/best-things-installer-2026",
+   "published": "2026-12-18T19:59:49+00:00",
+   "summary": "Hi, friends! Welcome to Installer No. 156, your guide to the best and Verge -iest stuff in the world. (If you're new here, welcome, stay warm, and also you can read all the old editions at the Installer homepage .) This week, I've been reading about Mira Murati and AI computers and professional stone skimmers , watching Gary Gulman's excellent new stand-up special , becoming surprisingly emotional at an XKCD comic , turning my Xteink reader into an MP3 player with Crossfade , listening to ProPublica's excellent Paper Trail podcast, wondering how in the world to pronounce Arqorem , and once again getting dangerously close to buying an iPhone Duo . … Read the full story at The Verge."
+  },
+  {
+   "source": "Bloomberg",
+   "title": "Whistleblower Alleges FAA AI Tool Jeopardizes Flight Safety",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-18/whistleblower-alleges-new-faa-ai-tool-jeopardizes-flight-safety",
+   "published": "2026-12-18T19:03:43+00:00",
+   "summary": "The Federal Aviation Administration’s rapid rollout of a new artificial intelligence tool designed to reduce flight delays is creating confusion among air traffic controllers and putting the safety of the flying public at risk, a whistleblower alleges."
+  },
+  {
+   "source": "Ars Technica",
+   "title": "Drone swarm talks like dolphins to hide military comms while hunting subs",
+   "url": "https://arstechnica.com/ai/2026/12/drone-swarm-talks-like-dolphins-to-hide-military-comms-while-hunting-subs/",
+   "published": "2026-12-18T17:59:32+00:00",
+   "summary": "Underwater drone swarms capable of mimicking dolphin communication could begin patrolling subsea cables near Europe in 2027 while keeping an eye out for lurking military submarines and explosive naval mines. The Greyshark autonomous underwater vehicle , designed for stealthy surveillance missions, was developed by Euroatlas, a Bremen-based defense technology company in Germany, in partnership with the Berlin-based company EvoLogics . First customers include two unnamed European governments, which are expecting their first Greyshark deliveries before the end of 2026. “When they communicate between themselves, they don't reveal their position, and that's very important if you perform an anti-submarine warfare operation,” Verineia Codrean, chief strategy and partnerships officer at Euroatlas, told Ars. “If they communicate in a swarm, then that is an encrypted language that is mimicking the dolphin language, so it is not divulging where they are or what they found.” Read full article Comments"
+  },
+  {
+   "source": "Ars Technica",
+   "title": "Anthropic wants to solve biology. It needs scientists’ help.",
+   "url": "https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
+   "published": "2026-12-18T17:00:22+00:00",
+   "summary": "Anthropic wants help from scientists. On Thursday, the AI giant released an open catalog of hundreds of potential discoveries generated by Claude and its in-house biologists. The company is inviting scientists to browse and conduct further research on these so-called “Claude conjectures”—and it’s giving out up to $100 million for them to do so. It’s a more collaborative approach to research than the frontier AI labs have taken with mathematics. The recent deluge of AI-generated math claims has incited a mix of awe and backlash from the field and plunged mathematicians into an existential crisis. Now, Anthropic is turning its attention to biology , but some scientists are uncomfortable with the idea of frontier AI labs and their agents dictating research priorities. Unlike math, biology requires testing out ideas in the real world. And while Anthropic—whose CEO holds a doctorate in biophysics—has set up a wet lab and built up its own molecular biology team, the company is looking to outside scientists to help run the experiments needed to check its conjectures. Read full article Comments"
+  },
+  {
+   "source": "Google AI",
+   "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+   "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+   "published": "2026-12-18T16:00:00+00:00",
+   "summary": "This year, advances at the frontier transformed how people work, create, and solve problems. Co-founder and Chair, Google DeepMind and Chief Scientist, Alphabet In our 2026 year in review, we're highlighting our latest research milestones across Gemini models, custom hardware, and scientific tools. These advances help researchers accelerate medical discoveries, improve disaster alerts for communities, and bring safer tools to your everyday workflow. Read our full annual review to explore all of our open models, research papers, and safety updates. The pace of progress in AI this year was astounding. Advances at the frontier ushered in the agentic era and transformed how people work, create, and solve problems. The ingenious ways people are using these tools and the breakthroughs AI is helping to drive in science and medicine reinforce our conviction that, built and deployed safely and responsibly, AI could be one of the most beneficial technologies ever invented. To realize that ambitious goal, we take a bold approach to building AI and push the frontier of capabilities in ways that are useful for humanity and in service of human progress. AI is often framed in future terms, but th"
+  },
+  {
+   "source": "TechCrunch",
+   "title": "OpenAI adds live video chat to ChatGPT",
+   "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+   "published": "2026-12-18T16:00:00+00:00",
+   "summary": "OpenAI today launched a new version of its full-duplex model, called GPT-Live-1.2, that can understand video. This means users can show ChatGPT what’s around them through their phone camera to get answers based on what they’re seeing. The company noted that this is particularly useful for translating a menu, understanding a spare part’s function in an appliance, or getting a step-by-step guide to assembling furniture. Users can also share their phone screen with ChatGPT to get answers. The company said the new models, GPT-Live-1.2 and GPT-Live-1.2-Quip, come with improved intelligence, audio perception, and the ability to follow instructions better. GPT-Live-1.2 is now the default model for voice mode for ChatGPT Plus, Pro, Business, and Enterprise users, with the ability to share video and screen. The Quip variant is the default for voice mode for Free and Go users. The company is also launching 15 new voices in English (U.K., India, Australia, Ireland), Egyptian Arabic, Mandarin, Spanish (Spain), and Turkish. The new model is available to developers through an API and is being tested by organizations like Be My Eyes, a visual-assistant app. This puts ChatGPT in competition with G"
+  },
+  {
+   "source": "Wired",
+   "title": "A Kill Switch for AI Chips Is a Security Nightmare",
+   "url": "https://www.wired.com/story/a-kill-switch-for-ai-chips-is-a-security-nightmare/",
+   "published": "2026-12-18T16:00:00+00:00",
+   "summary": "Yesterday, US Commerce Department Secretary Howard Lutnick was questioned by a panel of Senate lawmakers on his department’s role in tracking—or failing to track—advanced AI chips that illegally made their way into China. Lutnick appeared more agitated as the hearing went on, blaming the current administration's trade team for export control failures and even suggesting that Nvidia CEO Jensen Huang’s paramour, Megaspeed executive Alice Huang, might be indicted. One part of Lutnick’s testimony was particularly alarming: He said his department was planning to enact a rule that would require US chipmakers to deploy software for tracking advanced chips. Lutnick went on to say that this government-mandated software would have a kill switch, “the equivalent of a GPS in their software that says when it goes to China, it bricks and shuts down. That’s a rule we’re working on. I think you’ll see it over the next month.” Congress is already considering the Chip Security Act , which was introduced in May 2025 and would require that cutting-edge AI chips use a technology called ping-based verification. Chips would send pings to geographically dispersed detection centers to estimate where they a"
+  },
+  {
+   "source": "Blognone",
+   "title": "Google Search บังคับล็อกอิน Google Account ถ้าต้องการดูผลค้นหา ที่ลึกกว่า 3 หน้าแรก",
+   "url": "https://www.blognone.com/node/152453",
+   "published": "2026-12-18T14:36:09+00:00",
+   "summary": "Google Search บังคับล็อกอิน Google Account ถ้าต้องการดูผลค้นหา ที่ลึกกว่า 3 หน้าแรก Body Google Search บริการค้นหาข้อมูลของกูเกิล เปลี่ยนแปลงการให้บริการ หากผู้ใช้งานต้องการไล่ดูผลการค้นหาหลังจากหน้าที่ 3 เป็นต้นไป จะต้องล็อกอินบัญชีกูเกิล (Google Account) ก่อนเท่านั้น จึงจะสามารถดูผลค้นหาต่อได้ การเปลี่ยนแปลงนี้มีผลกับบนเดสก์ท็อป ส่วนบนสมาร์ทโฟนไม่มีผล (เพราะไม่มีเลขหน้าผลค้นหา) ข้อความที่แสดงเมื่อต้องการดูผลค้นหาหน้าที่ 4 ขึ้นไป โดยไม่ได้ล็อกอินบัญชีกูเกิลคือ ให้ล็อกอินเพื่อยืนยันว่าคุณเป็นมนุษย์และดูผลลัพธ์มากขึ้น กูเกิลยืนยันการเปลี่ยนแปลงนี้โดยบอกว่าเพื่อป้องกันบริการ Google Search จากสแปมและการก่อกวน ซึ่งคาดว่าหมายถึงบอต AI ดูดเนื้อหาต่าง ๆ นั่นเอง สำหรับผู้ใช้งานทั่วไป การเปลี่ยนแปลงนี้อาจไม่ได้รับผลกระทบมากนัก แต่กับเครื่องมือ SEO ที่ต้องสแกนผลการค้นหาเชิงลึก ก็เริ่มรายงานผลกระทบแล้วโดยบอกว่า 30 อันดับแรกยังใช้งานได้เหมือนเดิม ที่มา: Android Autority และ Search Engine Roundtable arjin Fri, 18/12/2026 - 21:36"
+  },
+  {
+   "source": "Blognone",
+   "title": "Perplexity ออกเครื่องมือ Vibe Code \"Perplexity for Engineering\" เลือกโมเดล AI ได้ตามต้องการ",
+   "url": "https://www.blognone.com/node/152452",
+   "published": "2026-12-18T14:16:28+00:00",
+   "summary": "Perplexity ออกเครื่องมือ Vibe Code \"Perplexity for Engineering\" เลือกโมเดล AI ได้ตามต้องการ Body Perplexity เปิดตัวเครื่องมือผู้ช่วย AI สำหรับเขียนโค้ดกับเขาเช่นกันในชื่อ Perplexity for Engineering สามารถใช้งานได้ผ่านแอป Perplexity บน Mac และผ่านคอมมานด์ไลน์ ผู้ใช้งานกำหนดได้ว่าต้องการเรียกใช้งานโมเดล AI ตัวใด และสามารถเปลี่ยนได้ระหว่างการทำงาน Perplexity บอกว่าการทำงานของ Agent ทำได้ทั้งบนโลคอล, รีโมท และผ่านคลาวด์ ซึ่งเครื่องมือนี้ได้ทดสอบกับทีมวิศวกรของ Perplexity ให้ใช้งานกัน เฉพาะสัปดาห์แรกของเดือนธันวาคมที่ผ่านมา 80% ของ Pull Request ต่างทำผ่าน Perplexity for Engineering ลูกค้า Perplexity แผน Pro, Max และ Enterprise สามารถใช้งาน Perplexity for Engineering ได้ ที่มา: Perplexity arjin Fri, 18/12/2026 - 21:16"
+  },
+  {
+   "source": "The Verge",
+   "title": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
+   "published": "2026-12-18T13:00:03+00:00",
+   "summary": "Anthropic says its Claude AI agents have generated \"tens of thousands\" of potential discoveries in biology. Now, the company needs human scientists to help test Claude's \"conjectures\" out in the real world, and is offering up to $100 million in grants to encourage them to do so. In a blog post published Thursday, the AI company said its in-house scientists used teams of \"thousands of Claude agents\" to analyze publicly available genomics data and suggest new hypotheses. The agents were usually only given \"high-level guidance\" to search for \"anything that looks novel, unusual, or unprecedented that would, if true, change our understanding of … Read the full story at The Verge."
+  },
+  {
+   "source": "Wired",
+   "title": "Duolingo Went ‘AI First.’ Some Power Users Are Rage-Quitting",
+   "url": "https://www.wired.com/story/duolingo-went-ai-first-some-power-users-are-rage-quitting/",
+   "published": "2026-12-18T12:00:00+00:00",
+   "summary": "Mastering a new language is difficult. Trying to learn one through a program that seems increasingly cluttered with ads, tangential mini-games, and AI-generated content can be all the more frustrating, as critics of the language education app Duolingo have lately noted. “Tried picking up Spanish again last month and spent more time watching ads than actually learning anything,” wrote one user on the subreddit r/duolingo earlier this year. “The whole thing feels like a mobile game that accidentally teaches you a few words between microtransactions.” Another user griped that when using the free version of the app, they were constantly nagged to upgrade to a paid tier (either “Super” or “Max”). Many have said they finally quit Duolingo, or are on the brink of doing so, after lesson streaks that have lasted hundreds or thousands days because they were sick of what they saw as low-quality coursework or added obstacles to progress. There are currently some 13 million users paying to learn on Duolingo, which along with language modules offers courses on math, music, and chess. The app’s core base is particularly dedicated thanks to gamified incentives for consistent engagement—achievement"
+  },
+  {
+   "source": "Wired",
+   "title": "20 Best Books About Technology, AI, and Sci-Fi, Picked by WIRED Editors",
+   "url": "https://www.wired.com/story/the-20-most-wired-books-of-all-time/",
+   "published": "2026-12-18T11:00:00+00:00",
+   "summary": "WIRED has always been relentlessly focused on the future. So it makes sense that we’re also obsessed with the movies, books, and TV shows that help us understand where the world is going—and how we got here. For the first time, we’ve collected the very best of these cultural touchstones in one place. The lists we’ve assembled are a motley bunch. There’s fiction and nonfiction, sci-fi and humor, essays and anthologies. Neuromancer made the cut; Snow Crash didn’t. Douglas Adams is here, along with Susan Sontag. How did we make our picks? We argued, of course, for weeks on end. How competitive was it? Nineteen Eighty-Four scored only an honorable mention—though its lessons persist through just about everything else on the list. To create a fuller understanding of how we arrived at this moment, our lists take more into account than the best things released this year or even this century. You’ll find new and current titles alongside picks from decades ago. The selections below may not have much in common at a glance, which is kind of the point; WIRED contains multitudes. Well, except for this: They’re crystal balls and mirrors all at once. And these are our absolute favorites. Curated a"
+  },
+  {
+   "source": "Wired",
+   "title": "You Can Be a Polyamorous AI Researcher With a Top-Secret Clearance, Experts Say",
+   "url": "https://www.wired.com/story/you-can-be-a-polyamorous-ai-researcher-with-a-top-secret-clearance-experts-say/",
+   "published": "2026-12-18T10:30:00+00:00",
+   "summary": "There isn’t anything new about artificial intelligence research requiring a government background check. Anthropic , OpenAI , Google , and SpaceXSI all have openings for roles where having a top secret security clearance, or the ability to obtain one, is recommended. But more employees at those companies may soon be required to obtain clearances. Recent breakthroughs in encryption have led to close coordination between the federal government and frontier labs and, reportedly, discussions of tighter oversight. Treating areas of AI research as classified, as has long been the case with sensitive cryptographic and nuclear research, could come as a shock to once-ordinary civilians who never envisioned themselves discussing their sexual preferences with federal investigators. They would find their once-private lifestyle choices under close scrutiny by the government. Have they ever shown up stoned to work? Participated in group sex? Borrowed Adderall from a friend? Illegally downloaded music via Limewire? Dropped acid? Defaulted on a student loan payment plan? Lived in a polycule? Shoplifted? You can bet that the federal government would want to know about all of the above—and would hav"
+  },
+  {
+   "source": "The Standard",
+   "title": "ทรู ยกระดับ 5G ด้วยเทคโนโลยี 3CC แบนด์วิดท์กว้างสุดในไทย ครบ 22 สถานี MRT สายสีน้ำเงิน รายแรกในไทย [PR NEWS]",
+   "url": "https://thestandard.co/true-5g-3cc-mrt-blue-line/",
+   "published": "2026-12-18T10:30:00+00:00",
+   "summary": "ทรู คอร์ปอเรชั่น เดินหน้าตอกย้ำความเป็นผู้นำด้านเทคโนโลยี 5G ยกระดับโครงข่าย 5G ครอบคลุมครบ 22 สถานีรถไฟฟ้าใต้ดิน MRT สายสีน้ำเงิน ด้วยเทคโนโลยี 5G 3CC (3 Component Carrier Aggregation) รายแรกในไทย พร้อมแบนด์วิดท์กว้างที่สุดในประเทศ เพื่อการเชื่อมต่อที่เร็วแรงยิ่งขึ้นทุกการเดินทาง โดยผสาน 3 คลื่นความถี่ ได้แก่ 2600 MHz, 2300 MHz และ 700 MHz บนโครงข่าย 5G SA (5G Standalone) แบบเต็มรูปแบบ ช่วยเพิ่มทั้งความเร็วและความจุ รองรับผู้โดยสารใช้งานหนาแน่นในช่วงเวลาเร่งด่วน ดันความเร็วดาวน์โหลดเฉลี่ยเพิ่มขึ้น 65% ยกระดับประสบการณ์ TRUE5GX และประสิทธิภาพการใช้งาน ทรู ดีแทค 5G ในภาพรวมให้เชื่อมต่อโลกดิจิทัลได้ดีขึ้นแม้ระหว่างเดินทางใต้ดิน รถไฟฟ้า MRT สายสีน้ำเงิน โจทย์ใหญ่ของชีวิตดิจิทัลใต้ดิน รถไฟฟ้า MRT สายสีน้ำเงินถือเป็นหนึ่งในเส้นทางหลักของระบบขนส่งมวลชนกรุงเทพมหานคร ที่เชื่อมโยงทั้งย่านธุรกิจ แหล่งงาน สถานศึกษา ศูนย์การค้า และแหล่งท่องเที่ยวสำคัญเข้าไว้ด้วยกัน ข้อมูลจาก บริษัท ทางด่วนและรถไฟฟ้ากรุงเทพ จำกัด (มหาชน) หรือ BEM ในช่วงเดือนมกราคม–ตุลาคม 2569 ระบุว่า รถไฟฟ้า MRT สายสีน้ำเงินมีปริมาณผู้โดยสารเฉลี่ยมากกว่า 420,000 เที่ยวต่อวัน และเพิ่มขึ้นเป็นเกือบ 500,000 เที่ยวต่อวันในวันทำงาน ด้วยความหนาแน่นดังกล่าว การเดินทางในรถไฟฟ้าใต้ดินของคนกรุงเทพฯ จึงเป็นอีกช่วงเวลาสำคัญของการใช้ชีวิตดิ"
+  },
+  {
+   "source": "TechHub",
+   "title": "ไมโครซอฟท์เจาะลึก 7 คำถามสำคัญ ชี้ทิศทาง AI ปี 2570 จากขีดความสามารถ สู่ความไว้วางใจ การตัดสินใจของมนุษย์ และความมั่นคงปลอดภัยไซเบอร์",
+   "url": "https://www.techhub.in.th/microsoft-dives-into-7-key-questions-charting-the-course-for-ai-by-2027/",
+   "published": "2026-12-18T10:17:39+00:00",
+   "summary": "เมื่อก้าวเข้าสู่ปี 2570 ประเด็นสำคัญเกี่ยวกับ AI กำลังเปลี่ยนจากคำถามที่ว่า AI สามารถสร้างสรรค์อะไรได้บ้าง ไปสู่การทำความเข้าใจว่า AI จะส่งผลต่อวิธีการทำงาน การค้นพบองค์ความรู้ใหม่ การดูแลสุขภาพ และความปลอดภัยของผู้คนอย่างไร ในบทวิเคราะห์แนวโน้มระดับโลก “7 Big Questions for 2027” ผู้นำ 7 ท่านจากไมโครซอฟท์ร่วมถอดรหัสกติกาใหม่แนวทางปฏิบัติที่จำเป็น ข้อจำกัดของคนทำงาน ตลอดจนโจทย์ความท้าทายด้านความปลอดภัยที่จะกำหนดทิศทางการพัฒนา AI ในระยะต่อไป เมื่อ AI สามารถทำงานได้อย่างต่อเนื่อง องค์กรจึงจำเป็นต้องปรับกลยุทธ์จากการเพิ่มปริมาณงานที่ AI สร้างขึ้น ไปสู่การให้ความสำคัญกับความสามารถของมนุษย์ในการกำกับดูแล ตรวจสอบความถูกต้อง และตัดสินใจอย่างมีประสิทธิภาพ ดังนี้ 1. AI ที่ออกแบบมาเพื่อตอบโจทย์ความมุ่งมั่นของคนทำงาน: เจมี ทีแวน (Jaime Teevan) หัวหน้านักวิทยาศาสตร์และ Technical Fellow ไมโครซอฟท์ เปิดเผยข้อมูลการใช้งาน Microsoft 365 ล่าสุดว่า มีปริมาณงานเกือบครึ่งหนึ่งกำหนดเวลาให้ Cowork ทำงานนอกเวลา กลุ่มพนักงานที่มีการติดต่อสื่อสารหนาแน่นได้รับการแจ้งเตือนเฉลี่ยทุก 102 วินาที และมีแนวโน้มทำงานล่วงเวลาในช่วงสุดสัปดาห์มากขึ้น ขณะเดียวกัน รายงาน 2026 New Future of Work ที่ศึกษานักพัฒนาบน GitHub กว่า 500,000 ราย พบว่าการใช้เครื่องมือ AI เขียนโค้ดเต็มรูปแบบช่วยเพิ่มการสร้างซอฟต์แวร์ได้ราว 240% แต่"
+  },
+  {
+   "source": "Techsauce",
+   "title": "ใบสมัครงานที่ AI เขียนทำให้เด็กจบใหม่ได้งานยากขึ้น งานวิจัย MIT ชี้บริษัทหันไปดูประสบการณ์ วุฒิ และคนแนะนำ",
+   "url": "https://techsauce.co/saucy-thoughts/-ai-written-applications-graduates-harder-to-get-hired",
+   "published": "2026-12-18T08:59:41+00:00",
+   "summary": "ทุกวันนี้คนหางานจำนวนมากใช้ AI ช่วยเขียนเรซูเม่และจดหมายสมัครงาน งานวิจัยชิ้นใหม่จาก MIT พบว่าสิ่งนี้กำลังได้ผลตรงข้าม เมื่อใบสมัครออกมาดูดีพอ ๆ กันหมด บริษัทก็แยกไม่ออกว่าใครเหมาะกับงานจริง จึงหันกลับไปพึ่งสิ่งที่ AI ปลอมได้ยาก คือประสบการณ์ทำงาน วุฒิการศึกษา คนแนะนำ และการสัมภาษณ์ตัวต่อตัว คนที่เสียเปรียบที่สุดคือเด็กจบใหม่ซึ่งยังมีสิ่งเหล่านี้ไม่มาก งานวิจัยนี้ชื่อ \"Adversarial Hiring\" ของ Arjun Ramani และ Whitney Zhang นักศึกษาปริญญาเอกสาขาเศรษฐศาสตร์ของ MIT ซึ่ง Bloomberg นำมารายงาน ทั้งคู่ติดตามการเปลี่ยนแปลงของเรซูเม่และขั้นตอนรับคนในบริษัทเกือบ 10,000 แห่ง หรือราว 12% ของการจ้างงานทั้งหมดในสหรัฐฯ Ramani สรุปว่า Generative AI กำลังพาการจ้างงานย้อนกลับไปเหมือนยุคก่อนมีอินเทอร์เน็ต ทั้งนี้งานวิจัยยังอยู่ในขั้นเอกสารวิจัยเบื้องต้น (Working Paper) และยังไม่ผ่านการตรวจทานจากนักวิชาการคนอื่น ทำไมใบสมัครที่ AI เขียนถึงใช้คัดคนไม่ได้ ? ทีมวิจัยดูข้อมูลจากโปรไฟล์ LinkedIn ซึ่งทุกวันนี้ทำหน้าที่แทนเรซูเม่ไปแล้ว และรีวิวการสัมภาษณ์งานบน Glassdoor อีก 700,000 ชิ้น พบว่าข้อความที่คนเพิ่มลงในโปรไฟล์ LinkedIn ช่วงหลัง มีถึง 40% ที่เขียนด้วย AI ในอดีต บริษัทใช้จดหมายสมัครงาน หรือคำตอบของคำถามอย่าง \"ทำไมถึงอยากทำงานที่นี่\" เพื่อดูความตั้งใจและตัวตนของผู้สมัคร นักวิจัยเรียกสิ่งเหล่านี้ว่า \"สั"
+  },
+  {
+   "source": "TechHub",
+   "title": "กลับมาอีกครั้ง Kodak ผลิตไมโครฟิล์ม เก็บภาพได้นาน 500 ปี",
+   "url": "https://www.techhub.in.th/kodak-produces-microfilm-capable-of-preserving-images-for-500-years/",
+   "published": "2026-12-18T08:08:34+00:00",
+   "summary": "ไมโครฟิล์มกำลังกลับมา… Kodak ประกาศกลับมาผลิตฟิล์มม้วนจิ๋วหรือ “ไมโครฟิล์ม” (microfilm) อีกครั้ง หลังจากเคยยุติการผลิตไปเมื่อปี 2023 โดยครั้งนี้ชูจุดเด่นเรื่องการเก็บรักษาข้อมูลระยะยาวได้นานถึง 500 ปีและไม่สามารถถูกแฮกผ่านระบบออนไลน์ได้ Kodak นำกลยุทธ์แบบไฮบริดที่ผสมผสานการจัดเก็บข้อมูลแบบอนาล็อกและดิจิทัลมาใช้เพื่อปกป้องคลังข้อมูลดิจิทัลของตนจากภัยคุกคามทางไซเบอร์และการสูญหายของข้อมูลเน้นช่วยเหลือให้องค์กรต่างๆเช่นหน่วยงานรัฐบาลมหาวิทยาลัยและห้องสมุดสามารถเก็บรักษาบันทึกสำคัญได้อย่างปลอดภัยเป็นเวลาหลายศตวรรษ เพราะไมโครฟิล์มรุ่นใหม่สามารถป้องกันภัยคุกคามทางไซเบอร์และ AI ข้อมูลที่บันทึกบนไมโครฟิล์มเป็นสื่ออนาล็อกแบบออฟไลน์แฮกเกอร์มัลแวร์หรือแรนซัมแวร์ไม่สามารถเจาะเข้ามาแก้ไขหรือลบข้อมูลจากระยะไกลได้ ไมโครฟิล์มผลิตจากวัสดุทนทานพิเศษโดยใช้ชั้นสารไวแสงเจลาตินซิลเวอร์เคลือบบนฐานฟิล์มทำให้ยืดอายุการใช้งานได้นานถึง 500 ปีเมื่อจัดเก็บในห้องที่ควบคุมอุณหภูมิความชื้นและภาชนะตามมาตรฐานอย่างเคร่งครัดโดยฟิล์ม 1 ม้วนจะเก็บข้อมูลได้ราว2,500 หน้าหรือเทียบเท่าไฟล์สแกนประมาณ 250 MB เตรียมวางจำหน่ายทั่วโลกตั้งแต่ปี 2027 ผ่านทาง Genus ที่เป็นผู้เชี่ยวชาญด้านไมโครฟิล์มโดยช่วงแรกจะวางจำหน่าย 4 กลุ่มผลิตภัณฑ์ยกตัวอย่างเช่นฟิล์มสำหรับถ่ายบันทึก , ฟิล์มสำหรับทำสำเนา , ฟิล์มสำหรับจัดเก็บเอกสารเป็นต้น ที่มา "
+  },
+  {
+   "source": "OpenAI",
+   "title": "How we built Intelligent UI in ChatGPT",
+   "url": "https://openai.com/index/how-we-built-intelligent-ui",
+   "published": "2026-12-18T08:00:00+00:00",
+   "summary": "There’s almost no limit to the kinds of questions and tasks people bring to ChatGPT. In the four years since launching it, our models have become much more capable of answering questions and getting things done, mostly in text. Eventually, the answer format itself became a limit to tapping our models’ usefulness. A model that understands a difficult idea, for example, should be able to draw a diagram to make it click. A model that understands what you’re trying to do should be able to build a tool to help you take action. To give ChatGPT expressive freedom while keeping the speed and native feel of chat, we built Intelligent UI, a system that allows ChatGPT to answer questions with a user interface designed just for that answer. In this post, we’ll explain how we built Intelligent UI by introducing a new, more expressive response format that determines both what the user sees and how they can interact with it. Supporting this format required our team to build a new server-side compiler, a client runtime, and platform-native renderers into ChatGPT’s response stack. These changes make up some of the largest updates to ChatGPT’s response system since its original launch. The beta open"
+  },
+  {
+   "source": "Techsauce",
+   "title": "นพ พงศธร เปิดตัว ZT1 Ventures ปั้นหลักสูตรธุรกิจครบวงจร พร้อมเชื่อมโอกาสสู่สนามนักลงทุน",
+   "url": "https://techsauce.co/news/zt1-ventures-launch-4-partners-investor-network",
+   "published": "2026-12-18T06:44:23+00:00",
+   "summary": "คุณนพ พงศธร ธนบดีภัทร เปิดตัว ZT1 Ventures (Zero to One Ventures) บริษัทด้านการศึกษาสำหรับเจ้าของธุรกิจ ภายใต้แนวคิด “Start Again from Zero to One” โดยวางโมเดลใหม่ที่เลือกสอนโดยไปจับมือกับผู้ประกอบการตัวจริงในแต่ละอุตสาหกรรมเพื่อร่วมกันพัฒนาหลักสูตรเชิงลึก พร้อมวางเป้าหมายสำคัญคือการต่อยอดผู้เรียนไปสู่การพบปะนักลงทุน ผู้บ่มเพาะธุรกิจ และโอกาสทางธุรกิจใหม่ ๆ ในอุตสาหกรรมนั้น ทำไมต้องจับมือคนทำจริง? คุณนพ พงศธร เผยว่า ZT1 Ventures ยังคงยึดมั่นในจุดยืนการเป็นสถาบันการศึกษาสำหรับเจ้าของธุรกิจ โดยเจ้าของธุรกิจ อย่างไรก็ตาม การจะถ่ายทอดองค์ความรู้เชิงลึกให้ตอบโจทย์ความท้าทายของแต่ละอุตสาหกรรมไม่สามารถทำได้ด้วยตัวคนเดียวอีกต่อไป “เราเข้าใจเรื่องการตลาด การบริหาร และการเงิน แต่สำหรับรายละเอียดเฉพาะทางอย่างการจัดการสต็อกหรือโลจิสติกส์ของธุรกิจแฟชั่น จำเป็นต้องให้คนที่มีประสบการณ์ตรงและทำธุรกิจนั้นจริง ๆ มาเป็นผู้ถ่ายทอด” เจาะลึก 4 พาร์ทเนอร์หลักสูตรเฉพาะทาง ภายในงานได้มีการเปิดตัว 4 พาร์ทเนอร์หลักที่เข้ามาร่วมขับเคลื่อนหลักสูตรเฉพาะอุตสาหกรรม ดังนี้ Fashion Venture (ร่วมกับ SOS): ต่อยอดจาก Fashion Masterclass ที่เปิดสอนมาแล้ว 2 รุ่น โดยเตรียมเปิดรุ่นที่ 3 ในเดือนมีนาคม 2027 พร้อมเปิดตัวหลักสูตรใหม่ Backstage to Runway ที่จะเจาะลึกระบบหลังบ้านของธุรกิจแฟชั่นโดยเฉพาะ Restaurant Venture (ร่วมก"
+  },
+  {
+   "source": "Techsauce",
+   "title": "Google DeepMind เปิดตัว EmbeddingGemma for Biomedicine AI ค้นหาภาพเอกซเรย์ รายงานแพทย์ และข้อมูลยีน ได้ในตัวเดียว",
+   "url": "https://techsauce.co/healthtech/google-deepmind-embeddinggemma-biomedicine-medical-ai-embedding",
+   "published": "2026-12-18T05:17:35+00:00",
+   "summary": "ภาพเอกซเรย์ทรวงอก รายงานผลอ่านฟิล์มของรังสีแพทย์ และข้อมูลยีนจากเซลล์ ล้วนเป็นข้อมูลการแพทย์ที่มีค่า แต่กลับถูกเก็บไว้คนละระบบ และต้องใช้ AI คนละตัวอ่าน แพทย์ที่อยากหาภาพของเคสที่คล้ายคนไข้ตรงหน้าด้วยการพิมพ์อาการลงไป หรือนักวิจัยที่อยากโยงข้อมูลเซลล์เข้ากับงานวิจัยที่ตีพิมพ์แล้ว จึงต้องค้นทีละระบบแล้วนำมาต่อกันเอง โจทย์นี้คือสิ่งที่ Google DeepMind ตั้งใจแก้ด้วย EmbeddingGemma for Biomedicine โมเดล AI ด้านการแพทย์ที่เพิ่งเปิดตัว ซึ่งแปลงภาพทางการแพทย์ (Medical Images) ข้อความทางคลินิก (Clinical Text) และข้อมูลการแสดงออกของยีนระดับเซลล์เดี่ยว (Single-cell Gene Expression Profiles) ให้มาอยู่ในพื้นที่ข้อมูลเดียวกัน (Embedding Space) โดยส่วนที่ใช้อ่านข้อความและภาพมีขนาดเพียง 440 ล้านพารามิเตอร์ จึงรันบนเซิร์ฟเวอร์ของโรงพยาบาลเองได้โดยไม่ต้องส่งข้อมูลคนไข้ออกไปข้างนอก และเปิดให้นักพัฒนากับนักวิจัยดาวน์โหลดไปใช้ได้ฟรี Embedding คือการแปลงข้อมูลให้เป็นชุดตัวเลขยาวๆ (เวกเตอร์) ที่เก็บความหมายของข้อมูลชิ้นนั้นไว้ ข้อมูลที่ความหมายใกล้กันจะได้ชุดตัวเลขที่อยู่ใกล้กัน เมื่อภาพเอกซเรย์ที่พบภาวะปอดอักเสบกับประโยคในรายงานที่บรรยายภาวะเดียวกันถูกแปลงไปอยู่ในพื้นที่เดียวกัน ระบบจึงใช้ข้อความค้นหาภาพ หรือใช้ภาพค้นหารายงานที่ตรงกันได้ ทั้งนี้ โมเดลตัวนี้ไม่ได้เขียนคำตอบเอง แต่ทำหน้าที่เป็นชั้นค้นหาแ"
+  },
+  {
+   "source": "Hugging Face",
+   "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+   "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+   "published": "2026-12-18T05:00:13+00:00",
+   "summary": "If the prompt already says “Use Arabic script only,” does it matter whether it’s written in English or Arabic? For Arabic transcription, it’s worth testing both. On the 6,189-clip SADA test set, NVIDIA Nemotron 3.5 Transcribe’s word error rate (WER) was 19.9% lower with the Arabic instruction. Follow-up experiments showed that both instruction language and wording contributed to the improvement. On one Arabic recording, the English prompt produced text in Tamil script. The Arabic prompt produced a transcript that matched the reference after normalization. A separate comparison across all six Open Universal Arabic ASR Leaderboard test sets also showed lower error rates with the Arabic instruction, although the English and Arabic runs used different hardware. Nemotron 3.5 Transcribe is an instruction-following speech model. As described in the technical report , the model combines a speech encoder that turns audio into embeddings and a language model that generates the transcript from those embeddings and the user's text instruction. The instruction can ask for verbatim text, a cleaned written form, translation, speaker labels, or other output styles. It is therefore part of the tran"
+  },
+  {
+   "source": "Techsauce",
+   "title": "เปิดรายชื่อ 100 สตาร์ทอัปมูลค่าสูงสุดจาก Y Combinator ปี 2026 AI และฟินเทคครองลิสต์ มูลค่ารวม 55 ล้านล้านบาท",
+   "url": "https://techsauce.co/tech-and-biz/yc-top-100-companies-2026",
+   "published": "2026-12-18T04:28:02+00:00",
+   "summary": "Y Combinator (YC) โครงการบ่มเพาะสตาร์ทอัปชื่อดังจากซิลิคอนวัลเลย์ ประกาศรายชื่อ YC Top 100 Companies 2026 ซึ่งจัดอันดับ 100 บริษัทเอกชนที่มีมูลค่าสูงที่สุดในบรรดาบริษัทที่เคยผ่านโครงการ YC การจัดอันดับครั้งนี้ใช้มูลค่าบริษัทจากการระดมทุนรอบล่าสุด ระหว่างเดือนมกราคม 2024 ถึงพฤศจิกายน 2026 ทั้ง 100 บริษัทมีมูลค่ารวมกันกว่า 55 ล้านล้านบาท และสร้างงานไปแล้วกว่า 57,000 ตำแหน่ง ในวันเดียวกัน YC ยังเปิดตัว YC Hall of Fame ซึ่งรวมบริษัทจากโครงการที่เข้าตลาดหลักทรัพย์ไปแล้ว หรือถูกซื้อกิจการในดีลใหญ่ ใครติด 10 อันดับแรก ? อันดับ 1 คือ OpenAI ผู้พัฒนา ChatGPT อันดับ 2 คือ Stripe บริษัทระบบรับชำระเงินออนไลน์ ส่วนอันดับอื่น ๆ ใน 10 อันดับแรก ได้แก่ OpenAI (ผู้พัฒนา ChatGPT) Stripe (ระบบรับชำระเงินออนไลน์) Kalshi (แพลตฟอร์มให้ซื้อขายการคาดการณ์ผลของเหตุการณ์) Whatnot (แพลตฟอร์มไลฟ์ขายของ) Rippling (ซอฟต์แวร์บริหารงาน HR และไอที) Deel (ระบบจ้างงานและจ่ายเงินเดือนพนักงานทั่วโลก) Helion Energy (พัฒนาพลังงานฟิวชัน) Supabase (ฐานข้อมูลสำหรับนักพัฒนา) Stoke Space (พัฒนาจรวดที่นำกลับมาใช้ซ้ำได้) Replit (แพลตฟอร์มเขียนโค้ดด้วย AI) ที่น่าสนใจคือ 10 อันดับแรกไม่ได้มีแค่บริษัทซอฟต์แวร์ เพราะมีบริษัทพลังงานอย่าง Helion Energy และบริษัทจรวดอย่าง Stoke Space ติดอันดับด้วย อุตสาหกรรมไหนที่มาแรง ? YC แบ่ง 100 "
+  },
+  {
+   "source": "The Verge",
+   "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
+   "published": "2026-12-18T02:01:55+00:00",
+   "summary": "To power Meta's planned data center in rural Louisiana, local utility Entergy wants to build seven new gas-fired power plants. It's an egregious example of how energy-hungry AI could saddle nearby residents with higher electricity bills when utilities try to recoup the costs of building new infrastructure. The Louisiana Public Service Commission (LPSC) approved Entergy's proposal on Wednesday after heated debate over whether the companies are in compliance with rules Congress just passed to prevent data centers from raising residents' utility bills. Donald Trump signed a sweeping permitting bill into law earlier this month, called the Bipa … Read the full story at The Verge."
+  },
+  {
+   "source": "TechCrunch",
+   "title": "Thinking Machines launches its real-time AI model in limited preview",
+   "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+   "published": "2026-12-18T01:32:25+00:00",
+   "summary": "Mira Murati wants to be known for doing what she says she’ll do. On that front, her company, Thinking Machines Lab (TML), just fulfilled a small promise it made in spring by releasing a limited public preview of its real-time AI model. People in the U.S. can now play around with a free web demo . Called Inkling Interaction, the voice, video, and screen-sharing model can listen and respond to users at the same time. It runs continuously, decides based on the context whether to jump in or keep quiet, and can hand harder tasks to background agents while the conversation continues, according to the company. In video examples embedded in the company’s blog post , a tutor built by the online learning platform Brilliant politely interrupts and redirects a “student” (a Brilliant employee) as he walks through a math equation to help him get to the right answer. In other examples, the model turns a spoken idea into a chart, a 3D model, and a web page at once. Murati is trying to move her company forward, but she keeps getting pulled back to the OpenAI turmoil of late 2023 , when she briefly served as interim CEO. Next week, that moment reaches the big screen in “Artificial,” a film in which "
+  }
+ ]
+}
