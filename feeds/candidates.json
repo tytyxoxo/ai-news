@@ -1,0 +1,210 @@
+{
+ "generated_at": "2027-01-02T14:36:08.242972+00:00",
+ "window_hours": 36,
+ "failed_feeds": [],
+ "items": [
+  {
+   "source": "Blognone",
+   "title": "ซีอีโอ Microsoft AI คาดการณ์ 15 สิ่งที่จะเกิดขึ้นกับวงการ AI ในปี 2027",
+   "url": "https://www.blognone.com/node/152526",
+   "published": "2027-01-02T11:36:02+00:00",
+   "summary": "ซีอีโอ Microsoft AI คาดการณ์ 15 สิ่งที่จะเกิดขึ้นกับวงการ AI ในปี 2027 Body Mustafa Suleyman ซีอีโอ Microsoft AI หน่วยงานด้านปัญญาประดิษฐ์ของไมโครซอฟท์ (เขาเป็นหนึ่งในผู้ร่วมก่อตั้ง DeepMind) โพสต์บทความบน X เกี่ยวกับการคาดการณ์ 15 สิ่งที่จะเกิดขึ้นกับ AI ในปี 2027 ในภาพรวมเขามองว่า AI จะฉลาดและเหนือกว่ามนุษย์ในปีนี้ ซึ่งสร้างความกังวลว่าจะเกิดอะไรขึ้นต่อไป ดังนั้นการทำให้ AI ยังปลอดภัยและถูกควบคุมไว้ได้จึงเป็นสิ่งสำคัญที่สุดในเวลานี้ หากทุกอย่างทำได้ถูกต้อง AI จะสร้างคุณภาพชีวิตของผู้คนให้ดีขึ้นได้ 15 ข้อที่ Suleyman คาดการณ์มีดังนี้ บริษัท AI ชั้นนำจะมีโมเดล AI ที่ดีมากขึ้นและทิ้งห่างคู่แข่ง เพราะการมีทรัพยากรประมวลผลมากกว่า กระบวนการเรียนรู้ปรับปรุงซ้ำ (RSI - Recursive Self-Improvement) ทำให้โมเดลฉลาดขึ้นแบบก้าวกระโดดกว่าเดิม โมเดล Open weight จะตามหลังกว่าเดิม โดยมองว่าโมเดลเหล่านี้ปัจจุบันพึ่งพาการ Distillation จากโมเดลปิดชั้นนำ การเข้าถึง API ของโมเดลรุ่นล้ำหน้าที่สุด จะใช้การคัดกรองแบบ KYC ตามระดับการยอมรับความเสี่ยง วงการชีววิทยาจะพบความก้าวหน้า ในระดับที่เดิมใช้เวลาเป็นร้อยปี การวินิจฉัยโรคด้วย AI จะดีกว่าแพทย์ที่เก่งที่สุด หุ่นยนต์ Humanoid (จากจีน) มากกว่า 1 แสนตัว จะเข้าสู่ตลาด ส่งผลกระทบต่อภาคแรงงาน มีการโจมตีทางไซเบอร์ต่อโครงสร้างพื้นฐานสำคัญมากขึ้น ผู้นำโลกจะเริ่มทำข"
+  },
+  {
+   "source": "The Standard",
+   "title": "AI ยังไม่ทำคนตกงานครั้งใหญ่ในปี 2027 แต่ ‘เด็กจบใหม่’ เสี่ยงหางานยากขึ้น เมื่อบริษัทชะลอรับพนักงานระดับเริ่มต้น",
+   "url": "https://thestandard.co/ai-job-market-impact-entry-level/",
+   "published": "2027-01-02T07:20:37+00:00",
+   "summary": "ผลสำรวจนักเศรษฐศาสตร์ 193 คนของ Financial Times ชี้ว่า ตลาดแรงงานของเศรษฐกิจขนาดใหญ่น่าจะรับแรงกระแทกจาก AI ได้ในปีนี้ แต่ภาพรวมที่ดูมั่นคงซ่อนความเปราะบางของคนรุ่นใหม่ไว้ โดยบัณฑิตจบใหม่และพนักงานออฟฟิศระดับต้นเป็นกลุ่มที่ถูกมองว่าเสี่ยงต่อการชะลอจ้างงานมากที่สุด Evarist Stoja ศาสตราจารย์ด้านการเงินจาก University of Bristol มองว่าจำนวนงานรวมแทบไม่เปลี่ยน แต่ AI กำลัง “ปิดประตูใส่คนที่จะเข้ามาใหม่” มากกว่าผลักพนักงานเดิมออก สัญญาณคล้ายกันเกิดขึ้นในจีน โดย Lynn Song หัวหน้านักเศรษฐศาสตร์ภูมิภาค Greater China ของ ING ระบุว่า ตัวเลขการจ้างงานรวมยังได้รับผลกระทบจำกัด แต่นายจ้างระมัดระวังขึ้นเมื่อรับพนักงานระดับเริ่มต้น มุมมองต่อผลสุทธิของ AI ต่อการจ้างงานในเศรษฐกิจขนาดใหญ่ จากการสำรวจเมื่อเดือนธันวาคม มีดังนี้ เปลี่ยนแปลงน้อยมากหรือไม่เปลี่ยน ราว 55%, ลดลงปานกลาง 36%, เพิ่มขึ้นปานกลาง เกือบ 4% และลดลงอย่างมีนัยสำคัญ 3% สำหรับสหรัฐฯ Mark Zandi หัวหน้านักเศรษฐศาสตร์ของ Moody’s ประเมินว่างานที่เพิ่มขึ้นกับงานที่หายไปจะหักล้างกันในปี 2027 ฝั่งที่ได้ประโยชน์คือก่อสร้างและการผลิตที่โตตามโครงสร้างพื้นฐาน AI รวมถึงธุรกิจผู้บริโภคที่ได้แรงหนุนจากความมั่งคั่งของกระแสเทคโนโลยี ส่วนฝั่งที่ได้รับผลกระทบต่องานคือบริการวิชาชีพ ข้อมูลข่าวสาร และการเงิน ผลสำรวจสอดคล้องกับการศึกษาของ OECD ในเดือนธันวาคม"
+  },
+  {
+   "source": "The Standard",
+   "title": "สรุปเทรนด์ AI 2027 จาก AWS และสถาบัน BDI องค์กรต้องปรับตัวอย่างไร ในโลกที่ AI ฝังตัวอยู่ในทุกบทบาท",
+   "url": "https://thestandard.co/aws-bdi-ai-trends-2027/",
+   "published": "2027-01-02T06:38:53+00:00",
+   "summary": "ผลสำรวจเทรนด์ AI 2027 ชี้ธุรกิจในอาเซียนนำ AI ไปใช้แล้ว 40% แต่ 74% ขององค์กรไทยยังติดอยู่แค่ระดับพื้นฐาน โดยท่ามกลางความท้าทายเรื่องการวัดคุณค่าทางธุรกิจ ทำให้คำถามใหญ่ในปัจจุบันเปลี่ยนจากเรื่องการใช้งานไปสู่การสร้างคุณค่าและความปลอดภัยอย่างแท้จริง ประเด็นสำคัญ ประเด็นสำคัญ AI วิวัฒนาการก้าวกระโดด เร็วกว่าที่หลายคนคิดไว้มาก ใช้ AI กันอย่างแพร่หลาย แต่คุณค่ายังตามไม่ทัน AI กลายเป็นพื้นฐานไม่ต่างจากไฟฟ้า คอขวด AI ย้ายจากเทคโนโลยีไปอยู่ที่ ‘องค์กร’ AI ไม่ได้มาแทนคน แต่เด็กจบใหม่กำลังลำบาก ยุคแห่ง Verification เมื่อมนุษย์ตรวจงาน AI ไม่ทันอีกต่อไป สงครามไซเบอร์ที่มองไม่เห็น ‘AI vs AI’ 5 คำถามที่ผู้นำองค์กรไทยต้องตอบให้ได้ในปี 2027 THE STANDARD WEALTH ชวนทุกคนมองอนาคตของ AI ในปี 2027 ผ่านมุมมองจากผู้บริหาร AWS ต่อภาคธุรกิจ โดยเฉพาะในอาเซียน รวมทั้งมุมมองจากผู้บริหารสถาบันข้อมูลขนาดใหญ่ (BDI) ที่ฉายภาพการใช้งาน AI ในไทย รวมถึงเทรนด์ที่น่าสนใจจากงานวิจัยของ Harvard, MIT, Stanford และ McKinsey เพื่อฉายภาพอนาคตที่กำลังจะมาถึง AI วิวัฒนาการก้าวกระโดด เร็วกว่าที่หลายคนคิดไว้มาก ศ.ดร.ธีรณี อจลากุล ผู้อำนวยการสถาบันข้อมูลขนาดใหญ่ (องค์การมหาชน) หรือ BDI บอกว่า ปี 2026 คือปีที่ AI ในงานพัฒนาซอฟต์แวร์เปลี่ยนแปลง ‘แรงที่สุด’ เท่าที่เคยเห็น ย้อนไปเมื่อปลายปี 2025 หลายคนยังพูดว่า AI ยังไม่ฉลาดเท่าไร"
+  },
+  {
+   "source": "arXiv cs.AI",
+   "title": "SLMCoach: Context-Adaptive LM-Head Caching with Cross-Turn Reuse for Efficient Small Language Model Inference",
+   "url": "https://arxiv.org/abs/2612.49216",
+   "published": "2027-01-02T05:00:00+00:00",
+   "summary": "arXiv:2612.49216v1 Announce Type: new Abstract: Small language models (SLMs) have emerged as a promising solution for privacy-preserving, low-latency artificial intelligence on edge devices. However, SLM inference remains constrained by memory footprint and data-movement overhead, with the vocabulary-dependent language modeling head (LM-head) constituting a substantial bottleneck. Existing vocabulary-reduction methods reduce these costs but typically treat queries independently, overlooking the temporal locality inherent in multi-turn interactions and missing opportunities to reuse LM-head rows across turns. To address this limitation, we formulate the cross-turn LM-head caching problem and introduce SLMCoach, a context-adaptive framework for efficient multi-turn SLM inference. By exploiting contextual continuity across dialogue turns, SLMCoach selectively retains LM-head rows with high reuse potential and incrementally updates a budget-constrained cache, reducing redundant parameter movement across consecutive queries. Empirical evaluations on a multi-turn dialogue benchmark demonstrate that SLMCoach reduces the LM-head footprint by 99.2% and peak GPU memory by 51.5% while maintai"
+  },
+  {
+   "source": "arXiv cs.AI",
+   "title": "An Agent-Native Compliance Database: Verifiable Records, Erasure and Oversight for AI Agents under the EU AI Act, DORA and GDPR",
+   "url": "https://arxiv.org/abs/2612.49247",
+   "published": "2027-01-02T05:00:00+00:00",
+   "summary": "arXiv:2612.49247v1 Announce Type: new Abstract: Organisations that run AI agents in regulated work must keep automatic records of what the agents did (EU AI Act Art. 12), protect them against tampering and deletion (DORA), erase personal data on request (GDPR Art. 17), keep people in control of the agents (AI Act Art. 14), and report incidents on fixed clocks. This paper evaluates every core feature of ZizkaDB, an agent-native compliance database, against those obligations, with eleven experiments on the released software. Of 17 classes of change by a database writer, the server's own check caught 7, the offline verifier 9, and the offline verifier given an export the auditor kept 15; we state the two attacks no check can catch and why. An erasure removed a person from rows, indexes, vectors, caches, logs and later exports, while their bytes stayed in the database files until VACUUM FULL, in the write-ahead log and in earlier backups; we quantify each. Causal chains and past states were rebuilt exactly in all sampled cases. A suspended agent started no further action in 50 trials and stopped within 5 ms at the median; access ended within 8 ms of an identity provider's deprovisionin"
+  },
+  {
+   "source": "arXiv cs.AI",
+   "title": "Akili: Recognition of Prior Exposure Under Bounded Language Model Memory",
+   "url": "https://arxiv.org/abs/2612.49257",
+   "published": "2027-01-02T05:00:00+00:00",
+   "summary": "arXiv:2612.49257v1 Announce Type: new Abstract: When a language model cannot reproduce a fact, should it search its history or report that the user never supplied it? We formalize prior exposure as membership of an address in a context and separate it from exact recall of the associated value. We derive a storage comparison for idealized addresses and a break-even condition for retrieval under false denials. In preliminary experiments on synthetic English facts, linear probes distinguished supplied from absent facts after exact recall failed. With attention restricted in Qwen3.5-0.8B-Base, probe $\\mathrm{AUROC}$ fell from $0.944$ at $500$ filler tokens to $0.802$ at $2{,}000$. In Mamba-370M, it reached $0.956$ at $8{,}000$ tokens, where the true answer's likelihood alone scored $0.952$. These results support a behavioral distinction between exposure and exact recall. They leave open whether a probe can recognize the association independently of residual information about its value."
+  },
+  {
+   "source": "arXiv cs.AI",
+   "title": "Model-dependent effects of scientific investigation protocols on large language model agents evaluating fungal electrical patterns",
+   "url": "https://arxiv.org/abs/2612.49295",
+   "published": "2027-01-02T05:00:00+00:00",
+   "summary": "arXiv:2612.49295v1 Announce Type: new Abstract: Recurrent electrical waveforms in fungal mycelia can resemble control signals or recording artifacts. We used this ambiguity to test how language model agents gather evidence before reaching a conclusion. We identified 69 source patterns across four recordings and compared each pattern with the other three recordings, yielding 207 cases. For each case, agents could request the results of six precomputed tests. We evaluated ten open-weight language models under two protocols (4,140 runs). The Ordinary protocol allowed agents to select tests and decide when to stop. The Scientific protocol also required explicit hypotheses, predictions, and updates. We measured both agreement with a predefined evidence rubric and whether the evidence acquired by the agent uniquely determined the reference level. Under the Scientific protocol, agreement rose by 14.0 percentage points for Qwen3.5-9B and 16.9 points for Qwen3.5-27B. Both models stopped prematurely less often and acquired sufficient evidence more often. For Qwen3.5-2B, observed agreement rose by 6.8 points (95% bootstrap interval, -1.0 to +14.5), while evidence sufficiency fell by 29.5 poin"
+  },
+  {
+   "source": "arXiv cs.AI",
+   "title": "On the reliability of introspective self-reports in language models",
+   "url": "https://arxiv.org/abs/2612.49305",
+   "published": "2027-01-02T05:00:00+00:00",
+   "summary": "arXiv:2612.49305v1 Announce Type: new Abstract: Language models can report on their internal states, but it is unclear whether these reports reflect internal representations, or expectations communicated via the prompt. This study evaluates the validity of these reports by comparing contrastive activation addition with norm-matched orthogonal sham interventions, and by independently manipulating textual expectations. The experiments are 4,232 evaluation trials and 24 replay trials, in six factorial blocks and a longer comparison of three model checkpoints over 50 additional topics. For the original Qwen engagement experiment, the expectation cue resulted in a probability contrast of 0.620 in the absence of an activation intervention, compared to a neutral target-minus-sham contrast of 0.0067 (95% confidence interval, -0.00002 to 0.0126). For the 50 additional topics, Qwen 0.5B produced steering and ordinal expectation contrasts of 0.0028 and 0.0137 respectively. This latter contrast was boosted to 0.173 by replacing the ordinal cue with a direct statement of expectation, without changing the tasks or reporting questions. The differences of the quantised Qwen 3B checkpoint in steeri"
+  },
+  {
+   "source": "arXiv cs.AI",
+   "title": "Artifact-Driven Metadata Schema Development: A Human-in-the-Loop Methodology with Multimodal LLMs",
+   "url": "https://arxiv.org/abs/2612.49306",
+   "published": "2027-01-02T05:00:00+00:00",
+   "summary": "arXiv:2612.49306v1 Announce Type: new Abstract: Institutional documents present data in tables, charts, maps, and dashboards. In the absence of a suitable metadata schema for these data artifacts, systematic metadata extraction faces a bootstrapping problem: the descriptive fields must first be established by discovering and reconciling concepts across heterogeneous artifacts without a predefined structure to guide the process. We present an artifact-driven, human-in-the-loop methodology that develops an operational schema through explicit, evidence-preserving semantic transformations connected by intermediate knowledge artifacts. Within this workflow, multimodal large language models (LLMs) support artifact interpretation, semantic synthesis, comparison, and standards research, while human experts retain responsibility for conceptual boundaries, operational design, validation, and final refinement decisions. As a case study, we applied the methodology to 210 data snapshots---individual data artifacts extracted from document pages---and evaluated the initial schema on a separate held-out collection. The validation results provided evidence that the initial field inventory was adequ"
+  },
+  {
+   "source": "arXiv cs.AI",
+   "title": "Rigorous Knowledge and Efficient Queries for Trustworthy AI, Proceedings of the 5th Workshop on Logic and Practice of Programming (LPOP)",
+   "url": "https://arxiv.org/abs/2612.49312",
+   "published": "2027-01-02T05:00:00+00:00",
+   "summary": "arXiv:2612.49312v1 Announce Type: new Abstract: This proceedings contains abstracts and position papers for the work presented at the fifth Logic and Practice of Programming (LPOP) Workshop. The workshop was held in Lisbon, Portugal, on July 25, 2026, in conjunction with the Federated Logic Conference (FLOC). The focus of this workshop is Rigorous Knowledge and Efficient Queries for Trustworthy AI, with invited talks by Carla Gomes, Fritz Henglein, Anil Nerode, and Moshe Vardi."
+  },
+  {
+   "source": "arXiv cs.AI",
+   "title": "Assayer: Aggressive Compilation, Conservative Release for Tool-Using LLM Agents on Edge Devices",
+   "url": "https://arxiv.org/abs/2612.49335",
+   "published": "2027-01-02T05:00:00+00:00",
+   "summary": "arXiv:2612.49335v1 Announce Type: new Abstract: Deploying a tool-using LLM agent on an edge device means lossy cuts at every layer, from control flow and prompts to weights, reasoning, model and decoder, and the losses are behavioral: an unrequested write or a wrong recipient is invisible to perplexity, throughput and often aggregate accuracy. We present Assayer, an agent compiler whose passes span six layers and whose builds ship only after a statistical release gate on fresh held-out scenarios: a non-inferiority test on task success, a zero-tolerance guardrail on prohibited writes, device budgets and a provenance audit. Across ten preregistered held-out gate runs (8,980 episodes) on an Apple M4 Pro laptop, configuration passes alone trade quality for speed, while passes that change what is computed do not: against the strongest uncompiled baseline, the same 4B model with full reasoning (81.0%), a plan-workflow build of a mixture-of-experts model with 3B active parameters scores 99.7% at 0.21x its median latency, and a distilled 0.8B student 100% at 0.10x. The gate rejected three runs that won on speed and accuracy, and we show that the per-example negative-flip criterion used for"
+  },
+  {
+   "source": "arXiv cs.AI",
+   "title": "Does a Benchmark Auditor Beat Flagging Everything? Pricing Defects in Evaluation Environments by Expected Loss",
+   "url": "https://arxiv.org/abs/2612.49351",
+   "published": "2027-01-02T05:00:00+00:00",
+   "summary": "arXiv:2612.49351v1 Announce Type: new Abstract: Benchmark auditors are usually judged by what they find. We judge one by whether running it beats a policy that ignores its input, and report its evidence at four levels of independence. Assay is a battery of eleven probe families over 16 defect classes that executes an environment and prices missed defects and false alarms on one expected-loss scale. On a development corpus of 33 environments with 54 planted defects it lowers expected loss from 474.0 for flagging everything to 57.0 (saving 417.0), but 25 of those environments are ours, and on the 8 third-party ones the saving is 76.0 (95% CI -4 to 121). In a registered held-out pilot on 87 inspect_evals tasks the battery made no finding and caught none of 40 labelled defects. A narrower rebuild check outside the battery, registered the same way on 234 tasks, caught 29 labelled tasks with 2 false alarms but did not beat flagging every task (saving 59.0, CI -66 to 167). Against 62 $\\tau^2$-bench defects an independent team fixed, recall is 0.339 (p=0.486 against random flagging at the same rate). Restating these results post hoc, we note that a binary auditor beats both constant polici"
+  },
+  {
+   "source": "arXiv cs.AI",
+   "title": "Discovering Covert Group-Conditional Behavior in LLMs",
+   "url": "https://arxiv.org/abs/2612.49353",
+   "published": "2027-01-02T05:00:00+00:00",
+   "summary": "arXiv:2612.49353v1 Announce Type: new Abstract: Mass manipulation can be instrumental in achieving ambitious goals, such as gaining power. A misaligned or misused AI may attempt to manipulate a population by covertly treating certain user groups differently. In this work, we present a pipeline to discover covert group-conditional behavior introduced by fine-tuning or prompting. Our pipeline uses helper LLMs to compare the group-conditional behavioral distributions of a target LLM. Our helper LLMs propose candidate user groups that may be affected, generate synthetic probing prompts, formulate hypotheses about behavioral differences, and score responses of the target LLM. We then identify the most differentiating behaviors and the most differently treated user groups. We evaluate our pipeline on currently published model organisms of hidden behavior, including AuditBench. Our pipeline detects the hidden group-conditional behavior and identifies the affected user group in 17 of 28 audits (AUC 0.72-0.77) but it also yields too many false positives for fully automated detection. Our work shows how helper LLMs can be used to automate the discovery of hidden behavior that targets specifi"
+  },
+  {
+   "source": "arXiv cs.AI",
+   "title": "Bridging Theory and Practice through LLM-Driven Knowledge Graph Construction",
+   "url": "https://arxiv.org/abs/2612.49363",
+   "published": "2027-01-02T05:00:00+00:00",
+   "summary": "arXiv:2612.49363v1 Announce Type: new Abstract: Scholarly research and professional practice often describe related phenomena using different vocabularies, limiting knowledge transfer between the two communities. We introduce AlignKG, an ontology-guided framework for constructing and integrating scholarly and practitioner knowledge graphs (KGs). Using marketing as a testbed, AlignKG combines ontology-guided extraction, relation canonicalization, entity alignment, knowledge graph completion, and importance-weighted expert validation. Expert assessment of the evaluated ontology hierarchy yields 94.7% correctness. Ontology-guided filtering improves triple precision by 4.0-6.8 percentage points across three baselines, while AlignKG achieves 63.7% precision, outperforming the strongest ontology-filtered baseline by 3.9 percentage points. In bidirectional cross-source correspondence recovery, DistMult achieves Hits@10 of 57.2% and 48.9% for practice-to-theory and theory-to-practice retrieval, respectively, on the validation split. Expert assessment of scholarly and practitioner triples reveals discrepancies between automated and human judgments, highlighting the importance of domain-spec"
+  },
+  {
+   "source": "arXiv cs.AI",
+   "title": "Imitating Human Mouse Movement with Diffusion Models, Action Chunking and Noise Control",
+   "url": "https://arxiv.org/abs/2612.49391",
+   "published": "2027-01-02T05:00:00+00:00",
+   "summary": "arXiv:2612.49391v1 Announce Type: new Abstract: Research has shown that diffusion models make strong behavior-cloning policies because they keep the variety of human behavior. We re-implement their method in a new domain, human mouse movement, using the SapiMouse dataset and closed-loop point-and-click play. Our reproduction confirms their finding: a 20-step diffusion policy reaches 98.7 percent of targets with a human-like speed profile, while a mean squared error (MSE) policy produces movements that are too straight and too short, which a learned detector identifies almost perfectly. The diffusion cursor does jitter, though it reverses direction about five times more often than people. We test three remedies: a clean-action-clipped sampler that removes a degenerate first reverse step, action chunking (predict 8 moves, execute 4), and a parameter that controls the noise re-injected at each reverse step. Lowering the noise removes the jitter but makes movements too straight and too slow, and a learned human-vs-AI detector spots them more easily, a concrete case of Goodhart's law. Chunking lowers detectability on average at every noise level, and in every seed at low noise. Our fina"
+  },
+  {
+   "source": "arXiv cs.AI",
+   "title": "FullStackArena: Evaluating Browser Agents in Dynamic and Temporally Evolving Full-Stack Environments",
+   "url": "https://arxiv.org/abs/2612.49404",
+   "published": "2027-01-02T05:00:00+00:00",
+   "summary": "arXiv:2612.49404v1 Announce Type: new Abstract: Existing browser-use benchmarks largely assume a classical, static web architecture. In contrast, today's web relies heavily on dynamic, stateful, and temporal behaviors driven by asynchronous requests, persistent server communications, and real-time user interactions. Consequently, current agents struggle to handle the non-deterministic, partially observable nature of modern web applications. This exposes fundamental flaws not just in the models themselves, but in current agent architectures and prompting strategies. To address these deficiencies, we introduce FullStackArena, a novel browser-use benchmark that challenges web agents with complex, full-stack environments. FullStackArena encompasses six diverse, fully operational websites spanning online bidding, stock trading, ride-hailing, maps, social media, and video. While emulating the dynamic impact of time-sensitive events, the benchmark remains entirely self-hosted, deterministic, and reproducible. Across all 781 tasks, the four baseline models pass only 16-18% of attempts on average across our evaluation settings."
+  },
+  {
+   "source": "arXiv cs.AI",
+   "title": "Qualified to audit: A multi-aspect human--agent framework for trustworthy artificial intelligence in engineering systems",
+   "url": "https://arxiv.org/abs/2612.49412",
+   "published": "2027-01-02T05:00:00+00:00",
+   "summary": "arXiv:2612.49412v1 Announce Type: new Abstract: Artificial intelligence (AI) plans maintenance and inspects infrastructure, yet engineering organizations cannot reliably audit AI systems after every change. Agents built on large language models (LLMs) could close this gap, but convincing findings are easily accepted, and missed faults stay invisible. We propose qualification-based AI auditing: as in non-destructive testing, an auditor earns authority by finding hidden faults. The framework assesses six aspects of trust (data, model, explanation, operation, oversight, and agent conduct) with explicit engineering knowledge, and no aspect can compensate for another. It separates four roles: a program measures, an agent searches, a second agent objects, and an engineer decides. Detection probabilities with lower confidence limits determine where agents may conclude alone and what risk remains after a report without findings. In a controlled experiment with simulated endorsement, four LLMs audited 32 constructed cases from a milling line and a power grid with 72 hidden faults, and two others played engineers. With knowledge covering 54 of these faults, the framework significantly raised"
+  },
+  {
+   "source": "arXiv cs.AI",
+   "title": "SAGEflex: A Platform for Scalable Agent-based Grid-Edge Flexibility",
+   "url": "https://arxiv.org/abs/2612.49421",
+   "published": "2027-01-02T05:00:00+00:00",
+   "summary": "arXiv:2612.49421v1 Announce Type: new Abstract: To accommodate growing variable renewable generation and electrical demand without time-consuming and capital-intense network reinforcement, it is important to coordinate the millions of flexible grid-edge devices being added to power grids. This must be done under high uncertainty and nonlinear, nonconvex alternating current (AC) power flow constraints. Multi-agent learning allows scalable online execution, but offline training and development require repeated simulation, and existing learning platforms do not support grid-edge coordination at the million device scale. We present SAGEflex, an accelerator-agnostic platform built on open-source JAX with four key features. 1) Its extendable structure spans sites, distribution and transmission networks. 2) Jointly compiling simulation and learning increases GPU throughput by up to 14.2x. With 3,000 agents, SAGEflex achieves 626.3-818.9x the throughput of EPyMARL with 100 persistent CPU workers. 3) On one workstation GPU, sparse AC power flow is 116x faster than Numba-accelerated pandapower on a 70,000-bus transmission network and 142x faster than OpenDSS on an 853,503-node distribution n"
+  },
+  {
+   "source": "arXiv cs.AI",
+   "title": "Quantifying Prompt-Induced Structural Uncertainty in LLM Reasoning with Markov Models: A Case Study in Clinical Depression Detection",
+   "url": "https://arxiv.org/abs/2612.49431",
+   "published": "2027-01-02T05:00:00+00:00",
+   "summary": "arXiv:2612.49431v1 Announce Type: new Abstract: Large Language Models (LLMs) can generate different reasoning traces under repeated stochastic inference, while prompting strategies can reshape their structure. Yet prompting evaluations typically focus on output-level metrics such as accuracy or F1, revealing little about prompt-induced uncertainty in generated reasoning structure. We propose an empirical Markovian abstraction to characterize structural variation in observable, model-generated rationale traces through transitions between discrete semantic categories. This descriptive representation does not assume that the underlying autoregressive generation mechanism is Markovian over those categories. The framework characterizes prompt-conditioned transition diversity, trajectory length, recurrence, finite-sample structural variability, and inter-strategy divergence without interpreting these quantities as model confidence or latent epistemic uncertainty. On the DAIC-WOZ clinical interview dataset, we compare Direct Instruction (DI), Structured Reasoning (SR), and Chain-of-Thought (CoT) under in-sample and out-of-sample evaluation. The strategies exhibit distinct observed structu"
+  },
+  {
+   "source": "arXiv cs.AI",
+   "title": "How Faithful Is Environment Generation? Shared Drift in LLM-Built Benchmarks",
+   "url": "https://arxiv.org/abs/2612.49496",
+   "published": "2027-01-02T05:00:00+00:00",
+   "summary": "arXiv:2612.49496v1 Announce Type: new Abstract: LLM agents are evaluated and trained in environments that turn their attempts into verdicts, and building these environments is increasingly shared with agents. A generated environment may run without error yet reward behavior that its authors never intended, and this is rarely checked. We ask how faithful environment generation is. We take the maintained version of each benchmark as the reference and call any difference from its verdicts drift, which lets us measure fidelity without human labels. Eight models from six vendors build 14 environments of six kinds, from tool-use apps to hardware design and formal mathematics, and their builds judge 13,409 held-out answers. Builders drift together: the eight count as about one and a half independent ones, so no majority vote beats the best builder alone. Used once, a generated environment rarely has a significant effect on how solvers score, but when solvers refine against its verdicts, some builds lead them away from the reference while reporting success. Information from the reference lowers drift, and which kind helps depends on what is built: a verifier gains most, on average, from be"
+  },
+  {
+   "source": "arXiv cs.AI",
+   "title": "Newtonometry: Benchmarking AI Agents on Applied Science",
+   "url": "https://arxiv.org/abs/2612.49532",
+   "published": "2027-01-02T05:00:00+00:00",
+   "summary": "arXiv:2612.49532v1 Announce Type: new Abstract: We introduce Newtonometry, a benchmark of 41 applied-science tasks, from engineering and chemistry to economics, written by practicing scientists and engineers. Each task pairs a request with a folder of files such as data, drawings, code, and emails, and in most of the folders something is wrong or misleading. An agentic judge checks the finished work against the author's rubric, and an attempt passes only if it meets at least 95% of the criteria. Across 36 model configurations, the top-scoring one, GPT 6.3 Astra, passes 40.7% of its attempts and the median passes 5.3%. Ten of the tasks have no recorded pass. On the two tasks that we release in full, the leading models usually notice what is wrong with the data, but some use it anyway. The other 39 are held out to protect the leaderboard from contamination."
+  },
+  {
+   "source": "arXiv cs.AI",
+   "title": "ReCast: Compressing Recurrent Checkpoints with Three Inputs",
+   "url": "https://arxiv.org/abs/2612.49620",
+   "published": "2027-01-02T05:00:00+00:00",
+   "summary": "arXiv:2612.49620v1 Announce Type: new Abstract: Hybrid language models must recover a recurrent matrix at each cached branch point. We introduce ReCast, a checkpoint codec that predicts this matrix from the three inputs already stored for the layer's short convolution. Learned measurements correct the forecast, with adaptive per-head scales and sparse protection for outliers. On 320 held-out requests with Qwen3.5-2B, ReCast-3 uses 40% less recurrent storage than a two-axis four-bit quantizer (1.50 vs. 2.50 MiB) and lowers mean total variation by 29.6%. It keeps measured next-token accuracy within 0.12 percentage points of the baseline and improves agreement with the original model's top token by 1.02 points. For large checkpoint pools, ReCast-KV further reduces mean total variation by replaying a longer history inferred from attention keys and values. In a capacity-constrained scoring queue at 2.5 GiB, ReCast-3 increases throughput by 5.4% and reduces p95 latency from 388 to 362 ms."
+  },
+  {
+   "source": "arXiv cs.AI",
+   "title": "BPEByte: Reusing BPE Vocabulary Priors for Robust Patching in Hierarchical Byte-Level Language Models",
+   "url": "https://arxiv.org/abs/2612.49633",
+   "published": "2027-01-02T05:00:00+00:00",
+   "summary": "arXiv:2612.49633v1 Announce Type: new Abstract: Modern language models use Byte Pair Encoding (BPE) tokens as both input and prediction units, which makes their behavior depend on tokenizer-specific segmentation and causes sensitivity to prompt boundaries and character-level perturbations. Hierarchical byte-level models avoid this issue by operating on raw bytes while grouping them into patches for global processing. However, they typically place patch boundaries either from learned parser based on hidden states or heuristic rules based on whitespace. The former requires a neural forward pass to determine boundaries, whereas the latter is brittle under perturbation and undefined without word delimiters. As an alternative, we introduce BPEByte, a byte-level language model that repurposes a pretrained BPE vocabulary solely as a statistical prior for patch boundaries. Its parser, OnlineBPE, walks a byte trie built from this vocabulary and commits boundaries causally with O(1) CPU work per byte. At the 1B-parameter scale, BPEByte exhibits the smallest degradation under diverse byte-level perturbations among its matched counterparts while matching a subword Transformer on standard downs"
+  },
+  {
+   "source": "Blognone",
+   "title": "Anthropic ยอมรับความผิดพลาด ส่งชื่อแชทใน Claude ให้เวนเดอร์ภายนอก ตั้งแต่กลางปี 2024 บางกรณีมีข้อมูลพิกัดผู้ใช้งานด้วย",
+   "url": "https://www.blognone.com/node/152524",
+   "published": "2027-01-02T04:26:06+00:00",
+   "summary": "Anthropic ยอมรับความผิดพลาด ส่งชื่อแชทใน Claude ให้เวนเดอร์ภายนอก ตั้งแต่กลางปี 2024 บางกรณีมีข้อมูลพิกัดผู้ใช้งานด้วย Body Anthropic เปิดเผยข้อมูลในหน้าซัพพอร์ตของ Claude เกี่ยวกับการส่งข้อมูลของผู้ใช้งานไปให้ผู้ให้บริการภายนอกอย่างไม่ตั้งใจ ซึ่งผู้ให้บริการดังกล่าวคือ Sift ที่ Anthropic ใช้สำหรับงานตรวจจับการฉ้อโกงต่าง ๆ ข้อมูลที่ Anthropic บอกว่าถูกส่งไปให้ Sift ได้แก่ หัวข้อการแชท (Chat title) ซึ่งอาจเป็นการสรุปเองโดย Claude หรือจับคำสำคัญบางส่วนมาตั้งชื่อ หรือผู้ใช้งานกำหนดชื่อหัวข้อเอง ไม่ใช่ข้อมูลการแชททั้งหมด ส่วนที่กระทบได้แก่แชทจากเว็บและเดสก์ท็อป (มิถุนายน 2024-ธันวาคม 2026), Claude Code บนเว็บและเดสก์ท็อป (มกราคม 2026 ถึงธันวาคม), Claude Duet บนเว็บและเดสก์ท็อป (กันยายนถึงธันวาคม 2026) ไม่กระทบกับกลุ่ม API, 3P, Claude for Government ที่อยู่ของเพจ สำหรับการเปิดลิงก์เข้ามาที่ Claude แบบมี prompt ใน URL พิกัด (Location) หากเปิดให้ Claude เข้าถึงข้อมูลพิกัดอุปกรณ์ มีผลกระทบช่วง กันยายน 2025 ถึงกรกฎาคม 2026 Anthropic บอกว่าข้อมูลเหล่านี้ไม่จำเป็นสำหรับ Sift ในการตรวจสอบการฉ้อโกง และไม่ควรถูกส่งออกไป โดยกำลังแก้ไขปัญหานี้อยู่ รวมทั้ง Sift ก็กำลังลบข้อมูลที่เกี่ยวข้องทั้งหมดออกจากระบบ ส่วนคำแนะนำสำหรับผู้ใช้งานคืออัปเดตแอปสมาร์ทโฟนเป็นเวอร์ชันล่าสุด ส่วนบนเว็บและเดสก์ท็อป ให้ร"
+  },
+  {
+   "source": "Bloomberg",
+   "title": "Anthropic Apologizes for Sharing Claude Chat and Location Data",
+   "url": "https://www.bloomberg.com/news/articles/2027-01-01/anthropic-apologizes-for-sharing-claude-chat-and-location-data",
+   "published": "2027-01-01T20:12:38+00:00",
+   "summary": "Anthropic PBC has apologized for sharing chat and location data with an outside vendor following two privacy incidents disclosed in recent days."
+  },
+  {
+   "source": "TechCrunch",
+   "title": "How to regain control of your feed if you’re sticking with social media",
+   "url": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
+   "published": "2027-01-01T18:00:00+00:00",
+   "summary": "Quitting social media is easier said than done. But, if you’re tired of your feeds and aren’t ready to give up social media altogether, you can take steps to reclaim your feed across your favorite platforms. For years, social media giants controlled what users saw in their feeds. While people could follow accounts, like posts or hide content they didn’t enjoy, recommendation algorithms controlled what was shown to them. Now, social platforms are handing over some of their power by allowing users to personalize their algorithms with the help of AI. Beyond traditional “Not Interested” buttons, apps like Threads, Instagram, Bluesky, and TikTok have introduced tools that let people train their own algorithms and influence what appears in their feeds. The shift reflects an evolution in how recommendation systems work. Social media feeds are moving away from a one-size-fits-all TV channel and toward something more like a streaming service, where users can tune recommendations to their interests and have more control over what they see. For users, customizable algorithms mean feeds that better reflect their interests. For social media companies, they offer another way to boost engagement "
+  },
+  {
+   "source": "Bloomberg",
+   "title": "Top Democrat Jeffries Calls for AI Development Pause, FT Says",
+   "url": "https://www.bloomberg.com/news/articles/2027-01-01/top-democrat-jeffries-calls-for-ai-development-pause-ft-says",
+   "published": "2027-01-01T17:38:20+00:00",
+   "summary": "Democratic Representative Hakeem Jeffries, who’s poised to become speaker of the US House, called on artificial intelligence companies to pause the development of advanced models, the Financial Times reported."
+  },
+  {
+   "source": "Ars Technica",
+   "title": "Physical AI’s big year came with warning signs of a possible slowdown",
+   "url": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/",
+   "published": "2027-01-01T12:00:59+00:00",
+   "summary": "From carrying out wartime missions in Ukraine to sorting and delivering Amazon packages in suburban neighborhoods, robots and drones became far more commonplace through unprecedented deployments in 2026—and that does not even account for the relentless hype surrounding the small numbers of humanoid robots joining more time-tested robots in warehouses and factories. Many of these robots and drones have become increasingly autonomous, relying on AI models to sense and respond to real-world conditions while handling a growing array of tasks on land, sea, and air. Such physical AI systems can take the form of robotic arms on factory floors, wheeled robots navigating crowded warehouses or sidewalks, self-driving robotaxis and trucks on the roads, and delivery drones hovering over neighborhoods. Physical AI has also taken the form of drone boats or submersibles traversing the world’s oceans and shipping chokepoints, wheeled or tracked robots trundling across war-scarred battlefields, quadcopters doing surveillance and attack missions on the frontlines, and fixed-wing drones flying hundreds or thousands of miles to strike supply lines and cities. Read full article Comments"
+  },
+  {
+   "source": "Brand Inside",
+   "title": "ทรู เปิดดาต้ารับปีมะแม 2570 ปรากฏการณ์เคานต์ดาวน์ไอคอนสยาม ส่งความสุขสู่สายตาโลกสดผ่าน CNN ทราฟฟิก 5G ในงานพุ่ง 440%",
+   "url": "https://brandinside.asia/true-new-year-2027/",
+   "published": "2027-01-01T11:05:19+00:00",
+   "summary": "ทรู คอร์ปอเรชั่น เผยดาต้ารับศักราชใหม่ 2570 ปรากฏการณ์การใช้งานดิจิทัลตลอดช่วงเทศกาลส่งท้ายปีเก่าต้อนรับปีมะแม สะท้อนพลังแห่งการเฉลิมฉลองของคนไทยและนักท่องเที่ยวจากทั่วโลก โดยเฉพาะค่ำคืนวันที่ 31 ธันวาคม 2569 ที่แลนด์มาร์กเคานต์ดาวน์สำคัญทั่วประเทศกลายเป็นจุดรวมความสุขและการเชื่อมต่อผ่านโลกดิจิทัล ทั้งการแชร์ภาพ วิดีโอ ไลฟ์สตรีม โดยไฮไลต์คืนข้ามปีอยู่ที่งาน “Amazing Thailand Countdown 2027” ณ ไอคอนสยาม ที่มีปริมาณการใช้งานดาต้าในพื้นที่จัดงานบนโครงข่ายทรู 5G เพิ่มขึ้น 440% รับกระแสศิลปินระดับโลกอย่าง TREASURE บอยแบนด์ K-Pop จากเกาหลีใต้ และ เนเน่ รอยัล (NENE ROYAL) ศิลปินสาวไทยผู้คว้าแชมป์ America’s Got Talent 2026 พร้อมการแสดงสุดตระการตาเหนือแม่น้ำเจ้าพระยา ดึงดูดทั้งชาวไทยและนักท่องเที่ยวต่างชาติ โดย CNN เลือกไอคอนสยามเป็นจุดถ่ายทอดสดสำคัญของภูมิภาคเอเชีย-แปซิฟิกอีกครั้ง ตอกย้ำประเทศไทยในฐานะ Global Countdown Destination ขณะเดียวกัน แลนด์มาร์กเคานต์ดาวน์ทั่วประเทศ อาทิ เซ็นทรัลเวิลด์ วัดอรุณราชวรารามราชวรมหาวิหาร วัน แบงค็อก เอเชียทีค ชายหาดพัทยา หาดป่าตอง จังหวัดภูเก็ต และงานเชียงใหม่ ซีเอดี เคานต์ดาวน์ 2027 มีการใช้งานดาต้าเพิ่มขึ้นอย่างคึกคัก ตอกย้ำศักยภาพ TRUE 5G ที่พร้อมรองรับทุกช่วงเวลาสำคัญ ให้คนไทยเชื่อมต่อและแบ่งปันความสุขข้ามปีได้แบบเรียลไทม์ ปัจจุบันมีผู้ใช้บริการ 5G เ"
+  }
+ ]
+}
